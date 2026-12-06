@@ -1,0 +1,13 @@
+name = "Integrated Stronghold"
+filename = "integrated_stronghold-1.2.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KUJdfPQz/versions/DGgZTbjy/integrated_stronghold-1.2.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "5444905dbe630ec34271d4eb8bccf9012ab0b892aafae7d5d6ccbc3a44980135a49e7e33b939efce1f8fffab4ea4ed09797e894a33c8e51bb886dbe7f0d31957"
+
+[update]
+[update.modrinth]
+mod-id = "KUJdfPQz"
+version = "DGgZTbjy"

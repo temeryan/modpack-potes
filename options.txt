@@ -1,0 +1,3 @@
+version:3955
+lang:fr_fr
+resourcePacks:["vanilla","mod_resources","file/survie_potes_traductions"]

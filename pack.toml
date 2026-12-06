@@ -1,0 +1,13 @@
+name = "Survie entre potes"
+author = "temeryan"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2b016d30d02eacd077fcdda7f67d289dac9646b6b804ea8a27a778db2db4297d"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

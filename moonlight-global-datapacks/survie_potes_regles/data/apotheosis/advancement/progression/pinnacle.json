@@ -1,0 +1,30 @@
+{
+  "parent": "apotheosis:progression/summit",
+  "criteria": {
+    "verrouille_par_le_serveur": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "background": "apotheosis:textures/advancements/bg/apoth.png",
+    "description": {
+      "translate": "survie_potes.palier_verrouille",
+      "fallback": "Palier verrouillé sur notre serveur : on le débloquera plus tard, ensemble."
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:end_crystal"
+    },
+    "title": {
+      "translate": "advancements.apotheosis.progression.pinnacle.title"
+    },
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "verrouille_par_le_serveur"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

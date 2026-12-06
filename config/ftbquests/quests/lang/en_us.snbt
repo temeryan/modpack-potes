@@ -1,0 +1,333 @@
+{
+	"file.0000000000000001.title": "Survie entre potes"
+	"chapter.D601E536AD352E17.title": "Gros boss"
+	"chapter.D601E536AD352E17.chapter_subtitle": [
+		"Du plus facile au plus dur. Une quête se valide toute seule quand votre équipe tue le boss."
+	]
+	"quest.AFFFEF0D1D005C1F.title": "Araignée de glace"
+	"quest.AFFFEF0D1D005C1F.quest_subtitle": "Palier 1 · Iron's Spells · 50 PV"
+	"quest.AFFFEF0D1D005C1F.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Araignée de glace (Iron's Spells, 50 PV de base)."
+	]
+	"quest.B4EA41158AC6B1FC.title": "Alonzo l'apothicaire"
+	"quest.B4EA41158AC6B1FC.quest_subtitle": "Palier 1 · Iron's Spells · 60 PV"
+	"quest.B4EA41158AC6B1FC.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Alonzo l'apothicaire (Iron's Spells, 60 PV de base)."
+	]
+	"quest.CA9D7DD90070B928.title": "Effie la pyromancienne"
+	"quest.CA9D7DD90070B928.quest_subtitle": "Palier 1 · Iron's Spells · 60 PV"
+	"quest.CA9D7DD90070B928.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Effie la pyromancienne (Iron's Spells, 60 PV de base)."
+	]
+	"quest.7E1F0CA8DDE3185A.title": "Kerry le cryomancien"
+	"quest.7E1F0CA8DDE3185A.quest_subtitle": "Palier 1 · Iron's Spells · 60 PV"
+	"quest.7E1F0CA8DDE3185A.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Kerry le cryomancien (Iron's Spells, 60 PV de base)."
+	]
+	"quest.ACBEC304F768E004.title": "Archévocateur"
+	"quest.ACBEC304F768E004.quest_subtitle": "Palier 1 · Iron's Spells · 60 PV"
+	"quest.ACBEC304F768E004.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Archévocateur (Iron's Spells, 60 PV de base)."
+	]
+	"quest.A05220BD95A19603.title": "Chevalier antique"
+	"quest.A05220BD95A19603.quest_subtitle": "Palier 1 · Iron's Spells · 60 PV"
+	"quest.A05220BD95A19603.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Chevalier antique (Iron's Spells, 60 PV de base)."
+	]
+	"quest.84ABB791ECA5527B.title": "Gardien ancien"
+	"quest.84ABB791ECA5527B.quest_subtitle": "Palier 1 · Minecraft · 80 PV"
+	"quest.84ABB791ECA5527B.quest_desc": [
+		"Palier 1 — Premiers duels"
+		"Mages et créatures de surface, ~50–80 PV, avant le fer complet."
+		""
+		"Tuez : Gardien ancien (Minecraft, 80 PV de base)."
+	]
+	"quest.5D344C74D6BA101B.title": "Aptos, légat du Porte-flamme"
+	"quest.5D344C74D6BA101B.quest_subtitle": "Palier 2 · Hazen 'n Stuff · 50 PV"
+	"quest.5D344C74D6BA101B.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Aptos, légat du Porte-flamme (Hazen 'n Stuff, 50 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.EBB9E7DC048BCEFA.title": "Aegis, préfet du Porte-flamme"
+	"quest.EBB9E7DC048BCEFA.quest_subtitle": "Palier 2 · Hazen 'n Stuff · 60 PV"
+	"quest.EBB9E7DC048BCEFA.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Aegis, préfet du Porte-flamme (Hazen 'n Stuff, 60 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.D57FA7A0BCB4FF16.title": "Pyromus, tribun du Porte-flamme"
+	"quest.D57FA7A0BCB4FF16.quest_subtitle": "Palier 2 · Hazen 'n Stuff · 60 PV"
+	"quest.D57FA7A0BCB4FF16.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Pyromus, tribun du Porte-flamme (Hazen 'n Stuff, 60 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.8CEDD0C9FB679BD6.title": "Évêque de la tromperie"
+	"quest.8CEDD0C9FB679BD6.quest_subtitle": "Palier 2 · Hazen 'n Stuff · 60 PV"
+	"quest.8CEDD0C9FB679BD6.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Évêque de la tromperie (Hazen 'n Stuff, 60 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.2CB250826204A39F.title": "La Recluse"
+	"quest.2CB250826204A39F.quest_subtitle": "Palier 2 · Hazen 'n Stuff · 60 PV"
+	"quest.2CB250826204A39F.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : La Recluse (Hazen 'n Stuff, 60 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.838090987A0FFE57.title": "Wadjet"
+	"quest.838090987A0FFE57.quest_subtitle": "Palier 2 · Cataclysm · 150 PV"
+	"quest.838090987A0FFE57.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Wadjet (Cataclysm, 150 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.07712794AD2977C8.title": "Coralssus"
+	"quest.07712794AD2977C8.quest_subtitle": "Palier 2 · Cataclysm · 160 PV"
+	"quest.07712794AD2977C8.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Coralssus (Cataclysm, 160 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.171CB54DFC7D0868.title": "Aptrgangr"
+	"quest.171CB54DFC7D0868.quest_subtitle": "Palier 2 · Cataclysm · 160 PV"
+	"quest.171CB54DFC7D0868.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Aptrgangr (Cataclysm, 160 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.4B804A95BF5F172D.title": "Le Rôdeur"
+	"quest.4B804A95BF5F172D.quest_subtitle": "Palier 2 · Cataclysm · 160 PV"
+	"quest.4B804A95BF5F172D.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Le Rôdeur (Cataclysm, 160 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.9DCF1CEEAFFACDC8.title": "Kobolédiateur"
+	"quest.9DCF1CEEAFFACDC8.quest_subtitle": "Palier 2 · Cataclysm · 180 PV"
+	"quest.9DCF1CEEAFFACDC8.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Kobolédiateur (Cataclysm, 180 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.89991D1E25073A89.title": "Crabe d'améthyste"
+	"quest.89991D1E25073A89.quest_subtitle": "Palier 2 · Cataclysm · 200 PV"
+	"quest.89991D1E25073A89.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Mini-boss des structures de l'Overworld, 50–200 PV mais avec attaques spéciales."
+		""
+		"Tuez : Crabe d'améthyste (Cataclysm, 200 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.E50DFE1FB8014383.title": "Errant du vide"
+	"quest.E50DFE1FB8014383.quest_subtitle": "Palier 3 · Hazen 'n Stuff · 150 PV"
+	"quest.E50DFE1FB8014383.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Errant du vide (Hazen 'n Stuff, 150 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.34E66AE155B41ED7.title": "Clawdian"
+	"quest.34E66AE155B41ED7.quest_subtitle": "Palier 3 · Cataclysm · 225 PV"
+	"quest.34E66AE155B41ED7.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Clawdian (Cataclysm, 225 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.ECF408F291692D6B.title": "L'Inferno"
+	"quest.ECF408F291692D6B.quest_subtitle": "Palier 3 · Hazen 'n Stuff · 240 PV"
+	"quest.ECF408F291692D6B.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : L'Inferno (Hazen 'n Stuff, 240 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.8435F9EA0C0EDAAF.title": "Wither"
+	"quest.8435F9EA0C0EDAAF.quest_subtitle": "Palier 3 · Minecraft · 300 PV"
+	"quest.8435F9EA0C0EDAAF.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Wither (Minecraft, 300 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.F357B41558ED62DC.title": "Le Héraut"
+	"quest.F357B41558ED62DC.quest_subtitle": "Palier 3 · Cataclysm · 390 PV"
+	"quest.F357B41558ED62DC.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Le Héraut (Cataclysm, 390 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.4FD4A9922BE54179.title": "Le Roi mort"
+	"quest.4FD4A9922BE54179.quest_subtitle": "Palier 3 · Iron's Spells · 500 PV"
+	"quest.4FD4A9922BE54179.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Le Roi mort (Iron's Spells, 500 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.D5B71E762E57A467.title": "Warden"
+	"quest.D5B71E762E57A467.quest_subtitle": "Palier 3 · Minecraft · 500 PV"
+	"quest.D5B71E762E57A467.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Warden (Minecraft, 500 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
+	"quest.6BA029E0F36B8C9D.title": "Maledictus"
+	"quest.6BA029E0F36B8C9D.quest_subtitle": "Palier 4 · Cataclysm · 420 PV"
+	"quest.6BA029E0F36B8C9D.quest_desc": [
+		"Palier 4 — Grands boss (Nether et donjons maudits)"
+		"Netherite conseillée, groupe complet."
+		""
+		"Tuez : Maledictus (Cataclysm, 420 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.4A424BDB9B1209D0.title": "Ancien Vestige"
+	"quest.4A424BDB9B1209D0.quest_subtitle": "Palier 4 · Cataclysm · 450 PV"
+	"quest.4A424BDB9B1209D0.quest_desc": [
+		"Palier 4 — Grands boss (Nether et donjons maudits)"
+		"Netherite conseillée, groupe complet."
+		""
+		"Tuez : Ancien Vestige (Cataclysm, 450 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.637A799852C90E1F.title": "Ignis"
+	"quest.637A799852C90E1F.quest_subtitle": "Palier 4 · Cataclysm · 450 PV"
+	"quest.637A799852C90E1F.quest_desc": [
+		"Palier 4 — Grands boss (Nether et donjons maudits)"
+		"Netherite conseillée, groupe complet."
+		""
+		"Tuez : Ignis (Cataclysm, 450 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.DA44A2801EEA8B8D.title": "Monstruosité de netherite"
+	"quest.DA44A2801EEA8B8D.quest_subtitle": "Palier 4 · Cataclysm · 600 PV"
+	"quest.DA44A2801EEA8B8D.quest_desc": [
+		"Palier 4 — Grands boss (Nether et donjons maudits)"
+		"Netherite conseillée, groupe complet."
+		""
+		"Tuez : Monstruosité de netherite (Cataclysm, 600 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.07630AE2BECB4EA9.title": "Sorcier sans nom"
+	"quest.07630AE2BECB4EA9.quest_subtitle": "Palier 4 · Cataclysm Spellbooks · 600 PV"
+	"quest.07630AE2BECB4EA9.quest_desc": [
+		"Palier 4 — Grands boss (Nether et donjons maudits)"
+		"Netherite conseillée, groupe complet."
+		""
+		"Tuez : Sorcier sans nom (Cataclysm Spellbooks, 600 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.5EE838B0AD300639.title": "Golem de l'Ender"
+	"quest.5EE838B0AD300639.quest_subtitle": "Palier 5 · Cataclysm · 150 PV"
+	"quest.5EE838B0AD300639.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Golem de l'Ender (Cataclysm, 150 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+	"quest.703FFE225A99D692.title": "Dragon de l'Ender"
+	"quest.703FFE225A99D692.quest_subtitle": "Palier 5 · Minecraft · 200 PV"
+	"quest.703FFE225A99D692.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Dragon de l'Ender (Minecraft, 200 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+	"quest.7A1665A6B44DB2CB.title": "Gardien de l'Ender"
+	"quest.7A1665A6B44DB2CB.quest_subtitle": "Palier 5 · Cataclysm · 333 PV"
+	"quest.7A1665A6B44DB2CB.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Gardien de l'Ender (Cataclysm, 333 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+	"quest.EADB88CF90621764.title": "Scylla"
+	"quest.EADB88CF90621764.quest_subtitle": "Palier 5 · Cataclysm · 390 PV"
+	"quest.EADB88CF90621764.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Scylla (Cataclysm, 390 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+	"quest.E2586548E42ED478.title": "Le Léviathan"
+	"quest.E2586548E42ED478.quest_subtitle": "Palier 5 · Cataclysm · 400 PV"
+	"quest.E2586548E42ED478.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Le Léviathan (Cataclysm, 400 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+	"quest.E0E7B5E33DAEAF03.title": "Ancien Ancien Vestige"
+	"quest.E0E7B5E33DAEAF03.quest_subtitle": "Palier 5 · Cataclysm Spellbooks · 900 PV"
+	"quest.E0E7B5E33DAEAF03.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Ancien Ancien Vestige (Cataclysm Spellbooks, 900 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+	"quest.2B83281EC646FF34.title": "Écho de Tyros, premier Porte-flamme"
+	"quest.2B83281EC646FF34.quest_subtitle": "Palier 5 · Iron's Spells · 1000 PV"
+	"quest.2B83281EC646FF34.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Écho de Tyros, premier Porte-flamme (Iron's Spells, 1000 PV de base)."
+		"Débloqué quand au moins 3 boss du palier précédent sont tués."
+	]
+}

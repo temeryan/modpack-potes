@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "description": "Survie entre potes : traductions françaises (Cataclysm)"
+  },
+  "filter": {
+    "block": [
+      { "namespace": "cataclysm", "path": "lang/fr_fr\\.json" }
+    ]
+  }
+}
