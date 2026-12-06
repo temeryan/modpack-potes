@@ -9,6 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			icon: { count: 1, id: "irons_spellbooks:icy_fang" }
 			id: "AFFFEF0D1D005C1F"
 			x: -4.5d
 			y: 0.0d
@@ -17,6 +18,7 @@
 			tasks: [{ entity: "irons_spellbooks:ice_spider", id: "C69FEE1FB5E54FD5", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:alchemist_cauldron" }
 			id: "B4EA41158AC6B1FC"
 			x: -3.0d
 			y: 0.0d
@@ -25,6 +27,7 @@
 			tasks: [{ entity: "irons_spellbooks:apothecarist", id: "AE10DB40779CBCB0", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:pyromancer_helmet" }
 			id: "CA9D7DD90070B928"
 			x: -1.5d
 			y: 0.0d
@@ -33,6 +36,7 @@
 			tasks: [{ entity: "irons_spellbooks:pyromancer", id: "646C4FF77346026B", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:cryomancer_helmet" }
 			id: "7E1F0CA8DDE3185A"
 			x: 0.0d
 			y: 0.0d
@@ -41,6 +45,7 @@
 			tasks: [{ entity: "irons_spellbooks:cryomancer", id: "57ECC9B02125BB64", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:archevoker_logbook_untranslated" }
 			id: "ACBEC304F768E004"
 			x: 1.5d
 			y: 0.0d
@@ -49,6 +54,7 @@
 			tasks: [{ entity: "irons_spellbooks:archevoker", id: "C3AA460BFD19780D", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:keeper_flamberge" }
 			id: "A05220BD95A19603"
 			x: 3.0d
 			y: 0.0d
@@ -62,10 +68,11 @@
 			y: 0.0d
 			shape: "circle"
 			size: 1.00d
-			icon: { count: 1, id: "minecraft:prismarine_shard" }
+			icon: { count: 1, id: "minecraft:wet_sponge" }
 			tasks: [{ entity: "minecraft:elder_guardian", id: "018ED726B343B578", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "hazennstuff:blade_of_the_legate" }
 			id: "5D344C74D6BA101B"
 			x: -7.5d
 			y: 2.5d
@@ -76,6 +83,7 @@
 			tasks: [{ entity: "hazennstuff:aptos", id: "0C6408325A6CA2D8", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "hazennstuff:the_prefects_ring" }
 			id: "EBB9E7DC048BCEFA"
 			x: -6.0d
 			y: 2.5d
@@ -86,6 +94,7 @@
 			tasks: [{ entity: "hazennstuff:aegis", id: "743C2065FEE19341", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "hazennstuff:the_tribunes_medallion" }
 			id: "D57FA7A0BCB4FF16"
 			x: -4.5d
 			y: 2.5d
@@ -96,6 +105,7 @@
 			tasks: [{ entity: "hazennstuff:pyromus", id: "02F34E02910E2F1B", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "hazennstuff:bishop_of_deceit_helmet" }
 			id: "8CEDD0C9FB679BD6"
 			x: -3.0d
 			y: 2.5d
@@ -106,6 +116,7 @@
 			tasks: [{ entity: "hazennstuff:bishop_of_deceit", id: "6EC1D8DB13F0A9AD", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "minecraft:cobweb" }
 			id: "2CB250826204A39F"
 			x: -1.5d
 			y: 2.5d
@@ -116,6 +127,7 @@
 			tasks: [{ entity: "hazennstuff:the_recluse", id: "2A4D1F5B3DFB0462", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:desert_eye" }
 			id: "838090987A0FFE57"
 			x: 0.0d
 			y: 2.5d
@@ -126,6 +138,7 @@
 			tasks: [{ entity: "cataclysm:wadjet", id: "A5B4B7A8F579B2B8", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:coral_chunk" }
 			id: "07712794AD2977C8"
 			x: 1.5d
 			y: 2.5d
@@ -136,6 +149,7 @@
 			tasks: [{ entity: "cataclysm:coralssus", id: "95A56383EB3A56F5", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:aptrgangr_head" }
 			id: "171CB54DFC7D0868"
 			x: 3.0d
 			y: 2.5d
@@ -146,6 +160,7 @@
 			tasks: [{ entity: "cataclysm:aptrgangr", id: "1E2D6BC30238AD09", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:mech_eye" }
 			id: "4B804A95BF5F172D"
 			x: 4.5d
 			y: 2.5d
@@ -156,6 +171,7 @@
 			tasks: [{ entity: "cataclysm:the_prowler", id: "0D316FF73D0A72A5", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:kobolediator_skull" }
 			id: "9DCF1CEEAFFACDC8"
 			x: 6.0d
 			y: 2.5d
@@ -166,6 +182,7 @@
 			tasks: [{ entity: "cataclysm:kobolediator", id: "111FA9AFD33BC14C", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:amethyst_crab_shell" }
 			id: "89991D1E25073A89"
 			x: 7.5d
 			y: 2.5d
@@ -176,6 +193,7 @@
 			tasks: [{ entity: "cataclysm:amethyst_crab", id: "70A2555C3A98E33E", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "hazennstuff:starfury" }
 			id: "E50DFE1FB8014383"
 			x: -4.5d
 			y: 5.0d
@@ -186,6 +204,7 @@
 			tasks: [{ entity: "hazennstuff:void_wanderer", id: "26079ACCA887E6E3", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:chitin_claw" }
 			id: "34E66AE155B41ED7"
 			x: -3.0d
 			y: 5.0d
@@ -196,6 +215,7 @@
 			tasks: [{ entity: "cataclysm:clawdian", id: "6D81BB5C347E37E8", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "hazennstuff:garments_of_the_first_flamebearer_helmet" }
 			id: "ECF408F291692D6B"
 			x: -1.5d
 			y: 5.0d
@@ -217,6 +237,7 @@
 			tasks: [{ entity: "minecraft:wither", id: "620ABE76C62EB655", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:witherite_ingot" }
 			id: "F357B41558ED62DC"
 			x: 1.5d
 			y: 5.0d
@@ -227,6 +248,7 @@
 			tasks: [{ entity: "cataclysm:the_harbinger", id: "279777D110422626", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:necronomicon_spell_book" }
 			id: "4FD4A9922BE54179"
 			x: 3.0d
 			y: 5.0d
@@ -242,12 +264,13 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			icon: { count: 1, id: "minecraft:echo_shard" }
+			icon: { count: 1, id: "minecraft:sculk_catalyst" }
 			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89"]
 			min_required_dependencies: 6
 			tasks: [{ entity: "minecraft:warden", id: "A872C6C0D5F6C4C7", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:cursium_ingot" }
 			id: "6BA029E0F36B8C9D"
 			x: -3.0d
 			y: 7.5d
@@ -258,6 +281,7 @@
 			tasks: [{ entity: "cataclysm:maledictus", id: "5FFD735C15EA4783", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:remnant_skull" }
 			id: "4A424BDB9B1209D0"
 			x: -1.5d
 			y: 7.5d
@@ -268,6 +292,7 @@
 			tasks: [{ entity: "cataclysm:ancient_remnant", id: "F089692A19EDD2A6", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:ignitium_ingot" }
 			id: "637A799852C90E1F"
 			x: 0.0d
 			y: 7.5d
@@ -278,6 +303,7 @@
 			tasks: [{ entity: "cataclysm:ignis", id: "B4F3AD77B0324362", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:monstrous_horn" }
 			id: "DA44A2801EEA8B8D"
 			x: 1.5d
 			y: 7.5d
@@ -288,6 +314,7 @@
 			tasks: [{ entity: "cataclysm:netherite_monstrosity", id: "80546F43FC592E0B", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm_spellbooks:nameless_sorcerer_helmet" }
 			id: "07630AE2BECB4EA9"
 			x: 3.0d
 			y: 7.5d
@@ -298,6 +325,7 @@
 			tasks: [{ entity: "cataclysm_spellbooks:nameless_sorcerer", id: "537F8DDCFD4FE5BB", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:void_core" }
 			id: "5EE838B0AD300639"
 			x: -4.5d
 			y: 10.0d
@@ -319,6 +347,7 @@
 			tasks: [{ entity: "minecraft:ender_dragon", id: "C1E9C9D4A503C0AC", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:gauntlet_of_guard" }
 			id: "7A1665A6B44DB2CB"
 			x: -1.5d
 			y: 10.0d
@@ -329,6 +358,7 @@
 			tasks: [{ entity: "cataclysm:ender_guardian", id: "EA08DAD636783D9A", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:essence_of_the_storm" }
 			id: "EADB88CF90621764"
 			x: 0.0d
 			y: 10.0d
@@ -339,6 +369,7 @@
 			tasks: [{ entity: "cataclysm:scylla", id: "E366A9DB4B9AF8D6", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm:tidal_claws" }
 			id: "E2586548E42ED478"
 			x: 1.5d
 			y: 10.0d
@@ -349,6 +380,7 @@
 			tasks: [{ entity: "cataclysm:the_leviathan", id: "DBAC1E9B8110971B", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "cataclysm_spellbooks:necklace_of_thoth" }
 			id: "E0E7B5E33DAEAF03"
 			x: 3.0d
 			y: 10.0d
@@ -359,6 +391,7 @@
 			tasks: [{ entity: "cataclysm_spellbooks:ancient_ancient_remnant", id: "00B19428B92516F6", type: "kill", value: 1L }]
 		}
 		{
+			icon: { count: 1, id: "irons_spellbooks:decrepit_scythe" }
 			id: "2B83281EC646FF34"
 			x: 4.5d
 			y: 10.0d
