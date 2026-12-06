@@ -1,0 +1,7 @@
+{
+    "name": "Attributs",
+    "description": "En plus des attributs vanilla, $(9)Apothic Attributes$() en ajoute beaucoup de nouveaux.$(p)Cette section détaille les attributs que vous trouverez sur les objets à affixes et les gemmes.",
+    "icon": "minecraft:diamond_chestplate",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}

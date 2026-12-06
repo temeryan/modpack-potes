@@ -1,0 +1,17 @@
+{
+    "name": "Saignement",
+    "icon": "apothic_attributes:textures/mob_effect/bleeding.png",
+    "category": "apotheosis:potion/effects",
+    "flag": "apotheosis:potion",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Le $(c)saignement$() est un effet négatif appliqué par certains affixes et bonus de gemmes.$(p)Il vous inflige des dégâts toutes les deux secondes."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Les dégâts augmentent avec le niveau de $(c)saignement$().$(p)Les dégâts du $(c)saignement$() ignorent l'armure."
+        }
+    ]
+}

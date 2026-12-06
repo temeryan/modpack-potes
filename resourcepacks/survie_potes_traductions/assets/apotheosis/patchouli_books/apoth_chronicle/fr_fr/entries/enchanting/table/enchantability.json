@@ -1,0 +1,16 @@
+{
+  "name": "Enchantabilité d'objet",
+  "category": "apotheosis:enchanting/table",
+  "icon": "minecraft:golden_sword",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En vanilla, l'enchantabilité d'un objet s'ajoute à votre $(#CC00CC)puissance finale$().$(p)Apotheosis supprime cela et traite plutôt l'enchantabilité comme une chance de renforcer chaque enchantement obtenu."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chaque enchantement obtenu a une chance, selon l'enchantabilité de l'objet, de gagner un niveau supplémentaire.$(p)Cela peut dépasser le maximum normal de l'enchantement. Ces niveaux sont marqués d'une étoile dans le nom."
+    }
+  ]
+}

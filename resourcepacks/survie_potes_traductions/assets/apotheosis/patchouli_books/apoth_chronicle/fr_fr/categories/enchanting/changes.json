@@ -1,0 +1,7 @@
+{
+    "name": "Changements vanilla",
+    "description": "Cette section couvre les nouveaux objets enchantables et les changements de mécaniques.$(p)Les modifications mineures de contenu y sont aussi notées.",
+    "icon": "minecraft:trident",
+    "flag": "apotheosis:enchanting",
+    "parent": "apotheosis:enchanting/enchanting"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Enchantements de trésor",
+  "icon": "apothic_enchanting:treasure_shelf",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Les enchantements de trésor sont des enchantements spéciaux, normalement indisponibles à la table d'enchantement.$(p)La $(9)Bibliothèque profonde des trésors arcaniques$() y remédie."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:treasure_shelf",
+      "title": "Trésors arcaniques",
+      "text": "Placée à un emplacement valide, cette bibliothèque fait apparaître les enchantements de trésor lors de l'enchantement.$(p)Attention : la plupart des $(4)malédictions$() sont des enchantements de trésor."
+    }
+  ]
+}

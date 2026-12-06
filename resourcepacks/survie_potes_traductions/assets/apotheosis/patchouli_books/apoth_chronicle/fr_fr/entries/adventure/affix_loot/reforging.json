@@ -1,0 +1,49 @@
+{
+    "name": "Reforge",
+    "icon": "apotheosis:reforging_table",
+    "category": "apotheosis:adventure/affix_loot",
+    "flag": "apotheosis:adventure",
+    "sortnum": 4,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Grâce au potentiel brut des $(9)matériaux de rareté$() et à la polyvalence de la $(9)poussière de gemme$(), il est désormais possible de reforger un objet avec de tout nouveaux affixes.$(p)La reforge ne se limite pas aux objets qui ont déjà des affixes : elle fonctionne sur tout objet valide."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:simple_reforging_table",
+            "text": "Pour commencer à reforger, fabriquez une $(#5555FF)table de reforge simple$(), qui permet de reforger des objets jusqu'à la rareté $(#5555FF)rare$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Emplacements d'entrée",
+            "text": "La table de reforge a trois emplacements d'entrée.$(p)Celui du centre reçoit l'objet à reforger.$(p)Celui en haut à gauche reçoit les $(9)matériaux de rareté$() de la rareté souhaitée."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:sigil_of_rebirth",
+            "title": "Emplacements d'entrée",
+            "text": "Celui en bas à droite reçoit les $(9)sceaux de renaissance$(), un combustible unique utilisé pendant la reforge."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Reforge",
+            "text": "Comme pour une table d'enchantement, la reforge propose trois choix.$(p)Chaque choix représente une nouvelle forme possible de l'objet reforgé.$(p)Aucun choix n'est par nature plus puissant que les autres."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Reforge",
+            "text": "Chaque rareté a un coût de base en niveaux, en matériaux et en sceaux.$(p)Les deuxième et troisième choix exigent le double et le triple de niveaux et de matériaux, mais ne consomment qu'un, deux ou trois niveaux d'expérience.$(p)Pour reforger votre objet, cliquez simplement sur le choix voulu."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:reforging_table",
+            "text": "Pour reforger des objets de rareté $(#BB00BB)épique$() ou supérieure, vous devrez améliorer votre $(#5555FF)table de reforge simple$() en $(#BB00BB)table de reforge$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Remarques",
+            "text": "Les objets qui n'ont pas encore d'affixes peuvent être reforgés.$(p)Un objet peut être reforgé plusieurs fois.$(p)Les modpacks peuvent changer les coûts ou interdire la reforge à certaines raretés."
+        }
+    ]
+}

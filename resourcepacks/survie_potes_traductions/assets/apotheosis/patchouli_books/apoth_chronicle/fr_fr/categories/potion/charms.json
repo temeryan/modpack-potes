@@ -1,0 +1,8 @@
+{
+    "name": "Charmes de potion",
+    "parent": "apotheosis:potion/potion",
+    "description": "Cette section détaille les $(9)charmes de potion$(), leurs usages et leurs subtilités.$(p)Si certains mods ne sont pas installés, cette section peut sembler un peu vide.",
+    "icon": "apotheosis:potion_charm",
+    "flag": "apotheosis:potion",
+    "sortnum": 1
+}

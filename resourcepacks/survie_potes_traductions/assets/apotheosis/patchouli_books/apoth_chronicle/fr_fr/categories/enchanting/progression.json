@@ -1,0 +1,8 @@
+{
+    "name": "Progression des niveaux",
+    "description": "Cette section explique dans les grandes lignes comment améliorer votre table d'enchantement.",
+    "icon": "apothic_enchanting:dormant_deepshelf",
+    "flag": "apotheosis:enchanting",
+    "parent": "apotheosis:enchanting/enchanting",
+    "sortnum": -1
+}

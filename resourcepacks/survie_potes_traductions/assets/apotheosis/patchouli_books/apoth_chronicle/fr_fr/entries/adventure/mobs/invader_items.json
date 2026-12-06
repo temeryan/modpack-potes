@@ -1,0 +1,17 @@
+{
+    "name": "Objets d'envahisseur",
+    "icon": "minecraft:ender_chest",
+    "category": "apotheosis:adventure/mobs",
+    "flag": "apotheosis:adventure",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Chaque envahisseur est renforcé par exactement un objet à affixes, en plus du reste de son équipement, souvent enchanté.$(p)Cet objet à affixes tombe forcément à sa mort et a la même rareté que l'envahisseur.$(p)Ses affixes sont plus puissants que d'habitude."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Cet objet est à lui seul le trophée que vous rapporterez en tuant un envahisseur, et il en vaut sans doute la peine.$(p)En souvenir de son ancien propriétaire, chaque objet porte le nom de l'envahisseur devant son propre nom."
+        }
+    ]
+}

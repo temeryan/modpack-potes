@@ -1,0 +1,29 @@
+{
+  "name": "Livre de démantèlement",
+  "icon": "apothic_enchanting:scrap_tome",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le Livre de démantèlement permet de récupérer les enchantements d'un objet.$(p)Combiné à un autre objet dans une enclume, il détruit cet objet et crée un livre portant une partie de ses enchantements, au hasard."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:scrap_tome",
+      "text": "Vous recevez toujours la moitié des enchantements (arrondie au supérieur).$(p)Les enchantements choisis dépendent de votre $(l:apotheosis:enchanting/table/seed)graine d'enchantement$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Démantèlement amélioré",
+      "item": "apothic_enchanting:improved_scrap_tome",
+      "text": "Le $(9)Livre de démantèlement supérieur$() est une version améliorée du Livre de démantèlement.$(p)Il extrait tous les enchantements de l'objet, au lieu de la moitié."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apothic_enchanting:extraction_tome",
+      "text": "Le $(9)Livre d'extraction$() est la version parfaite du Livre de démantèlement.$(p)Il extrait tous les enchantements d'un objet, sans détruire l'objet."
+    }
+  ]
+}

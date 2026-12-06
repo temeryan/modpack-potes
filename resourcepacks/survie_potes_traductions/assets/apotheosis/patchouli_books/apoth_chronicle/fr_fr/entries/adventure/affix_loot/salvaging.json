@@ -1,0 +1,44 @@
+{
+    "name": "Récupération",
+    "icon": "apotheosis:salvaging_table",
+    "category": "apotheosis:adventure/affix_loot",
+    "flag": "apotheosis:adventure",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:salvaging_table",
+            "text": "La $(9)table de récupération$() sert à démonter les objets à affixes en $(9)matériaux de rareté$() correspondants.$(p)L'équipement ordinaire et les gemmes peuvent aussi être récupérés."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:mysterious_scrap_metal",
+            "link_recipe": true,
+            "text": "Un morceau de forme étrange d'un métal impossible à identifier.$(p)On l'obtient en récupérant des objets communs."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:timeworn_fabric",
+            "link_recipe": true,
+            "text": "Une étoffe incroyablement solide, usée par d'innombrables âges. Elle ne présente pas le moindre accroc.$(p)On la trouve en récupérant des objets peu communs."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:luminous_crystal_shard",
+            "link_recipe": true,
+            "text": "Un morceau du cristal le plus brillant ayant jamais existé. Bien que ce ne soit qu'un éclat, il renferme une forte puissance magique.$(p)On l'obtient en récupérant des objets rares."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:arcane_sands",
+            "link_recipe": true,
+            "text": "Des grains de sable d'un royaume magique où la magie arcanique déforme toute vie.$(p)Récupérer un objet épique le réduit à cette forme."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:godforged_pearl",
+            "link_recipe": true,
+            "text": "Une perle d'énergie divine purifiée. L'immense puissance qu'elle renferme la rend plutôt instable.$(p)On obtient ces créations extraordinaires en récupérant des objets mythiques."
+        }
+    ]
+}

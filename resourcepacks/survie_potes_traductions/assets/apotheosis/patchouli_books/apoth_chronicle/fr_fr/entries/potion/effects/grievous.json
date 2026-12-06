@@ -1,0 +1,17 @@
+{
+    "name": "Blessures graves",
+    "icon": "apothic_attributes:textures/mob_effect/grievous.png",
+    "category": "apotheosis:potion/effects",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(c)Blessures graves$() est un effet négatif, donné par la potion de blessures graves.$(p)Tant qu'il agit, tous les soins reçus sont réduits."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Les soins sont réduits de 40 % par niveau.$(p)Au niveau III ou plus, tout soin est empêché."
+        }
+    ]
+}

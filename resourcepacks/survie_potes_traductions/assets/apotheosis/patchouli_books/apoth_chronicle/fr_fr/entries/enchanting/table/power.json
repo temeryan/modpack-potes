@@ -1,0 +1,24 @@
+{
+  "name": "Puissance d'enchantement",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pour enchanter un objet, vous dépensez de l'expérience et du lapis-lazuli.$(p)Les enchantements sont alors choisis au hasard selon des formules assez complexes.$(p)Ce chapitre explique ce processus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Voyons d'abord comment les enchantements sont choisis.$(p)Chaque enchantement a une $(5)fonction de puissance$(), qui détermine quelle $(#CC00CC)puissance finale$() rend un niveau donné disponible.$(p)Une fois tous les enchantements disponibles réunis, certains sont tirés au hasard selon leur poids."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(#CC00CC)puissance finale$() se calcule ainsi :$(p)Au départ, vous avez une $(6)puissance de base$(), qui est le niveau dépensé pour enchanter.$(p)Ensuite, la $(quanta) modifie votre $(6)puissance de base$() pour donner votre $(#CC00CC)puissance finale$().$(p)La $(9)stabilité quantique$() supprime la moitié négative de ce tirage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le détail de l'effet de chaque statistique sur votre $(6)puissance de base$() se trouve dans les sections $(l:apotheosis:enchanting/table/stats#quanta)$(quanta) et $(l:apotheosis:enchanting/table/stats#rectification)Stabilité quantique$().$(p)En général, une $(#CC00CC)puissance finale$() plus élevée donne accès à des enchantements de plus haut niveau."
+    }
+  ]
+}

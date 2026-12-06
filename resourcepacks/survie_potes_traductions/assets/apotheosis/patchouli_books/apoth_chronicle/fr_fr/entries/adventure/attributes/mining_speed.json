@@ -1,0 +1,13 @@
+{
+    "name": "Vitesse de minage",
+    "icon": "minecraft:netherite_pickaxe",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Augmenter votre $(9)vitesse de minage$() augmente la vitesse à laquelle vous cassez les blocs. À la valeur de base de 1,0, vous cassez les blocs normalement.$(p)On la trouve sur les outils qui cassent des blocs et sur les cisailles."
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "Robustesse",
+    "icon": "minecraft:netherite_chestplate",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)robustesse$() est une statistique qui réduit l'efficacité de la réduction d'armure subie.$(p)Elle vient en général des pièces d'armure ou des boucliers."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Chaque point de robustesse réduit l'efficacité de la perforation et du déchiquetage d'armure de 2 %, jusqu'à 60 %.$(p)Ce fonctionnement est propre à Apotheosis. Dans Minecraft vanilla, la robustesse contribue à la réduction des dégâts."
+        }
+    ]
+}

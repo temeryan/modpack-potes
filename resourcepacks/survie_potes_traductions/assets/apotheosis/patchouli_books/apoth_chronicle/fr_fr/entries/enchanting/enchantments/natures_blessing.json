@@ -1,0 +1,13 @@
+{
+  "name": "Bénédiction de la nature",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Bénédiction de la nature$() est un enchantement de houe.$(p)La houe s'utilise alors comme de la poudre d'os, au prix de durabilité.$(p)Les niveaux plus élevés réduisent ce coût en durabilité.$(p)Il ne se déclenche pas quand vous êtes accroupi."
+    }
+  ]
+}

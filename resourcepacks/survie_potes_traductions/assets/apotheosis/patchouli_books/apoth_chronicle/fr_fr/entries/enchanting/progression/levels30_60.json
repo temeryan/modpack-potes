@@ -1,0 +1,44 @@
+{
+  "name": "Niveaux 30 à 60",
+  "icon": "apothic_enchanting:hellshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 45",
+      "recipe": "apothic_enchanting:hellshelf",
+      "text": "Pour atteindre le niveau 45, fabriquez des $(9)Bibliothèques de l'Enfer$() et ajoutez-les à vos bibliothèques existantes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 45",
+      "recipe": "apothic_enchanting:seashelf",
+      "text": "Si le Nether ne vous attire pas, vous pouvez aussi partir vers l'océan et fabriquer des $(9)Bibliothèques Marines$() à la place."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Atteindre le niveau 60",
+      "item": "apothic_enchanting:infused_hellshelf",
+      "text": "Une fois le niveau 45 atteint, il vous faudra découvrir l'$(l:apotheosis:enchanting/table/infusion)enchantement par infusion$() pour améliorer vos bibliothèques."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Atteindre le niveau 60",
+      "item": "apothic_enchanting:infused_seashelf",
+      "text": "Fabriquez quelques bibliothèques supplémentaires du type que vous utilisiez, infusez-les, puis améliorez-les.$(p)Ces nouvelles bibliothèques, ajoutées aux anciennes, vous mèneront au niveau 60."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Indices d'enchantement",
+      "item": "apothic_enchanting:sightshelf",
+      "text": "Vous avez maintenant de meilleures options pour augmenter les autres statistiques.$(p)En plus des bonus des Bibliothèques de l'Enfer et Marines, vous pouvez fabriquer la $(9)Bibliothèque de l'Enfer de la vue$() pour augmenter vos $(#00AAAA)indices d'enchantement$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Stabilité quantique",
+      "recipe": "apothic_enchanting:geode_shelf",
+      "text": "En réalisant l'infusion qui crée une druse d'améthyste, vous pouvez fabriquer une $(9)Bibliothèque de stabilité enchâssée de géode$().$(p)Elle vous évite les tirages de Quanta négatifs."
+    }
+  ]
+}

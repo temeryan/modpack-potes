@@ -1,0 +1,17 @@
+{
+  "name": "Charognard",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Charognard$() est un enchantement Chef-d'œuvre pour épées et haches.$(p)Il donne 2,5 % de chances par niveau de tirer deux fois le butin quand vous tuez une créature.$(p)En cas de réussite, c'est comme si vous aviez tué deux fois la même entité."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cet enchantement fonctionne sur toutes les entités, y compris les boss comme le $(8)Wither$().$(p)Il se cumule aussi avec $(9)Butin$()."
+    }
+  ]
+}

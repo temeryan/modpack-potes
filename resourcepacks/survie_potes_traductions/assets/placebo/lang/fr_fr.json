@@ -1,0 +1,5 @@
+{
+  "placebo.toggleTrails": "Activer/désactiver les traînées des soutiens",
+  "placebo.toggleWings": "Activer/désactiver les ailes des soutiens",
+  "placebo.cmd.serialize_success": "%s enregistré dans %s."
+}

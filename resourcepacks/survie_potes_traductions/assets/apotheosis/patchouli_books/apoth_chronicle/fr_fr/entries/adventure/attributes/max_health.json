@@ -1,0 +1,13 @@
+{
+    "name": "Vie maximale",
+    "icon": "minecraft:apple",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)vie maximale$() fixe votre nombre de points de vie (PV). Un point vaut un demi-cœur.$(p)Elle vient en général de l'armure ou des boucliers."
+        }
+    ]
+}

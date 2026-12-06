@@ -1,0 +1,13 @@
+{
+    "name": "Vitesse d'attaque",
+    "icon": "minecraft:golden_sword",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)vitesse d'attaque$() fixe la fréquence de vos attaques. Avec une vitesse d'attaque de 2, vous pouvez attaquer deux fois par seconde.$(p)Divers objets peuvent augmenter votre vitesse d'attaque."
+        }
+    ]
+}

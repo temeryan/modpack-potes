@@ -1,0 +1,74 @@
+{
+  "name": "Écoles de magie",
+  "icon": "irons_spellbooks:lightning_bottle",
+  "category": "irons_spellbooks:root",
+  "sortnum": 20,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Aperçu",
+      "text": "Chaque sort appartient à une école de magie. Chaque école a son thème, visuel et fonctionnel, et son focus : un objet emblématique utilisé comme ingrédient. Des équipements propres à chaque école la renforcent : devenez maître d'une seule école, ou mélangez-les pour devenir touche-à-tout."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blaze_rod",
+      "title": "Feu",
+      "text": "L'école de Feu, avec un bâton de Blaze pour focus, est axée sur les dégâts et les dégâts sur la durée."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:frozen_bone",
+      "title": "Glace",
+      "text": "L'école de Glace, avec des os gelés pour focus, est axée sur les dégâts et le contrôle des foules."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:lightning_bottle",
+      "title": "Foudre",
+      "text": "L'école de Foudre, avec une bouteille d'éclair pour focus, est axée sur les dégâts concentrés."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:divine_pearl",
+      "title": "Sacré",
+      "text": "L'école Sacrée, avec la perle divine pour focus, est axée sur le soutien, les soins et les bonus pour les alliés."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_pearl",
+      "title": "Ender",
+      "text": "L'école d'Ender, avec une perle de l'Ender pour focus, a pour thème tout ce qui est arcanique et mystique, avec des sorts allant des dégâts à l'utilitaire et à la mobilité."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_vial",
+      "title": "Sang",
+      "text": "L'école de Sang, avec une fiole de sang pour focus, a pour thème le mal : nécromancie, wither et magie du sang, avec des sorts de dégâts qui renforcent le lanceur."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:emerald",
+      "title": "Évocation",
+      "text": "L'école d'Évocation, avec une émeraude pour focus, a pour thème la ruse magique et la conjuration, et couvre le plus large éventail de sorts offensifs, défensifs et utilitaires."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:poisonous_potato",
+      "title": "Nature",
+      "text": "L'école de Nature, avec une pomme de terre empoisonnée pour focus, est axée sur les malus infligés aux ennemis, avec de quoi les achever."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:eldritch_manuscript",
+      "title": "Indicible",
+      "text": "L'école Indicible n'est pas comme les autres. C'est une magie ancienne et puissante, presque oubliée : vous ne pourrez pas tout de suite fabriquer ni lancer de sorts indicibles. Mais des fragments de manuscrits indicibles sont encore éparpillés dans le monde, et peuvent même être reconstitués à l'aide d'un éclat d'écho."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:echo_shard",
+      "title": "Indicible (suite)",
+      "text": "Un manuscrit restauré peut être consommé pour apprendre un sort indicible, ce qui permet de le fabriquer et de le lancer. Une fois le sort appris, l'éclat d'écho sert de focus."
+    }
+  ]
+}

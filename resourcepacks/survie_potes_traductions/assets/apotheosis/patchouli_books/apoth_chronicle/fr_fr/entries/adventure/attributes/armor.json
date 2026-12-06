@@ -1,0 +1,25 @@
+{
+    "name": "Points d'armure",
+    "icon": "minecraft:iron_chestplate",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Les $(9)points d'armure$() mesurent votre résistance aux dégâts physiques.$(p)Ils viennent en général des pièces d'armure et des boucliers.$(p)Les dégâts que vous subissez dépendent des dégâts reçus et de votre armure."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Le premier élément de la formule est la $(br)valeur A, égale à $(9)10 + (dégâts - 20) / 2$(), avec un minimum de $(9)10$().$(p)Les dégâts sont ensuite multipliés par $(br)$(9)A / (A + armure)$().$(p)Cette formule n'est pas celle de Minecraft vanilla : Apothic Attributes la remplace (c'est configurable)."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Avec les valeurs d'armure et de dégâts vanilla, vous subirez un peu moins de dégâts.$(p)Avec des valeurs élevées d'armure et de dégâts, l'armure sera nettement moins efficace.$(p)Une armure négative augmente les dégâts subis de 1,5 % par point."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Ce changement vise à réduire l'invulnérabilité à haut niveau et à rendre $(9)Protection$() et $(9)Résistance$() plus utiles.$(p)Il rend aussi bien plus vifs les combats où les deux camps sont lourdement armurés."
+        }
+    ]
+}

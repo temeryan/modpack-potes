@@ -1,0 +1,7 @@
+{
+    "name": "Gemmes et emplacements",
+    "description": "Une pierre brillante attire toujours le regard.$(p)Guettez les gemmes apothiques, des objets qui donnent des bonus une fois sertis dans des objets à affixes.",
+    "icon": "apotheosis:gem",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}

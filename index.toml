@@ -11,7 +11,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gros_boss.snbt"
-hash = "c02a36d41dc1b7acd85a035483d995209ed987bea5172a14cdae5d47ac317678"
+hash = "ae970d296cd04a5bc2652bbd715a8af7cd8d50bf4c66aeebe261ea62b04c87f5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -19,11 +19,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "592e0425cdd2e61918ad0e2bb950697d6397f15afd4bcb499c2f4b16ac93c8fe"
+hash = "59c7e69192d4489f319917e8d53f77096936bccc75106accccb8d4088e1962d6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "592e0425cdd2e61918ad0e2bb950697d6397f15afd4bcb499c2f4b16ac93c8fe"
+hash = "59c7e69192d4489f319917e8d53f77096936bccc75106accccb8d4088e1962d6"
 
 [[files]]
 file = "config/iris.properties"
@@ -90,6 +90,11 @@ hash = "e3cf8a1207e85580723e384bf59688be26b80373b49c1d64972528cdc0dcac6d"
 metafile = true
 
 [[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "10dc7afc136128d610ab128437036a531169ed44195386403366336fa831dffb"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
@@ -152,6 +157,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
 metafile = true
 
 [[files]]
@@ -435,8 +445,524 @@ hash = "6da7a2963e50027ed4eaf763bcc5f5cf7e039742d11b40ac9f80cb283c0f62e7"
 preserve = true
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/aces_spell_utils/lang/fr_fr.json"
+hash = "de858a302eac70b7c56d5ae1810a894883a09c6c16eb6a71276856e39e0eee2c"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/apotheosis/lang/fr_fr.json"
-hash = "18dd893c340eed9d58abfc47620d0e93dc862ff70b81fbb9152fa05e1168943a"
+hash = "b62f539ba2b58c4014133d9232ced7a474ffcfcf9692c015928d17193e447518"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/adventure.json"
+hash = "b26228d8c3503eba6de4e897fa39eba787d883062689feeddb1be05c00fda90d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/affix_loot.json"
+hash = "cef5e0cf4062d096de5d48cbca055b525c05c32b462a56772567d3ffa6deca6b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/attributes.json"
+hash = "e66d724cd74147eb7c88018075f5e391dbca03856ce5d6dd776481d72efdb655"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/gems.json"
+hash = "3c5134c363d27c5a495572130e82f51e7fb614f740121b742b2a76d827d9c109"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/mobs.json"
+hash = "2cb5aa21595ad8b44347301fe65c4c578b0f65ba01c3155657b9d563bd1845a3"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/rogue_spawners.json"
+hash = "fa627b8c1124252951fb96f035c247f1dcba737cc294f53592665e3a3c9b4119"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/adventure/world_tiers.json"
+hash = "8a3fc54797fa0daf675c095e2b0a3b3502611901ba9bf4f38c6a220028f71fc2"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/enchanting/changes.json"
+hash = "01103dbe2be0adbcd7e0a47dd8936452a717e2ff6283c07034d3c53e4a19fd4a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/enchanting/enchanting.json"
+hash = "17a180d3eb087a95b93f5f9f00fc2bd8339b4e90810937654fc3945dff8acc0b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/enchanting/enchantments.json"
+hash = "20be9da89408a8d7789ef158e366d19c305463bc97c6ae00abd574c9ab9b000b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/enchanting/progression.json"
+hash = "3f661dd5aef0bc1871c80355aa205117bc82e90c28e8523076a19b527644e41c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/enchanting/table.json"
+hash = "45989305a4a841e14efba6afe332236ed56dd63a5ad03bec7a52c52a489f6067"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/enchanting/utility.json"
+hash = "55f88ae368cf1cce70f508182f384741cacffff0a825d249a921b38c1b1f8207"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/potion/charms.json"
+hash = "5db2913f92063366d2892a29cbef7816336c8af0420cab7831a392e487600d5f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/potion/effects.json"
+hash = "a3badcfb0234a5c1cc7fed817b022621553bd0d139a07e9bb5f34313c9ed3859"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/potion/potion.json"
+hash = "046619d0b0e3775b15a52048075dc219690acf933b6bccdfa2261eb42091469a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/potion/recipes.json"
+hash = "1469be0635bd56fa0537079e8d00b1877ef90b06049515d60bc5cb5f411989a6"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/spawner/spawner.json"
+hash = "96ed8ad3ad13f00088ff13f7d0087af682d5db708395acfecf6e84f2d78c918b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/categories/village/village.json"
+hash = "a1300293bf64dd5d9e86a070e13501c55f30d60d74e7c049e7ee1ab9d0771a54"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/affix_loot/affixes.json"
+hash = "f78641ba4e26a99fb1e233ec4307a1f13eca174c05822dc953befc6f09fcaa76"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/affix_loot/augmenting.json"
+hash = "ca08d6d5f7af717e0457de46240f3a84c8cf60976ff8a778b7dcf4740cc9d4cc"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/affix_loot/rarities.json"
+hash = "dd7dd1252902d1191d7916636d1bab2240267d8612d42b7330630174591007df"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/affix_loot/reforging.json"
+hash = "2751698648b7c33cac5b4a6075a2669b8245f619497045cd9ae29421cb862372"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/affix_loot/salvaging.json"
+hash = "43fdcbebc2c0855c4a3357edf1abacf2d77aa942655bedd7328d0ba7e2c84169"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/affix_loot/wandering_trader.json"
+hash = "c965b6c9fcc49e0243e119495a0832438617f40f1fea69959bc50d462b4d12a5"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/armor.json"
+hash = "390ee37daebfb6b2206ff0607c0adb4752fe8af3c77593b63bd383db5dbf6dd7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/armor_pierce.json"
+hash = "b1d24a6ce0ae9ff384ffe69e8d60f7f3521ffbef30832e10903a3c3563eb2c90"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/armor_shred.json"
+hash = "25ea8fbca2ad82c758ee549a677c34d3c2c7d4c3e9918722adbeac8f665ceda8"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/armor_toughness.json"
+hash = "97ab389b47b677552c9836f671ace5d985c1a5305ff67a4d4523319b9f2da686"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/attack_damage.json"
+hash = "b78c48c2b5ec3fc633d8f81169d71fcce6a02baa647c926cb5bdf90e93d59240"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/attack_range.json"
+hash = "a2dbef80c7dd673b07c54619db770cb554600ca059247d21b854759c2b4ca992"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/attack_speed.json"
+hash = "5efae53c7196e2ea0aa623e15ddd55c6dcea70e2cf3f61231151c3831a6fe36d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/cold_damage.json"
+hash = "edb8b7b69107878a7368f8ee7702378cb15aad9f1001ee9fced1d2b080d6a325"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/crit_chance.json"
+hash = "1f0a98ad2369cde39bf502277aaf5dffc5af905187c15e15a556d07721067c7f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/crit_damage.json"
+hash = "7a42d6d115e92a34bd8b27d6084f8f351baca40b17e75ce7464ec8a3e1aefd6b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/current_hp_damage.json"
+hash = "a5b113d426f12048ac6f3c9b375bd37ce613a041cccb95cfc491eac06816f70f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/draw_speed.json"
+hash = "e317ac31a2d41aa49dc0a53a3f02c262a0c9228409013cd0f4eb2d0b6d5f9ce7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/fire_damage.json"
+hash = "2c80f8b72fefd06b5d361134c98b83448f7d4ca4047033f477dc89eae5f58b44"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/gravity.json"
+hash = "719ab1c2d4268b6f1e2197b5e726d503e98fcd38515b86479ec3966e70f48773"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/knockback.json"
+hash = "5ccb1359ead673ad857100fa16a10595625ae5cf2125ce45b6f085cc2e4c91aa"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/knockback_resistance.json"
+hash = "d8fb0e7d160a8ce1d855c82cadd1dcb2981d223661870a8fec57e59980feec53"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/life_steal.json"
+hash = "16c56fd4b4d42a2ebed33063522ffe4f321453e01babab63e03fd829f8a240f9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/luck.json"
+hash = "caaf3fcecdf037ff5df8c3c577b9d67e8126c65c48e8d2951a3d25e6fb1fafad"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/max_health.json"
+hash = "937b94d62f876e246f80e106051f63cf01293bc25d393c94702a777543679845"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/mining_speed.json"
+hash = "18205e46021555baf3951671308122db27704a16dfbd1d63581b8e62a828711b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/movement_speed.json"
+hash = "23d822e17a3c9d21a076d53f2c4b8bfdc49d1521b156ab8d95390ad430d0ff13"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/overheal.json"
+hash = "324a4fa3cfac6d8a198ebd115809f1bbf3125d123dd84379f6b922c355f77ec0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/prot_pierce.json"
+hash = "248daee1eff8accc11b27a643bd0f5cf0db4cbd36dc5c8814bfc7831bb8df06d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/prot_shred.json"
+hash = "73590128b5f17630b086fb0a681b4e69f179083c6770f47eded5784b70420dcd"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/reach_distance.json"
+hash = "826d6bf0e73e52fe58fd26002fd42cf820314e76adcd24ec960e4b667cb5d20f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/step_height.json"
+hash = "fd705e85b6b2742abec1c915fe48cee670b24b1a7663439919187fead1ee7a1b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/attributes/swim_speed.json"
+hash = "c48198af5f6c973737bdaf99a8423472cec005bce8c650101e8f99516d74a881"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/gems/gem_case.json"
+hash = "add10a5a2b83a6037b01f078f35b9a18606f1c9546e396525101427176a97bc4"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/gems/gem_cutting.json"
+hash = "0f259c775026e6bb820b8e431b4197f5373a721cd6ceedaf002daba980e3d0e7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/gems/gem_dust.json"
+hash = "8e231aab4c13c18cb52e0f429857036a6d3e24827572d2e43c7683b8e2646834"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/gems/gems.json"
+hash = "64457e2ead83e7a02d20f8e62fcb3ce401c76cec6519621879fac9ac72edc613"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/mobs/elites.json"
+hash = "77c3dd5ccbd46779edfe686b4a45dc7eff6617890fe8656e4cdbf8e8a19702b0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/mobs/invader_dungeons.json"
+hash = "ad2b5800943b632f215a6b1f9cb6dad9223e0d53c362b20b88a2a4986b616984"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/mobs/invader_items.json"
+hash = "39720f6fb438400210313c2e34bdc6f05ec3ac303afb6996895bc4a4569eaf06"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/mobs/invaders.json"
+hash = "351a883e8723833027570fa315ee0ec8a28a6e40d9b381a5f02cdbef536758a7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/rogue_spawners/brutal_spawners.json"
+hash = "0af7bdaef634d22dfb88423214d456d343ade500b35fd4af80ff6d0ae43275a0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/rogue_spawners/swarm_spawners.json"
+hash = "26bddbec5e3f3ab4c256d58653c8dec6fa3306894a098d3a09eb7de1fa0b73be"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/world_tiers/select_screen.json"
+hash = "c9b036c173752957240a768a423f23eb679553b171f4d85602821dd3dd846838"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/world_tiers/unlocking_tiers.json"
+hash = "e4be4606db6cbe88797c35ef3160a354c9c5ce5154478fcc84e2b8aad94e2f65"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/adventure/world_tiers/world_tiers.json"
+hash = "b3aef34fb0b9492ca83df156b21fad41610426f70805b39e30122e311b316f47"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/changes/enchantability.json"
+hash = "e39851759b68cc349a7a505c1d0a0801d1768c6008d2332b651a2b98008a5c3d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/changes/experience_costs.json"
+hash = "ed1c8e0d3e6c674a05aedfe4d4b31e6718995b1f42386d0c137044d867977302"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/changes/protection.json"
+hash = "bc674c48247a95598b4089d41657298bdc3ca2311905889c86b18c79eaf5a210"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/changes/sharpness.json"
+hash = "b707b2b21e0b3446a543901bb90203d462a3f52e209f629d1f05a9789578ef4f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/changes/shears.json"
+hash = "d42ee7a59fa7180e76dd0dbbc7f2e2f82ada12974c174d7b7b83b184b4bceef0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/changes/tridents.json"
+hash = "9a61b33b3f505e8df7f20f8de77672f62442b148db0dd20ef6f1f413c7b5b539"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/berserkers_fury.json"
+hash = "9b6077985e148e5f1cc9c1d795d6f9ce39c51c42807ebe4612fa70b11900c3fc"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/chainsaw.json"
+hash = "6630e7df4d745497c90cbc08a3179491bf9863c8a0788cc0d25c0cd0633ab614"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/chromatic.json"
+hash = "f36a6d57290e0c02105ebb51fbb4643f1239250d442325eda1d004660e688aad"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/crescendo.json"
+hash = "ae7c307cc4b2e62c76f820dafc4db9e1c85894e1dd2d5b79c4e31b823d56648a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/earths_boon.json"
+hash = "b3893a193aa1ccebe7a212d167181ad70f75c89d4c3de32cb3729b09d1473d06"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/endless_quiver.json"
+hash = "f7e2aed670efe4d4ab56b6222b162a1ba949b4d3e13c78441997b6137cec657e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/exploitation.json"
+hash = "851a482c046e77ff0c02ba8170e38efb166a77270d0496a2a0c7a1b047789404"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/growth_serum.json"
+hash = "7596ad6fc2d083754112eabf764d51f7a285f8618ac0f635228fea4d9388e70d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/icy_thorns.json"
+hash = "095b370c6780a8625df32fdeea72251e43fa412924972a5b56573a7c9fb5ec7b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/knowledge.json"
+hash = "92dd745d003bd681e30f919cc7e377f8040e331d5cb18824ff956f8f2d447635"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/life_mending.json"
+hash = "e1d9ff2a51cab9a9686fdc0969633af1fa4334e0ba6481484f1e9309173351d2"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/miners_fervor.json"
+hash = "bd69ca41797d94c727d2ef7087d06f35d4d9b783357d8ef3a9e13e49fd072de7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/natures_blessing.json"
+hash = "d41b52b53cc0355f3b4b8143c8ff5261871651924b88de097be7f9c978bd001e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/rebounding.json"
+hash = "6743b6cba4d143855a321c68982c6b12bba607564696e8bb4418ac8bc7f67725"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/reflective.json"
+hash = "27b22118d81619ce33c2295f2a90cf2ab08364b3d19d814194f73c1e7cd0f8cd"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/scavenger.json"
+hash = "7d8ed185027780bca9ececd2aa3c05a415d3e676cecf9a40cafdc9edbf150365"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/shield_bash.json"
+hash = "793a1f83aa474901cb5d3d114ba187b3575a8f8b5293de82c75ae3841c0e0b17"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/spearfishing.json"
+hash = "edf762665cdb2b590da2b504cb1661ecfa1f19dbf366aa28bc0eb62ed9c4afaa"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/stable_footing.json"
+hash = "c914543a9768a1e2c887db252f04b4c9b15a9789f43c56493ee8fcc17978392f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/tempting.json"
+hash = "af9a8a380d449ec3c2957214bd3f1130c00eac82bd4365cba75adcdb91e4b1c2"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/enchantments/types.json"
+hash = "b38db53d8f6cd80c08e84d73540326a9646fd76107e6179d8421844fa3dc4c80"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/progression/levels1_30.json"
+hash = "4bb5c1eb0064f550e2ad35d95e177fddd9f3ed8ef0dd4a5962f9167ae3ee94cf"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/progression/levels30_60.json"
+hash = "aae71a19b084fe1ad5ad680b68dc219fefe8a53555c8cbe21ae866b46524bb95"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/progression/levels60_80.json"
+hash = "2110313a2bc109e26a223e9bc1d78d1e11c239155689521e48da6c879e1b50f9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/progression/levels80_100.json"
+hash = "e5b4d1d1500e273c2299b6c823094b7cafd362e631255a139ce63110be713e9a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/table/enchantability.json"
+hash = "05fc0b07ed81577719352415fef4a89c7cb64b635a0fa598ac21da981dfa5d23"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/table/info.json"
+hash = "00ac0d31943970f90c93abca86483bc01ee32e17bd0e3080d15c3c4824a7856e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/table/infusion.json"
+hash = "e6d8198fc875cbd63215ba183430c0c43ea57f28277b91e11063efb6b9960b47"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/table/power.json"
+hash = "5bdd9824e8cc40e2894fb1614d0b79c3084a29f2b66ec53ce1f6e550ae987da3"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/table/seed.json"
+hash = "2ea7eb89cedf07380188e5395c7a6df70cc298afa4557ae170b0048442b94070"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/table/stats.json"
+hash = "c333e460a4f8b6c841246b8fa38a1c0ed1dd4771cf1bdba579666c45dbff627d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/utility/cobwebs.json"
+hash = "058ac6e27278dab1efdce7255be6f0ca8f13539be4d5e13fd5109f7ee8e2a36a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/utility/filtering.json"
+hash = "e6d0c53bc626da80758c0de6f29d913929b8af47c431b6c43fdcdac0d682ccb0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/utility/library.json"
+hash = "e8082aae236eacbaa71db5063a7663c1770286989869d39310dbff3f6642c5de"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/utility/scrapping.json"
+hash = "90b12fb49aeef0795dd23a73c2c822f708f5402d9eac1238ca6ed83f8cc18f9c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/utility/tomes.json"
+hash = "1776c3cb3da5feb7bfdf7bf0f39e4f99d6c99907fdb15fea0a1b91934bcc2673"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/enchanting/utility/treasure.json"
+hash = "c6f1c232f68ce4bcda58b5d202436724978d7eefcec902ddd21bd34c4f323416"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/charms/charm.json"
+hash = "03c6ee4843198e127ed0eebdb3a8a78e8fa4b4b54a63f51d44a31b5664e96801"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/charms/curios.json"
+hash = "9d794d3be842f24f6eb4081e0456e8d94afe25886a260b89155e295f0f29c44b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/charms/unbreakable.json"
+hash = "913e24609501cf9b1a8ffeb07b9d9246bdc2fa35a8c6c8eca6c2e80bcc6316da"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/effects/bleeding.json"
+hash = "51c2f5387aaf6d71ce66ff44beb85072b0512f28222d0f04cbf509a1a469f819"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/effects/grievous.json"
+hash = "15b967ce396c6ed084786bc80480045704ff47c3385b1e2757824a804e3c5ef2"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/effects/knowledge.json"
+hash = "e6ab523a185b2c73281c79f5202ee61dad4c7f9143b25baa4a72e2a2fb7d0f2c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/effects/sundering.json"
+hash = "ff01f240a2cb2114e2cc80dc15e09bb39713443d7e6de0d8f067a09d10702da3"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/effects/vitality.json"
+hash = "2a1ef8a7517c1a7dfc69766bc14ce3ef6a37a9ee4dcdfbc310350cbbc5d221a8"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/recipes/absorption.json"
+hash = "2cdeadf588ab67c563242f1482be3e83fbd433ef3514ed08ee8201124ca43c8e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/recipes/fatigue.json"
+hash = "0ca17cf852c92b344095820e278b118226731f6f9a5c214f36fdec1045224ee0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/recipes/haste.json"
+hash = "123dccb01006030e88fa4b163fc25d26a1dc0e01fdec96e4ceefb44cc098c45f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/recipes/resistance.json"
+hash = "65fc9d320ae4f41b46999b3db9ee71c5a3484d42e8c0303b62ee21424bc2ad36"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/recipes/wither.json"
+hash = "686132cdaeae4b7b466de21e2a6b72411bf34c5ce6f85d4c2bd0577606f11d0e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/potion/recipes/wither_wst.json"
+hash = "35b41222623ea381904f6a6813769eaca8f7dc457259feef0f45859992d226ae"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/spawner/capturing.json"
+hash = "3d5535cb114145bb0d8a36289864c500151657ea918ab6c8425b2d9047db1389"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/spawner/modifiers.json"
+hash = "94c7982a6eff1e05d20272e9d271a1b80273af9b7e7a933cdc5d93e00d000695"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/spawner/runes.json"
+hash = "d576f0e6d242e91e0cae53f0dad33ce55f19466fb75cc09a56d1566b446e02d6"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/spawner/spawners.json"
+hash = "be0f08f3bde8f5da669994c6fc1ba127bc5f65cc3b27d30f911b70bb6ebf0a6f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/spawner/stats.json"
+hash = "852b0a6df5a95c1c395c9e657bc5aff989fad9090a790d6ff8bf7f0584fc8d2f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/patchouli_books/apoth_chronicle/fr_fr/entries/village/wandering_trader.json"
+hash = "d953084c045d291b2d7e1bdd4da21294e10f87e4751aa317deb557cf5f295c6a"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/apothic_attributes/lang/fr_fr.json"
@@ -444,11 +970,19 @@ hash = "e0935815822d726fc79e63eaccb5d9fa6632a4a43a8bc5e977c814fb59179e52"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/apothic_enchanting/lang/fr_fr.json"
-hash = "5bb6255b26fce3b60ae950604e0ef15cfd0733db850a26f7391dc27d3dfb76d4"
+hash = "394014c51fb8f05dd52c0155aa5cced0e33ed390fb4154f0fcaecc1ed66588c9"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/apothic_spawners/lang/fr_fr.json"
-hash = "52ec25772c98e4de6621b14bdb9f12e7f3e4273c722bc84a57430b2cda2dcad0"
+hash = "a42159813d71689c1cfc37aeea0ae33f0529be00ebcebcbe2d322729e97b9166"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/aquamirae/lang/fr_fr.json"
+hash = "3d2d85c9cec17d73e8c7cfcc661bdd919427c2f65eac58bdc45eb0ca99e1df80"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/azurelib/lang/fr_fr.json"
+hash = "d66a49553960397c8df8832114ae3207d917044e6ffde324dfac94aab53fc84e"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/cataclysm/lang/fr_fr.json"
@@ -459,8 +993,28 @@ file = "resourcepacks/survie_potes_traductions/assets/cataclysm_spellbooks/lang/
 hash = "f03f4b1d168906c7b5ea63ad564eb589728f0306122d18a494a05831af4b0735"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/cloth-config2/lang/fr_fr.json"
+hash = "eedb2894e3bdcb8bd527366ba26bfa9300fd1a82c5e643b9fece74f9bc2e6b5e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/create/lang/fr_fr.json"
+hash = "3b08ad3da36dd8c8d57fbd4fde98c56d876f4df8bdd37eccf1f91deb59f2316c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/curios/lang/fr_fr.json"
+hash = "2fdc52ade7383efc7198bc9c38320976feea5bce8356b180c5d8ae586d4dd413"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/distanthorizons/lang/fr_fr.json"
+hash = "828bc3f1cffc1c8c0dd45668eb423aae71a28b8ead9414fc53feb6b931c3f9e9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/fragmentum/lang/fr_fr.json"
+hash = "f12cf92dd32232b463655dd8c52be8845af0ef9fcfca69e83c653aee4d3bcc8b"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/ftblibrary/lang/fr_fr.json"
-hash = "46f84ad84aadf752f2492d50af2da10529439879a9338a7bbae328e3dadee300"
+hash = "6af561632e0dd06b56876adc7cd28e0549e699e838b942d7fbc8bd9cac53555c"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/ftbquests/lang/fr_fr.json"
@@ -468,7 +1022,7 @@ hash = "cb7841651cbe243e9820f8175dff6a1b28d933aff538f7106e77c5ebb55387f9"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/ftbteams/lang/fr_fr.json"
-hash = "bed06f4013b183ff337e8f51879a1e13d158d92cfa124ad9ccfba2de03d2c161"
+hash = "1786717680d2e32f83cfb94763a4fa3a5f2914fe19974cb83b23e55dfc1f7cd8"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/hazennstuff/lang/fr_fr.json"
@@ -479,16 +1033,64 @@ file = "resourcepacks/survie_potes_traductions/assets/hazentouvelib/lang/fr_fr.j
 hash = "8ac40a452206403880218414c6d8bc76c772eb853066727bf8eb81b40c289d44"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/integrated_stronghold/lang/fr_fr.json"
+hash = "69830ad906f557daad4df10bdae7de259fab618ac0a8c6e4a02509d9760f22e5"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/iris/lang/fr_fr.json"
-hash = "589fa014ccaa6a661c4bd3f0f8ccb47fdca3b7742d57f3f02cdd58acaf8dbc91"
+hash = "dce5f956b483a47eb52c18645339c5593e334a021c6e7df2c0ed10784b6dfcc9"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/irons_apothic/lang/fr_fr.json"
-hash = "e776ac0041b375920d781073eb23cba71d21ac81b02347ebb5ed8ef2df34897d"
+hash = "da0d4cbd2ff8352ef83832eeec096d709c8df475cc0ee79943aeb55499cfa7c6"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_lib/lang/fr_fr.json"
+hash = "8e88d4ce8a9fb6014c0c619b711fffc185a72a7ffd1841415495a0417640eddb"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/lang/fr_fr.json"
-hash = "e27a0f283b9cc13b3f278a8daef62d5379ecb7375b4892b989423444e7dcbe8b"
+hash = "17098ad542077d2fc665deed5f91548e5f0fa9492baab1f34f8c321ac69b29fb"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/categories/root.json"
+hash = "18e630b19729264e000519021f6b8a96d478fe12dcd7166d5105ee260c808eee"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/progression/early_game.json"
+hash = "a7f39b50eeab7db675be2db69d6fd121d17f1daf9cc739aea3f60541e7dd2da9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/progression/ink.json"
+hash = "4c54ee65be387145b6caef39bca6937f8848e404b68c236929da168654c572c9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/progression/late_game.json"
+hash = "614e96c467a7170f693348b54942f394b155393c7dfce646d47de24d2473ef97"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/progression/mid_game.json"
+hash = "b0a259e9a866654057922fb91c0a50ec153995ef94e5f73614d4ea4d4fd72434"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/schools.json"
+hash = "08a58f0a9d1430e71d48b634443dcace7f91f87b0198f94b9c228558033ea605"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/spell_books/casting_implements.json"
+hash = "6528424a1ce1d74e2f49122db46dcdda9374bdf63f49a95cf9d50f2ad1793baa"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/spell_books/craftable_spell_books.json"
+hash = "c5adb3197845cfa106842b623cf9ec109a83ab08709a0efb3b556c61c547d256"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/spell_books/scrolls.json"
+hash = "be4af2bbbddb3c56186f29c097ee9e3ade1631d8ac9330393a2ee3aea4423513"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/entries/spell_books/uncraftable_spell_books.json"
+hash = "052b5e46eb9ce9eed25119b56521b616dc4b97586963f860fa1dd24ba390aac2"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/jade/lang/fr_fr.json"
@@ -496,7 +1098,27 @@ hash = "f9be8306ce0ba3828333064227e888c17dbcf62606844c131950faf3b7e2804c"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/jei/lang/fr_fr.json"
-hash = "565d3253355720b04a34f9e718a6c4f396ca915903465ae4d0701eda8ca91d4f"
+hash = "6e2609bebca11b164e1aa589a9a4fb9abf034fe29b52800c17b9bca397996f5e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/morevillagers/lang/fr_fr.json"
+hash = "e6d3e57907e09e9fcd573f1b67f588d3eeb7def052252488b52e3da73808e644"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/patchouli/lang/fr_fr.json"
+hash = "792246119e33b68c01bdc754fc3809f9d45ca43b744cec5a76dc137548ba42cd"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/placebo/lang/fr_fr.json"
+hash = "695bfbd9213e9fabdd459a7271925a58c32180fb0c9beca0094a6a8744d218cb"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/ponder/lang/fr_fr.json"
+hash = "66f1d6b483cb27b386e1cd5a759171eee92869839349fdbb1bd71ccc922ba434"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/quark/lang/fr_fr.json"
+hash = "7f2d731bfe9ef317b52786bb8c7d07316535b8c23e98cf15aefea27b5a0c8a82"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/sodium/lang/fr_fr.json"
@@ -504,7 +1126,7 @@ hash = "f7093cdca2d937ee70724ad21c32bf467bb19c6ba343020e2a5805bb16eef280"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/sophisticatedbackpacks/lang/fr_fr.json"
-hash = "70f1957b4500c632a972afbe301040d8df36602b5d0b71c195c7e125af32f6ad"
+hash = "f634992ed052ac7818de15779f603c6f74e4b4802da10cf705c69b8a9be97c68"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/sophisticatedcore/lang/fr_fr.json"
@@ -512,15 +1134,19 @@ hash = "3c499151759b871a59c566c61b64075079cb9df79678f193b2258f673f853177"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/waystones/lang/fr_fr.json"
-hash = "eec089edee6dc56fb791c4bd03d5d501597c85885232d6ff597993146bee20a1"
+hash = "499f02c85d0681de05b5354c88e69d66c21ccccfe38977c80eb461c5fde224f1"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/xaerobetterpvp/lang/fr_fr.json"
+hash = "d337ee2cc0b6d1fae418447c418cbd02883ced423d1cc06dd6cd3cf01c4b2da7"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/xaerolib/lang/fr_fr.json"
-hash = "1fc52fc93cba228ffa49c8e2da05d8bad1f64c6249ef0590e4143f0f3acfab72"
+hash = "568c4b8ee83e716ab0ace046d63def4f0b5411575c72e80d76e3aa6b738a7be9"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/xaerominimap/lang/fr_fr.json"
-hash = "a9d46cbaffaaa2cc6454a9bbfe05eabdc37fbd27e2b79bada49784617e2762d6"
+hash = "531ae85e2fb78756851e564a80bb35b71a2229f42d8b085a6c8dcf3adcb6c3e6"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/xaeroworldmap/lang/fr_fr.json"

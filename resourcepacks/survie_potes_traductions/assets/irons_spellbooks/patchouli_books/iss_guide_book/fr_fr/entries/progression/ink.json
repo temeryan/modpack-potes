@@ -1,0 +1,38 @@
+{
+  "name": "Encre",
+  "icon": "irons_spellbooks:epic_ink",
+  "category": "irons_spellbooks:root",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:common_ink",
+      "text": "La plus commune des encres (d'où son nom) : l'encre commune permet de fabriquer les sorts de plus bas niveau. Si le niveau le plus bas d'un sort est au-dessus de commun, on ne peut pas le fabriquer avec de l'encre commune. Il en va de même pour toutes les autres encres."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:uncommon_ink",
+      "text": "Moins commune que la commune, elle permet de fabriquer des sorts un peu plus puissants."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:rare_ink",
+      "text": "L'encre rare se trouve régulièrement dans les coffres au trésor magiques ou en tuant des créatures qui lancent des sorts."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:epic_ink",
+      "text": "Le meilleur moyen d'obtenir de l'encre épique, et toutes les encres de haute rareté, reste les trésors magiques ou les créatures qui lancent des sorts."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:legendary_ink",
+      "text": "L'encre la plus rare : elle fabrique les sorts les plus puissants. Attention, certains sorts ont plusieurs niveaux légendaires, qu'il faut obtenir avec l'enclume arcanique."
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

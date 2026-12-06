@@ -1,0 +1,19 @@
+{
+    "name": "Célérité",
+    "icon": "minecraft:textures/mob_effect/haste.png",
+    "category": "apotheosis:potion/recipes",
+    "flag": "apotheosis:potion",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(9)Célérité$() est un autre effet utile qui n'a pas de recette en vanilla.$(p)Chaque niveau donne +20 % de vitesse de minage."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "title": "Recette d'alchimie",
+            "item": "minecraft:mushroom_stew",
+            "text": "Cette potion s'obtient avec une potion étrange et du soupe de champignons.$(p)Elle peut être prolongée, renforcée ou rendue jetable avec les ingrédients habituels."
+        }
+    ]
+}

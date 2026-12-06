@@ -1,0 +1,17 @@
+{
+  "name": "Fureur du berserker",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(4)Fureur du berserker$() est un enchantement Corrompu applicable aux plastrons.$(p)Avec cet enchantement, quand vous subissez des dégâts, vous subissez des dégâts supplémentaires et recevez Résistance, Rapidité et Force."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le déclenchement exige des dégâts infligés par un attaquant et a un temps de recharge.$(p)Les dégâts subis augmentent de façon exponentielle avec le niveau et ignorent l'armure et Résistance.$(p)Les effets durent 25 secondes, avec une puissance égale au niveau."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "Poussière de gemme",
+    "icon": "apotheosis:gem_dust",
+    "category": "apotheosis:adventure/gems",
+    "flag": "apotheosis:adventure",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:gem_dust",
+            "link_recipe": true,
+            "text": "Toutes les gemmes apothiques peuvent être réduites en $(br)$(9)poussière de gemme$() en les broyant.$(p)Une méthode consiste à les écraser avec une enclume $(br)dans le monde."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:salvaging_table",
+            "title": "Récupérer des gemmes",
+            "text": "Une fois que vous avez broyé quelques gemmes avec une enclume, vous pouvez fabriquer et utiliser la $(9)table de récupération$() à la place."
+        }
+    ]
+}

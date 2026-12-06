@@ -1,0 +1,17 @@
+{
+    "name": "Vitalité débordante",
+    "icon": "apothic_attributes:textures/mob_effect/vitality.png",
+    "category": "apotheosis:potion/effects",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(9)Vitalité débordante$() est un effet bénéfique, donné par la potion de vitalité débordante.$(p)Tant qu'il agit, tous les soins reçus sont augmentés."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Les soins sont augmentés de 20 % par niveau."
+        }
+    ]
+}

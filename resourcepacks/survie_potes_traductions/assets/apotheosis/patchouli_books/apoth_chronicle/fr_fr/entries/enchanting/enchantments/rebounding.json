@@ -1,0 +1,13 @@
+{
+  "name": "Rebond",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Rebond$() est un enchantement pour plastrons et jambières.$(p)Les attaquants proches au corps à corps sont projetés loin du porteur.$(p)Les niveaux plus élevés augmentent la distance."
+    }
+  ]
+}

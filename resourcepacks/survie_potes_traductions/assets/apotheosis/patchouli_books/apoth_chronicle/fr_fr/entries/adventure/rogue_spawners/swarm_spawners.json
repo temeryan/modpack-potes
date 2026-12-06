@@ -1,0 +1,13 @@
+{
+    "name": "Générateurs d'essaim",
+    "icon": "minecraft:spider_eye",
+    "category": "apotheosis:adventure/rogue_spawners",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Un générateur d'essaim est un type ignoble de générateur sauvage qui fait apparaître très vite des créatures en grand nombre.$(p)Ils se limitent en général à des créatures faibles, souvent des arachnides : ils ne sont donc pas terriblement écrasants."
+        }
+    ]
+}

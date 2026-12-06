@@ -1,0 +1,7 @@
+{
+    "name": "Nouveaux enchantements",
+    "description": "Chaque entrée de cette section détaille un nouvel enchantement ajouté par Apothic Enchanting.$(p)Les enchantements des autres mods apothiques, comme Capture, sont traités dans leurs propres sections.",
+    "icon": "minecraft:enchanted_book",
+    "flag": "apotheosis:enchanting",
+    "parent": "apotheosis:enchanting/enchanting"
+}

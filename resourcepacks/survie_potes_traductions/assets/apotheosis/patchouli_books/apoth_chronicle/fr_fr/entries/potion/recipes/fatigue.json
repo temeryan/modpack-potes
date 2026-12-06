@@ -1,0 +1,19 @@
+{
+    "name": "Fatigue",
+    "icon": "minecraft:textures/mob_effect/mining_fatigue.png",
+    "category": "apotheosis:potion/recipes",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(c)Fatigue$() est un effet négatif que seuls les gardiens anciens infligent normalement.$(p)Tant qu'il agit, votre vitesse de minage tombe à 30 % au niveau I, et à 9 % au niveau II."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "title": "Recette d'alchimie",
+            "item": "minecraft:fermented_spider_eye",
+            "text": "Cette potion s'obtient avec une $(9)potion de célérité$() et un œil d'araignée fermenté.$(p)Elle peut être prolongée, renforcée ou rendue jetable avec les ingrédients habituels."
+        }
+    ]
+}

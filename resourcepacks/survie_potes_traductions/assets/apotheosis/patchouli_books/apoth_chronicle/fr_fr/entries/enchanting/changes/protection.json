@@ -1,0 +1,25 @@
+{
+  "name": "Protection",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Protection$() n'est plus incompatible avec les variantes de protection.$(p)Vous pouvez donc avoir $(9)Protection$() et un autre enchantement défensif normalement incompatible."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour compenser, l'efficacité des enchantements de protection est légèrement modifiée.$(p)Pour comprendre comment, il faut un peu connaître le fonctionnement de la protection, et un peu de maths.$(p)Commençons par le point de réduction des dégâts (RD), la statistique dont profitent tous les enchantements défensifs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'enchantement $(9)Protection$() donne 1 point contre tous les types de dégâts.$(p)Les enchantements spécialisés donnent 2 points contre un type précis.$(p)$(9)Chute amortie$() donne 3 points contre les dégâts de chute."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dans Apotheosis, chaque point de protection donne 2,5 % de réduction des dégâts, jusqu'à 85 %.$(p)En vanilla, chaque point donne 4 % de réduction des dégâts, jusqu'à 80 %."
+    }
+  ]
+}

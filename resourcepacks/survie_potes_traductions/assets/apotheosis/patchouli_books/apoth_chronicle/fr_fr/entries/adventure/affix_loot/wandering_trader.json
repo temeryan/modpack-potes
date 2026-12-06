@@ -1,0 +1,25 @@
+{
+    "name": "Marchand ambulant",
+    "icon": "minecraft:emerald",
+    "category": "apotheosis:adventure/affix_loot",
+    "flag": "apotheosis:adventure",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Avez-vous déjà croisé un de ces marchands louches qui débarquent sur votre pelouse ?$(p)On les appelle les $(9)marchands ambulants$().$(p)En général, ils ne vendent que des déchets."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Mais Apotheosis ajoute une foule de nouveaux échanges à leurs tables, si bien qu'ils valent vraiment la peine.$(p)On y trouve des objets comme des $(9)balises$() et des $(9)totems d'immortalité$(), ainsi que des $(9)objets à affixes$() aléatoires, payés en émeraudes plus leur matériau de réparation."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Aux paliers $(9)Sommet$() et $(9)Apogée$(), les marchands peuvent aussi proposer du puissant équipement prédéfini. La plupart nécessite Apothic Enchanting ou Apothic Spawners."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Apotheosis fait aussi apparaître les marchands ambulants plus souvent, pour moins longtemps, et leur permet d'apparaître sous terre (configurable)."
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tranchant",
+  "icon": "minecraft:netherite_sword",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Tranchant$() n'est plus incompatible avec les autres enchantements de dégâts.$(p)Vous pouvez donc avoir $(9)Tranchant$() et un autre enchantement de dégâts normalement incompatible."
+    }
+  ]
+}

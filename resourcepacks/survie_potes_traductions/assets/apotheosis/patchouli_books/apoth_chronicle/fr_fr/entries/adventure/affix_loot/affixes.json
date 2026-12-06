@@ -1,0 +1,43 @@
+{
+    "name": "Affixes",
+    "icon": "minecraft:experience_bottle",
+    "category": "apotheosis:adventure/affix_loot",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Un $(6)affixe$() est le moteur des objets à affixes. Chaque affixe ressemble beaucoup à un enchantement : il confère un bonus précis à l'objet qui le porte.$(p)Ce livre ne liste pas tous les affixes, c'est à vous de les découvrir, mais il vous aidera à les comprendre."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Types d'affixes",
+            "text": "Il existe plusieurs types d'affixes, chacun offrant un ensemble précis de fonctions.$(p)Les types d'affixes appliqués à un objet dépendent de sa $(l:apotheosis:adventure/affix_loot/rarities)rareté$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Affixes de statistique",
+            "text": "Les affixes les plus courants sont les affixes de statistique.$(p)Ces affixes simples donnent un bonus à un attribut précis et existent à toutes les raretés. Les raretés supérieures reçoivent davantage d'affixes de statistique."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Affixes d'effet",
+            "text": "Les affixes d'effet sont les plus variés. Ils peuvent ajouter toutes sortes de fonctions à vos objets, du simple bonus pratique au puissant effet de combat.$(p)Ils apparaissent à partir des objets $(#33FF33)peu communs$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Affixes de capacité",
+            "text": "Les capacités sont les affixes les plus puissants et ont souvent une recharge (indiquée par un sablier) qui tient compte de la réduction de recharge.$(p)Chaque objet épique et mythique en porte exactement une."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Emplacements",
+            "text": "Un emplacement est un type d'affixe spécial qui sert simplement de réceptacle à une $(l:apotheosis:adventure/gems/gems)gemme$().$(p)Les gemmes peuvent conférer de grands bonus, mais sont parfois difficiles à trouver.$(p)On peut aussi ajouter des emplacements avec un $(9)sceau d'emplacement de gemme$(), jusqu'à deux par objet."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "L'affixe de durabilité",
+            "text": "L'affixe de durabilité rend un objet plus résistant à l'usure ; la plupart des objets rares et au-delà le portent. Plus rarement, un objet mythique peut être incassable à la place.$(p)Il s'applique après toutes les autres résistances à l'usure : il se multiplie donc avec Solidité."
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "name": "Dégâts critiques",
+    "icon": "minecraft:netherite_axe",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Les $(9)dégâts critiques$() sont le multiplicateur de dégâts de vos coups critiques.$(p)Les critiques en sautant utilisent aussi vos dégâts critiques au lieu du multiplicateur habituel de 1,5x.$(p)On les trouve sur les armes."
+        }
+    ]
+}

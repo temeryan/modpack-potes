@@ -1,0 +1,135 @@
+{
+    "name": "Runes de générateur",
+    "icon": "apotheosis:spawner_rune",
+    "category": "apotheosis:spawner/spawner",
+    "flag": "apotheosis:spawner",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Après avoir lu la page sur les $(l:apotheosis:spawner/stats)statistiques de générateur$(), vous vous demandez sans doute comment les changer.$(p)Voici les $(9)runes de générateur$(). Tenez une rune et faites un clic droit sur un $(9)générateur de créatures$() pour l'appliquer.$(p)Chaque rune et son effet sont visibles dans JEI, dans les utilisations des générateurs."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:spawner_chain",
+            "title": "Chaînes de générateur",
+            "text": "Les runes se forgent à partir de $(9)chaînes de générateur$(), lâchées quand un générateur est détruit par une explosion.$(p)La première explosion déclenche une réaction en chaîne. Quelques secondes plus tard, il explose, jonchant le sol de la créature stockée et de nombreuses chaînes."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:spawner_rune",
+            "title": "Runes vierges",
+            "text": "Une fois quelques chaînes en main, commencez par fabriquer des $(9)runes de générateur$() vierges."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Runes d'amélioration",
+            "text": "Il existe quatre runes d'amélioration principales, une pour chaque palier du monde au-dessus de Havre.$(p)Ces runes modifient les statistiques principales : délai d'apparition min./max., nombre d'apparitions, entités max. et portée d'activation."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Rune du pionnier",
+            "recipe": "apotheosis:frontier_spawner_upgrade_rune",
+            "text": "Chaque rune de palier se fabrique autour du $(9)matériau de rareté$() de ce palier."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Rune du voyageur",
+            "recipe": "apotheosis:ascent_spawner_upgrade_rune",
+            "text": "Les améliorations des statistiques principales augmentent avec le palier de la rune."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Rune de l'alpiniste",
+            "recipe": "apotheosis:summit_spawner_upgrade_rune",
+            "text": "Les runes supérieures nécessitent une $(9)rune de générateur infusée$() et des matériaux plus rares."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Rune tonnante",
+            "recipe": "apotheosis:pinnacle_spawner_upgrade_rune",
+            "text": "La rune ultime fera de votre générateur une machine à créatures inarrêtable."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Runes de statistique",
+            "text": "Modifier les autres statistiques (non principales) demande une rune dédiée à cette statistique. Chaque statistique a sa rune, dont le coût dépend de la force de l'effet."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Portée d'apparition",
+            "recipe": "apotheosis:spawn_range_spawner_rune",
+            "text": "Cette rune change la portée d'apparition d'un générateur."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Contrôle",
+            "recipe": "apotheosis:redstone_control_spawner_rune",
+            "text": "Cette rune donne à un générateur un contrôle par redstone. Le générateur ne fonctionne plus sans signal de redstone."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Crépuscule éternel",
+            "recipe": "apotheosis:ignore_light_spawner_rune",
+            "text": "Cette rune fait ignorer le niveau de lumière lors de l'apparition des créatures.$(p)Les créatures de l'ombre peuvent apparaître à la lumière, et inversement."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Silence !",
+            "recipe": "apotheosis:silent_spawner_rune",
+            "text": "Cette rune rend muettes toutes les créatures générées.$(p)Pas de bruits de blessure, pas de bruits ambiants, rien."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "La fontaine de jouvence",
+            "recipe": "apotheosis:youthful_spawner_rune",
+            "text": "Cette rune fait apparaître les créatures générées sous leur forme de bébé.$(p)Si elles en ont une, bien sûr. Sinon, rien ne se passe."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Brûlez-les tous !",
+            "recipe": "apotheosis:burning_spawner_rune",
+            "text": "Cette rune met le feu aux créatures générées.$(p)Évidemment, cela ne marche pas si la créature est insensible au feu."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:infused_spawner_rune",
+            "title": "Runes infusées",
+            "text": "Les runes plus puissantes nécessitent une $(9)rune de générateur infusée$(), créée par enchantement par infusion."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Cerveau vidé",
+            "recipe": "apotheosis:no_ai_spawner_rune",
+            "text": "Cette rune infusée fait apparaître les créatures sans aucune IA.$(p)Contrairement aux « vraies » créatures sans IA, elles peuvent encore être poussées."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Défier toute logique",
+            "recipe": "apotheosis:ignore_conditions_spawner_rune",
+            "text": "Cette rune infusée est une amélioration directe de la $(9)rune du crépuscule éternel$().$(p)Toutes les conditions d'apparition, lumière comprise, sont ignorées. Il faut tout de même de l'espace libre."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Seul au monde",
+            "recipe": "apotheosis:ignore_players_spawner_rune",
+            "text": "Cette rune infusée permet au générateur de fonctionner sans joueur à proximité.$(p)Les créatures risquent de se sentir seules."
+        },
+        {
+            "type": "patchouli:crafting",
+            "title": "Encore et encore",
+            "recipe": "apotheosis:echoing_spawner_rune",
+            "text": "Cette rune infusée donne Écho : les créatures générées lâchent un exemplaire supplémentaire de leur butin.$(p)Elle peut être appliquée plusieurs fois."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Runes inversées",
+            "text": "Tenez du $(9)quartz du Nether$() dans votre main secondaire en appliquant une rune pour inverser son effet.$(p)Le quartz n'est pas consommé.$(p)Les runes de palier ne peuvent pas être inversées."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Remarques",
+            "text": "Les runes de statistique respectent les plafonds affichés dans JEI, tandis que les runes de palier fixent directement les valeurs.$(p)Maintenez Maj sur un générateur (objet) pour voir ses statistiques."
+        }
+    ]
+}

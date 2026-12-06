@@ -1,0 +1,28 @@
+{
+  "name": "Types d'enchantements",
+  "icon": "minecraft:emerald",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vous remarquerez peut-être que certains enchantements ont un nom d'une autre couleur.$(p)C'est parce qu'Apotheosis ajoute trois nouvelles sous-catégories d'enchantements.$(p)Chaque sous-catégorie a son propre thème."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chef-d'œuvre",
+      "text": "Les enchantements $(2)Chef-d'œuvre$() sont les plus puissants et les plus rares.$(p)Ils exigent en général une $(#CC00CC)puissance finale$() élevée."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tordu",
+      "text": "Les enchantements $(5)Tordus$() ont toujours un effet positif et un effet négatif."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Corrompu",
+      "text": "Les enchantements $(4)Corrompus$() coûtent de la vie pour produire leur effet.$(p)Ils sont considérés comme des $(c)malédictions$()."
+    }
+  ]
+}

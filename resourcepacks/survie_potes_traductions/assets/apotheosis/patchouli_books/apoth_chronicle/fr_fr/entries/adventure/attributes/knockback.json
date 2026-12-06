@@ -1,0 +1,17 @@
+{
+    "name": "Recul d'attaque",
+    "icon": "minecraft:piston",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Le $(9)recul d'attaque$() est la distance à laquelle vous repoussez les ennemis en les attaquant.$(p)Chaque point repousse les ennemis touchés d'un demi-bloc.$(p)Les armes de corps à corps peuvent donner cette statistique."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "L'enchantement Recul donne un bonus équivalent à cette statistique, mais il ne compte pas dans le plafond de valeur maximale."
+        }
+    ]
+}

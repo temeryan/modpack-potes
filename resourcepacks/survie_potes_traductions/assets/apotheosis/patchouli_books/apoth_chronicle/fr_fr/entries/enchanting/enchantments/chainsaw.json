@@ -1,0 +1,13 @@
+{
+  "name": "Tronçonneuse",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Tronçonneuse$() est un enchantement Chef-d'œuvre applicable aux haches.$(p)Quand vous coupez un arbre, l'arbre entier est récolté.$(p)Cela consomme la durabilité de la hache."
+    }
+  ]
+}

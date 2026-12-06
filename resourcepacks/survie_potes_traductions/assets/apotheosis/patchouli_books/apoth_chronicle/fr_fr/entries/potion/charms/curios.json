@@ -1,0 +1,13 @@
+{
+    "name": "Curios",
+    "icon": "curios:textures/slot/empty_charm_slot.png",
+    "category": "apotheosis:potion/charms",
+    "flag": "&apotheosis:potion,apotheosis:curiosloaded",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Si $(9)Curios$() est installé, vous pouvez équiper les charmes de potion dans l'emplacement $(9)Bibelot$().$(p)Ils y fonctionnent de la même façon que dans l'inventaire."
+        }
+    ]
+}

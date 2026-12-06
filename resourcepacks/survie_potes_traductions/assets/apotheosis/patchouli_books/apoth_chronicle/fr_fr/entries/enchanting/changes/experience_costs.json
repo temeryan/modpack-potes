@@ -1,0 +1,17 @@
+{
+  "name": "Coûts en expérience",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En vanilla, ce qui coûte des niveaux (tables d'enchantement et enclumes) vous retire un nombre fixe de niveaux, quel que soit le nombre de niveaux que vous avez.$(p)Apotheosis fait payer aux deux la quantité d'expérience « optimale »."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "À la table d'enchantement, vous payez l'expérience comme si vous aviez toujours exactement le nombre de niveaux requis pour cet enchantement.$(p)Même principe pour l'enclume, sauf que le coût se compte depuis zéro (au lieu des N derniers niveaux seulement)."
+    }
+  ]
+}

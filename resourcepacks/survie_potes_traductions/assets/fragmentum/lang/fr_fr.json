@@ -1,0 +1,9 @@
+{
+  "config.fragmentum.anyReloadWrapper": "%s\n\n§6⚠ Cette option nécessite de recharger le monde ou la commande /reload pour s'appliquer !",
+  "config.fragmentum.worldReloadWrapper": "%s\n\n§6⚠ Cette option nécessite de recharger le monde pour s'appliquer !",
+  "config.fragmentum.format.seconds": "%s seconde(s)",
+  "config.fragmentum.format.minutes": "%s minute(s)",
+  "config.fragmentum.format.blocks": "%s bloc(s)",
+  "config.fragmentum.format.chunks": "%s chunk(s)",
+  "config.fragmentum.format.potency.3": "IV"
+}

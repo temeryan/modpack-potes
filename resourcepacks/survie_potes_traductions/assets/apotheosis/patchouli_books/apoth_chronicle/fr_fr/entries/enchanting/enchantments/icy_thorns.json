@@ -1,0 +1,13 @@
+{
+  "name": "Épines glaciales",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Épines glaciales$() est un enchantement de plastron.$(p)Il inflige Lenteur aux attaquants. La probabilité et la puissance de l'effet augmentent avec le niveau de l'enchantement.$(p)Il est incompatible avec $(9)Épines$()."
+    }
+  ]
+}

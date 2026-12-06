@@ -1,0 +1,13 @@
+{
+    "name": "Dégâts de feu",
+    "icon": "minecraft:blaze_powder",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Les $(9)dégâts de feu$() sont des dégâts magiques bonus ajoutés aux attaques au corps à corps. Ils enflamment aussi la cible un court instant ; plus les dégâts sont élevés, plus le feu dure.$(p)On les trouve sur les armes de corps à corps."
+        }
+    ]
+}

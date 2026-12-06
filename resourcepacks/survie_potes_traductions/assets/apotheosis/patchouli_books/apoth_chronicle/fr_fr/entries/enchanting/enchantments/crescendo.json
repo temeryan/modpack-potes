@@ -1,0 +1,13 @@
+{
+  "name": "Crescendo de carreaux",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Crescendo de carreaux$() est un enchantement Chef-d'œuvre pour arbalètes.$(p)Chaque niveau de cet enchantement vous donne un tir supplémentaire par rechargement.$(p)Les tirs supplémentaires ne consomment pas de munitions."
+    }
+  ]
+}

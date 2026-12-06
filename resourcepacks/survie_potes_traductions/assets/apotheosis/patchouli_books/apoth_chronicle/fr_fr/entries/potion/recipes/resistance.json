@@ -1,0 +1,19 @@
+{
+    "name": "Résistance",
+    "icon": "minecraft:textures/mob_effect/resistance.png",
+    "category": "apotheosis:potion/recipes",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(9)Résistance$() est un effet plutôt utile qui n'a pas de recette en vanilla.$(p)Chaque niveau donne +20 % de réduction des dégâts, quelle que soit leur source.$(p)Il vous faudra aussi cette potion pour fabriquer les potions de $(l:apotheosis:potion/effects/sundering)fragilisation$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "title": "Recette d'alchimie",
+            "item": "minecraft:shulker_shell",
+            "text": "Cette potion s'obtient avec une potion étrange et une carapace de shulker.$(p)Elle peut être prolongée, renforcée ou rendue jetable avec les ingrédients habituels."
+        }
+    ]
+}

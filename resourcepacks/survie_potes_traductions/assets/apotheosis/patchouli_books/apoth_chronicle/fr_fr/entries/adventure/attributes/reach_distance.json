@@ -1,0 +1,13 @@
+{
+    "name": "Portée d'interaction avec les blocs",
+    "icon": "minecraft:iron_pickaxe",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Votre $(9)portée d'interaction avec les blocs$() est la distance maximale à laquelle vous pouvez atteindre un bloc. Quand vous pouvez atteindre un objet, vous pouvez interagir avec lui, ou le casser si c'est un bloc.$(p)On la trouve en général sur les outils qui cassent des blocs, car elle n'est pas utile aux armes."
+        }
+    ]
+}

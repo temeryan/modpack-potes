@@ -1,0 +1,7 @@
+{
+    "name": "Objets utilitaires",
+    "description": "Cette section détaille tous les outils divers qui facilitent l'enchantement.",
+    "icon": "apothic_enchanting:library",
+    "flag": "apotheosis:enchanting",
+    "parent": "apotheosis:enchanting/enchanting"
+}

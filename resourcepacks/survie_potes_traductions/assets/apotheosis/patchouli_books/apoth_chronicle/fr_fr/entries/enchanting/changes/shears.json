@@ -1,0 +1,13 @@
+{
+  "name": "Cisailles",
+  "icon": "minecraft:shears",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En plus des nouveaux enchantements, les cisailles peuvent désormais recevoir $(9)Solidité$(), $(9)Efficacité$() et $(9)Fortune$()."
+    }
+  ]
+}

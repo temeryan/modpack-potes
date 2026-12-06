@@ -1,0 +1,6 @@
+{
+    "name": "Générateurs",
+    "description": "$(9)Apothic Spawners$() vous permet de déplacer et de modifier les $(9)générateurs de créatures$().$(p)Apotheosis remplace ses recettes d'amélioration par des runes de générateur.",
+    "icon": "minecraft:spawner",
+    "flag": "apotheosis:spawner"
+}

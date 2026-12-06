@@ -1,0 +1,36 @@
+{
+  "name": "Bibliothèque d'enchantements",
+  "icon": "apothic_enchanting:library",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Une bibliothèque d'enchantement est un système de stockage d'enchantements.$(p)Insérez des livres enchantés : chaque enchantement du livre est stocké sous forme de points."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chaque bibliothèque a une $(6)capacité de niveau$(), le plus haut niveau d'enchantement qu'elle peut stocker.$(p)Les enchantements en excès sont perdus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cliquer sur un enchantement stocké en extrait un niveau.$(p)Maj + clic sur un enchantement stocké en extrait autant de niveaux que possible.$(p)Des livres sont créés dans l'emplacement de sortie au besoin."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Vous pouvez aussi placer un $(9)livre enchanté$() dans l'emplacement de sortie pour lui ajouter des enchantements.$(p)La bibliothèque retient le niveau maximal jamais inséré pour chaque enchantement, et ne peut pas extraire au-delà."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:library",
+      "text": "La $(9)Bibliothèque d'enchantements$() standard a une $(6)capacité de niveau$() de seize (XVI)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apothic_enchanting:ender_library",
+      "link_recipe": true,
+      "text": "La $(9)Bibliothèque d'Alexandrie$() a une $(6)capacité de niveau$() de trente et un (XXXI).$(p)Elle ne se fabrique pas directement : elle s'obtient par $(l:apotheosis:enchanting/table/infusion)enchantement par infusion$()."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+    "name": "Modificateurs de générateur",
+    "icon": "minecraft:clock",
+    "category": "apotheosis:spawner/spawner",
+    "flag": "apotheosis:spawner",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Après avoir lu la page sur les $(l:apotheosis:spawner/stats)statistiques de générateur$(), vous vous demandez sans doute comment les changer.$(p)Voici les $(9)modificateurs de générateur$(), un système pour modifier les générateurs.$(p)Un modificateur se compose d'un ou deux objets et produit un changement précis des statistiques d'un générateur."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Voir les modificateurs",
+            "text": "Tous les modificateurs sont visibles dans JEI.$(p)Consultez les utilisations et les recettes des $(9)générateurs de créatures$(), ou les utilisations des objets modificateurs.$(p)Il y a beaucoup d'infobulles, alors explorez."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Notation",
+            "text": "Dans JEI, les changements de statistiques sont notés$(br)$(9)+/- X statistique$().$(p)Certaines statistiques n'ont pas de valeur numérique ; elles s'affichent alors $(9)+/- statistique$().$(p)Dans les infobulles, les statistiques non numériques ne s'affichent que si l'option est activée."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Plafonds des modificateurs",
+            "text": "Certains modificateurs ne peuvent pas réduire ou augmenter une statistique au-delà d'une certaine valeur.$(p)Ces limites sont indiquées dans l'infobulle de la statistique concernée dans JEI.$(p)Elles sont propres à chaque modificateur : deux modificateurs peuvent avoir des plafonds différents pour la même statistique."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Appliquer un modificateur",
+            "text": "Pour appliquer un modificateur, tenez simplement les objets voulus en main et faites un clic droit sur le $(9)générateur de créatures$().$(p)Si la modification réussit, les objets sont consommés.$(p)L'objet principal est toujours consommé, mais l'objet secondaire ne l'est pas forcément."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Même si JEI indique que les objets doivent être tenus dans une main précise, ce n'est pas obligatoire.$(p)Vous pouvez appliquer un modificateur tant que vous tenez les objets en main, peu importe laquelle."
+        }
+    ]
+}

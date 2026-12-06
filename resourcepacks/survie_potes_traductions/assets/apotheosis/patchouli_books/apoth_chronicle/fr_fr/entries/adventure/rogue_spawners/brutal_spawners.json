@@ -1,0 +1,17 @@
+{
+    "name": "Générateurs brutaux",
+    "icon": "minecraft:zombie_head",
+    "category": "apotheosis:adventure/rogue_spawners",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Un générateur brutal est un type de générateur sauvage qui fait apparaître des créatures plus fortes que d'habitude.$(p)Ces créatures ont plus de vie, de vitesse et de dégâts que leurs versions habituelles, et résistent au feu."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Le seul avantage : ces générateurs mettent longtemps avant d'invoquer des renforts."
+        }
+    ]
+}

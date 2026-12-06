@@ -37,5 +37,6 @@
   "gui.xaero_default_enforced_profile": "Profil imposé par défaut",
   "gui.xaero_box_default_enforced_profile": "L'ID du profil de configuration serveur dont les valeurs sont imposées aux joueurs par défaut.",
   "gui.xaero_ignore_enforcement_if_edit_permission": "Ignorer l'imposé si éditeur",
-  "gui.xaero_box_ignore_enforcement_if_edit_permission": "Indique si vous ignorez les valeurs de configuration normalement imposées par le serveur, si vous avez la permission de modifier les profils serveur (par exemple si vous êtes opérateur). La valeur de cette option (« Ignorer l'imposé si éditeur ») reste toutefois toujours imposée, ce qui permet aux propriétaires de serveur de désactiver cette fonction s'ils le souhaitent et complique un peu le contournement des valeurs imposées par les tricheurs."
+  "gui.xaero_box_ignore_enforcement_if_edit_permission": "Indique si vous ignorez les valeurs de configuration normalement imposées par le serveur, si vous avez la permission de modifier les profils serveur (par exemple si vous êtes opérateur). La valeur de cette option (« Ignorer l'imposé si éditeur ») reste toutefois toujours imposée, ce qui permet aux propriétaires de serveur de désactiver cette fonction s'ils le souhaitent et complique un peu le contournement des valeurs imposées par les tricheurs.",
+  "gui.xaero_previous": "<< Précédent"
 }

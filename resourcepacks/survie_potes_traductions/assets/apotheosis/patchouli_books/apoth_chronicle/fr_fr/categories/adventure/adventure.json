@@ -1,0 +1,6 @@
+{
+    "name": "Aventure",
+    "description": "Apotheosis vous permet de vous équiper d'objets de butin générés aléatoirement, dotés de puissants bonus.$(p)Mais prenez garde : de nouveaux ennemis rôdent aussi.",
+    "icon": "minecraft:netherite_sword",
+    "flag": "apotheosis:adventure"
+}

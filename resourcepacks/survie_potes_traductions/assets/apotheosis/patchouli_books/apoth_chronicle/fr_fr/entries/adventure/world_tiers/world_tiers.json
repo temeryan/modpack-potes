@@ -1,0 +1,37 @@
+{
+    "name": "Paliers du monde",
+    "icon": "apotheosis:textures/gui/book/summit_icon.png",
+    "category": "apotheosis:adventure/world_tiers",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Un $(6)palier du monde$() est un modificateur de puissance du monde propre à chaque joueur. Chaque palier détermine le type de contenu qui apparaît, la force des ennemis, les bonus que vous pouvez recevoir, et plus encore."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Les paliers",
+            "text": "Il y a cinq paliers, chacun augmentant la difficulté du monde et les récompenses disponibles par rapport au précédent.$(p)Ce sont $(9)Havre$(), $(9)Frontière$(), $(9)Ascension$(), $(9)Sommet$() et $(9)Apogée$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Augmentations de palier",
+            "text": "Chaque palier a des augmentations : des modificateurs appliqués aux joueurs de ce palier et/ou aux créatures apparues dans ce palier.$(p)Parmi elles, une limite à votre $(eterna) d'enchantement maximale, et une réduction des dégâts pour les monstres aux paliers Sommet et Apogée.$(p)Toutes les augmentations de chaque palier sont visibles dans l'$(l:apotheosis:adventure/world_tiers/select_screen)écran de choix$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Chances de rareté",
+            "text": "Les paliers du monde fixent aussi les poids de chaque rareté.$(p)À mesure que vous progressez, les objets (et les envahisseurs) de rareté supérieure deviennent plus fréquents.$(p)Les chances exactes sont affichées dans l'$(l:apotheosis:adventure/world_tiers/select_screen)écran de choix du palier du monde$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Gemmes",
+            "text": "Les paliers du monde déterminent aussi quelles gemmes peuvent apparaître, et avec quelles puretés.$(p)Là encore, les chances de pureté détaillées se trouvent dans l'écran de choix."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Autres remarques",
+            "text": "Les paliers du monde peuvent aussi modifier le taux d'apparition d'autres éléments, comme les affixes, les entrées de butin à affixes et les élites.$(p)Ces taux ne sont affichés nulle part, mais le contenu que vous trouverez peut varier d'un palier à l'autre."
+        }
+    ]
+}

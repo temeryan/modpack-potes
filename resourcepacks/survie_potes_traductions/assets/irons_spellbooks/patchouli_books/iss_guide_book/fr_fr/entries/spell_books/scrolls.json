@@ -1,0 +1,19 @@
+{
+  "name": "Parchemins",
+  "icon": "irons_spellbooks:scroll",
+  "category": "irons_spellbooks:root",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Parchemins",
+      "item": "irons_spellbooks:scroll",
+      "text": "Les parchemins se trouvent dans les coffres, sur les créatures, ou se fabriquent. Chacun contient un sort d'un certain niveau, comme un livre enchanté. On les améliore à l'enclume arcanique en les combinant avec l'encre de la rareté de leur niveau suivant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un parchemin peut s'utiliser seul pour lancer son sort, sans coût de mana ni recharge, mais il est alors consommé. Surtout, on l'inscrit dans un grimoire pour un usage durable, ou on le recycle au chaudron d'alchimiste pour obtenir des sorts plus utiles."
+    }
+  ]
+}

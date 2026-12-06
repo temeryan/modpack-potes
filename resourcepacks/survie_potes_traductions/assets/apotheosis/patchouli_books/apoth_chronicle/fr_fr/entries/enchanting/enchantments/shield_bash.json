@@ -1,0 +1,13 @@
+{
+  "name": "Coup de bouclier",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Coup de bouclier$() est un enchantement de bouclier.$(p)Les attaques au corps à corps avec ce bouclier infligent des dégâts supplémentaires par niveau.$(p)En revanche, attaquer avec $(9)Coup de bouclier$() use davantage le bouclier."
+    }
+  ]
+}

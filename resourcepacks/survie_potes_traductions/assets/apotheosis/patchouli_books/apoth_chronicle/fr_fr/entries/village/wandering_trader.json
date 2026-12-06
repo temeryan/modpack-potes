@@ -1,0 +1,21 @@
+{
+    "name": "Marchand ambulant",
+    "icon": "minecraft:emerald",
+    "category": "apotheosis:village/village",
+    "flag": "apotheosis:village",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Avez-vous déjà croisé l'un de ces marchands louches qui débarquent sur votre pelouse ?$(p)On les appelle les $(9)marchands ambulants$().$(p)D'habitude, ils ne vendent que de la camelote."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Cependant, Apotheosis ajoute une foule de nouveaux échanges à leur catalogue, si bien qu'ils valent enfin le détour.$(p)On y trouve des objets comme des $(9)balises$() ou des $(9)totems d'immortalité$(), ainsi que de l'équipement en diamant lourdement enchanté."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Apotheosis augmente aussi la fréquence d'apparition des marchands ambulants et leur permet d'apparaître sous terre, et non plus seulement en surface."
+        }
+    ]
+}

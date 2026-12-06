@@ -1,0 +1,41 @@
+{
+  "name": "Début de partie",
+  "icon": "irons_spellbooks:inscription_table",
+  "category": "irons_spellbooks:root",
+  "sortnum": -3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Aperçu",
+      "text": "En début de partie, la progression passe surtout par l'exploration et le pillage. Le monde regorge de butin magique, en particulier dans les nouvelles structures magiques éparpillées un peu partout. Mais prudence ! Chaque structure magique abrite un mage puissant qui ne vous accueillera pas à bras ouverts."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:scroll",
+      "title": "Parchemins",
+      "text": "Les parchemins seront votre premier contact avec la magie. On peut les consommer pour lancer le sort qu'ils contiennent, mais mieux vaut les garder jusqu'à pouvoir inscrire ce sort dans un grimoire, où il servira sans limite, grâce à une table d'inscription >>>"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Table d'inscription",
+      "text": "Pour bien utiliser un grimoire, vous devez y inscrire des sorts avec la table d'inscription, à l'aide de parchemins. On peut récupérer un parchemin placé dans un grimoire, mais le sort en est alors effacé. Les grimoires de débutant se fabriquent avec des matériaux de base."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:inscription_table",
+      "recipe2": "irons_spellbooks:copper_spell_book"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_essence",
+      "title": "Matériaux de base",
+      "text": "On trouve même parfois quelques matériaux de base dans les structures vanilla.$(br2)L'essence arcanique, combinée à une armure en cuir, permet de fabriquer l'armure du magicien errant, une première source de mana maximum en plus."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Armure du magicien errant",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:wandering_magician_boots',Count:1b},{id:'irons_spellbooks:wandering_magician_leggings',Count:1b},{id:'irons_spellbooks:wandering_magician_chestplate',Count:1b},{id:'irons_spellbooks:wandering_magician_helmet',Count:1b}],NoBasePlate:1b}"
+    }
+  ]
+}

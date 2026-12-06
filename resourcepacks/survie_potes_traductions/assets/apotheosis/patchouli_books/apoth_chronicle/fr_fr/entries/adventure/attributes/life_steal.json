@@ -1,0 +1,13 @@
+{
+    "name": "Vol de vie",
+    "icon": "apothic_attributes:textures/mob_effect/bleeding.png",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Votre $(9)vol de vie$() est le pourcentage des dégâts physiques que vous infligez qui s'ajoute directement à votre vie.$(p)En général, seules les armes donnent cette statistique."
+        }
+    ]
+}

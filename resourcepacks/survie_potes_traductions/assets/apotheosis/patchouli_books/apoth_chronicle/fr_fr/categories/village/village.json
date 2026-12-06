@@ -1,0 +1,6 @@
+{
+    "name": "Module Village",
+    "description": "Le module Village ajoute divers éléments liés aux villages et aux villageois.",
+    "icon": "minecraft:textures/mob_effect/hero_of_the_village.png",
+    "flag": "apotheosis:village"
+}

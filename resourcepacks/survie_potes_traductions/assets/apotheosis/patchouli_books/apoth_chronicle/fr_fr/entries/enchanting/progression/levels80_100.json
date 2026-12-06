@@ -1,0 +1,32 @@
+{
+  "name": "Niveaux 80 à 100",
+  "icon": "apothic_enchanting:endshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Atteindre le niveau 90",
+      "item": "apothic_enchanting:infused_breath",
+      "text": "L'avant-dernier palier exige une table de niveau 80 et du $(9)souffle de dragon$().$(p)Avec ceux-ci, vous pouvez créer du $(9)Souffle de dragon infusé$(), composant essentiel des $(9)Bibliothèques de l'End$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 90",
+      "recipe": "apothic_enchanting:endshelf",
+      "recipe2": "apothic_enchanting:pearl_endshelf"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Atteindre le niveau 100",
+      "item": "minecraft:dragon_head",
+      "text": "Le niveau maximal d'une table d'enchantement est 100, mais une seule bibliothèque peut fournir autant de puissance.$(p)Pour la fabriquer, il faut s'aventurer dans les îles extérieures de l'End pour récupérer une $(9)tête de dragon$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 100",
+      "recipe": "apothic_enchanting:draconic_endshelf",
+      "text": "Une seule $(9)Bibliothèque de l'End draconique$() fournit assez de puissance brute pour faire passer une table du niveau 90 au niveau 100.$(p)En revanche, elle ne donne aucun autre bonus de statistique."
+    }
+  ]
+}

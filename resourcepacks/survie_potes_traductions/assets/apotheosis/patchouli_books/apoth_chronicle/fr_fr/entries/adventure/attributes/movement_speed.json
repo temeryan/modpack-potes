@@ -1,0 +1,13 @@
+{
+    "name": "Rapidité",
+    "icon": "minecraft:leather_boots",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Votre $(9)rapidité$() est la vitesse à laquelle vous vous déplacez, par rapport à la vitesse de marche normale d'un joueur.$(p)Presque tous les objets peuvent donner cette statistique."
+        }
+    ]
+}

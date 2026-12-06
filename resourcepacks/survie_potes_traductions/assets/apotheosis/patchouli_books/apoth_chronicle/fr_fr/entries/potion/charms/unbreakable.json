@@ -1,0 +1,17 @@
+{
+    "name": "Charmes incassables",
+    "icon": "minecraft:enchanting_table",
+    "category": "apotheosis:potion/charms",
+    "flag": "&apotheosis:potion,apotheosis:enchanting",
+    "sortnum": -1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Grâce à l'$(l:apotheosis:enchanting/table/infusion)enchantement par infusion$(), les charmes peuvent être rendus incassables.$(p)Vous obtenez ainsi une durée illimitée pour n'importe quel effet de potion."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "La recette d'infusion des charmes incassables est assez difficile.$(p)Il vous faudra bien maîtriser les $(l:apotheosis:enchanting/table/stats)statistiques d'enchantement$() pour la réussir. Vous devrez aussi être au palier du monde $(9)Apogée$()."
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "name": "Générateurs sauvages",
+    "description": "Disséminés dans les grottes se trouvent des générateurs solitaires, coiffés d'un bloc résistant et cachant un coffre en dessous.$(p)Comme on ne leur connaît ni origine, ni but, ni propriétaire, nous les appelons $(9)générateurs sauvages$().",
+    "icon": "minecraft:spawner",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}

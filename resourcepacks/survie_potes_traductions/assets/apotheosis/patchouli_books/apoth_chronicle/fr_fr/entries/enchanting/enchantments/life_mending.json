@@ -1,0 +1,17 @@
+{
+  "name": "Réparation vitale",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(4)Réparation vitale$() est un enchantement corrompu applicable à tout objet qui s'use.$(p)Là où $(9)Raccommodage$() convertit l'expérience reçue en durabilité, $(4)Réparation vitale$() convertit les soins reçus en durabilité.$(p)La durabilité par point de vie augmente avec le niveau."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "De plus, cet enchantement peut s'obtenir à la table d'enchantement."
+    }
+  ]
+}

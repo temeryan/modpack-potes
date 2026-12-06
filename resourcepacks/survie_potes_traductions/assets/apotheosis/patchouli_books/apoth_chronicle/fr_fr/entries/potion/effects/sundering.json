@@ -1,0 +1,17 @@
+{
+    "name": "Fragilisation",
+    "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+    "category": "apotheosis:potion/effects",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La potion de $(c)fragilisation$() donne un effet négatif.$(p)Tant qu'il agit, tous les dégâts reçus augmentent de 20 % par niveau."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "C'est le contre direct de la résistance, et il s'additionne avec elle.$(p)Avec Fragilisation II et Résistance II, vous subiriez des dégâts normaux."
+        }
+    ]
+}

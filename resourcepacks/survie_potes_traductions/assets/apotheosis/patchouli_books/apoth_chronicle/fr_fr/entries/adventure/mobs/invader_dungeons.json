@@ -1,0 +1,17 @@
+{
+    "name": "Donjons d'envahisseurs",
+    "icon": "minecraft:spawner",
+    "category": "apotheosis:adventure/mobs",
+    "flag": "apotheosis:adventure",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Au fond des cavernes antiques de la terre se cachent des structures abritant la puissance inouïe des affixes. Ce serait une bonne surprise que cette puissance soit à prendre librement, mais hélas, elle est gardée par un envahisseur en cage."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Il existe sous terre plusieurs variantes de ces structures. Chaque donjon contient un envahisseur en cage et quelques coffres à butin. La cage se déclenche quand on s'en approche et libère l'envahisseur."
+        }
+    ]
+}

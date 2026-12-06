@@ -1,0 +1,13 @@
+{
+  "name": "Aberration chromatique",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Aberration chromatique$() est un enchantement pour cisailles.$(p)Toute laine tondue prend une couleur aléatoire."
+    }
+  ]
+}

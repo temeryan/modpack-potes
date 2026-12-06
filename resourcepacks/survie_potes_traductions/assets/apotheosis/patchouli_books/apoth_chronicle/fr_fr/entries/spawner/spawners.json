@@ -1,0 +1,17 @@
+{
+    "name": "Générateurs de créatures",
+    "icon": "minecraft:spawner",
+    "category": "apotheosis:spawner/spawner",
+    "flag": "apotheosis:spawner",
+    "sortnum": -1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Un $(9)générateur de créatures$() est un bloc magique qui fait venir des entités du vide.$(p)Mais vous le saviez déjà, alors passons aux nouveautés.$(p)Avec Apothic Spawners, les générateurs peuvent être ramassés avec $(9)Toucher de soie$()."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Récupérer un générateur de cette façon coûte de la durabilité en plus.$(p)Les générateurs de créatures ont une série de $(l:apotheosis:spawner/stats)statistiques de générateur$() qui règlent leur fonctionnement.$(p)Ces statistiques se modifient avec les $(l:apotheosis:spawner/runes)runes de générateur$()."
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "name": "Charmes de potion",
+    "icon": "apotheosis:potion_charm",
+    "category": "apotheosis:potion/charms",
+    "flag": "apotheosis:potion",
+    "sortnum": -1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Le $(9)charme de potion$() est un tout nouvel objet qui vous aide à tirer le meilleur de vos potions.$(p)Une potion normale doit être bue et son effet s'utilise d'un coup, alors que le $(9)charme de potion$() vous permet de l'étaler dans le temps."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:potion_charm",
+            "title": "Fabrication du charme",
+            "text": "Un charme se fabrique avec trois potions du même type et de la poudre de blaze.$(p)Un seul charme dure plus longtemps que les trois potions réunies."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Utiliser un charme",
+            "text": "Un $(9)charme de potion$() n'agit que lorsqu'il est activé.$(p)Pour activer un charme, faites simplement un clic droit en le tenant en main.$(p)Un charme activé se met à briller."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Tant que le charme est actif et dans votre inventaire, il vous applique la potion en consommant sa durabilité.$(p)Le charme applique l'effet par courtes doses. Un charme dure bien plus longtemps que ses trois potions.$(p)Quand sa durabilité est épuisée, le charme se brise."
+        }
+    ]
+}

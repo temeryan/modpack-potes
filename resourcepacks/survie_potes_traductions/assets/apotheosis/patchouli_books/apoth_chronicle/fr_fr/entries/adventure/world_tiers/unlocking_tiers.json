@@ -1,0 +1,42 @@
+{
+    "name": "Débloquer les paliers",
+    "icon": "apotheosis:textures/gui/book/frontier_icon.png",
+    "category": "apotheosis:adventure/world_tiers",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Chaque $(6)palier du monde$() doit être débloqué avant de pouvoir être activé (sauf Havre, activé par défaut).$(p)On débloque les paliers du monde en obtenant certains progrès.$(p)Une fois un palier débloqué, il faut l'activer dans l'$(l:apotheosis:adventure/world_tiers/select_screen)écran de choix$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Avant-propos",
+            "text": "Cette section présente les conditions par défaut pour débloquer les paliers du monde.$(p)Attention, les modpacks peuvent les modifier : consultez l'onglet de progrès « Paliers du monde apothiques » pour les informations complètes."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Havre",
+            "text": "$(9)Havre$() est débloqué par défaut, mais vous ne le verrez qu'après avoir ramassé votre premier objet à affixes."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Frontière",
+            "text": "$(9)Frontière$() se débloque en équipant un objet à affixes dans chaque emplacement d'armure et en tenant une arme à affixes dans une main."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Ascension",
+            "text": "Pour débloquer $(9)Ascension$(), il faut équiper un ensemble complet d'objets à affixes $(#33FF33)peu communs$(), arme comprise.$(p)Il vous faudra aussi tuer un envahisseur apothique."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Sommet",
+            "text": "Atteindre $(9)Sommet$() est un peu plus difficile.$(p)Il vous faudra un ensemble complet d'objets à affixes $(#5555FF)rares$() et avoir tué le Wither."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Apogée",
+            "text": "Le dernier palier, $(9)Apogée$(), exige non seulement un ensemble complet d'objets $(#BB00BB)épiques$(), mais aussi de libérer l'End.$(p)Autrement dit, de tuer l'Ender Dragon."
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "name": "Paliers du monde",
+    "description": "À mesure que vous devenez plus fort, le monde qui vous entoure se renforce aussi.$(p)Cette section couvre les paliers du monde apothiques : ce qu'ils changent, comment les débloquer et comment changer de palier.",
+    "icon": "apotheosis:textures/gui/book/summit_icon.png",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}

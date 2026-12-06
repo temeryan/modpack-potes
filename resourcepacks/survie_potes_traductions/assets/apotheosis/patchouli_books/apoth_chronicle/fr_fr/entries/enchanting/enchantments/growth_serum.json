@@ -1,0 +1,13 @@
+{
+  "name": "Sérum de croissance",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Sérum de croissance$() est un enchantement Chef-d'œuvre pour cisailles.$(p)Les moutons ont 50 % de chances de voir leur laine repousser immédiatement."
+    }
+  ]
+}

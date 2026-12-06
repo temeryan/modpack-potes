@@ -1,0 +1,17 @@
+{
+    "name": "Élites",
+    "icon": "minecraft:skeleton_skull",
+    "category": "apotheosis:adventure/mobs",
+    "flag": "apotheosis:adventure",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "De temps en temps, vous croiserez dans votre monde des créatures nommées ou renforcées.$(p)Ce sont sans doute des $(9)élites apothiques$()."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Ces créatures apparaissent au hasard à la place de leurs versions normales.$(p)Elles n'ont pas d'arrivée spectaculaire comme les envahisseurs, alors restez sur vos gardes.$(p)Elles peuvent aussi lâcher des objets à affixes."
+        }
+    ]
+}

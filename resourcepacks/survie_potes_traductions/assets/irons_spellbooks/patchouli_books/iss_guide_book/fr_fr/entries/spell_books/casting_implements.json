@@ -1,0 +1,34 @@
+{
+  "name": "Instruments d'incantation",
+  "icon": "irons_spellbooks:graybeard_staff",
+  "category": "irons_spellbooks:root",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Instruments d'incantation",
+      "text": "Les instruments d'incantation sont des objets à utiliser (clic droit) pour lancer votre sort actif. Le plus souvent, ils donnent aussi des bonus passifs, pour un style de jeu de vrai mage."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:graybeard_staff",
+      "text": "Un simple bâton suffit pour lancer la boule de cristal."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:artificer_cane",
+      "text": "Parfois, un peu plus de style suffit pour faire passer vos sorts au niveau supérieur."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:ice_staff",
+      "text": "On raconte que les morceaux d'un bâton givré mystique traînent à la Surface. Le cryomancien cache peut-être dans sa tour des recherches qui en disent plus."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_staff",
+      "text": "Un sceptre antique aux pouvoirs d'invocation inégalés ; on ne peut l'obtenir qu'en le prenant à son propriétaire mort-vivant."
+    }
+  ]
+}

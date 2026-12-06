@@ -1,0 +1,38 @@
+{
+    "name": "Raretés",
+    "icon": "minecraft:nether_star",
+    "category": "apotheosis:adventure/affix_loot",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Chaque objet à affixes a une $(9)rareté$(). La rareté de l'objet détermine sa puissance et les affixes qu'il reçoit.$(p)Une rareté supérieure est toujours plus puissante que la précédente."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Commun",
+            "text": "Un objet $(#808080)commun$() est le type d'objet à affixes le plus simple. Il a toujours un seul bonus de statistique, avec une faible chance d'en obtenir un second."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Peu commun",
+            "text": "Un objet $(#33FF33)peu commun$() est un cran au-dessus d'un objet commun, mais n'a toujours pas d'effet unique. Il a toujours deux bonus de statistique et une chance d'avoir un effet simple.$(p)Il peut aussi recevoir un emplacement."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Rare",
+            "text": "C'est avec les objets $(#5555FF)rares$() que les affixes commencent à briller. Ils reçoivent deux bonus de statistique et un effet spécial, avec une chance d'en avoir un second.$(p)Ils peuvent aussi recevoir jusqu'à deux emplacements et ont toujours un petit bonus de durabilité."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Épique",
+            "text": "Les objets $(#BB00BB)épiques$() frôlent la grandeur. Ils reçoivent trois statistiques, un effet et toujours une $(9)capacité$(), avec une chance d'avoir un second effet.$(p)Ils ont toujours au moins un emplacement et un bonus de durabilité plus fort."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Mythique",
+            "text": "Les objets $(#ED7014)mythiques$() ont été forgés par une entité disparue d'une grande puissance. Ils reçoivent quatre statistiques, deux effets et une $(9)capacité$().$(p)Ils ont au moins un emplacement et un bonus de durabilité important.$(p)Les objets $(#ED7014)mythiques$() ont d'autres bonus non mentionnés ici."
+        }
+    ]
+}

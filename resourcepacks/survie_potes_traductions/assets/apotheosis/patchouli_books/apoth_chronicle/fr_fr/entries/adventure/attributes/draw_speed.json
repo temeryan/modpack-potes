@@ -1,0 +1,13 @@
+{
+    "name": "Vitesse de bandage",
+    "icon": "minecraft:bow",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)vitesse de bandage$() est la vitesse à laquelle vous bandez une arme à distance, par rapport à sa vitesse d'origine. 1 = 100 %, 2 = 200 %, etc.$(p)On la trouve sur les armes à distance."
+        }
+    ]
+}

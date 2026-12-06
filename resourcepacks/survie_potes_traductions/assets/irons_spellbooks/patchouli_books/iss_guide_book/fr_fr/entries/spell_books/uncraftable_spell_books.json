@@ -1,0 +1,30 @@
+{
+  "name": "Grimoires uniques",
+  "icon": "irons_spellbooks:evoker_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Grimoires uniques",
+      "text": "Les grimoires uniques sont des butins rares de certaines créatures. Leurs sorts déjà inscrits ne peuvent être ni retirés ni modifiés. Tous les grimoires ne se fabriquent pas : c'est un art arcanique, après tout."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Améliorations uniques",
+      "item": "irons_spellbooks:arcane_anvil",
+      "text": "Les sorts d'un grimoire unique sont verrouillés, mais on peut les améliorer. En combinant à l'enclume arcanique un grimoire unique et un parchemin de plus haut niveau d'un de ses sorts, vous montez le niveau du sort verrouillé."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:evoker_spell_book",
+      "text": "Un livre plein de la magie fondatrice des illageois : le Grimoire d'évocation peut être lâché par les évocateurs ou par leurs cousins plus puissants, les archévocateurs."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:necronomicon_spell_book",
+      "text": "Un livre antique renfermant une foule de sorts sombres ; on ne peut l'obtenir qu'en le prenant à son propriétaire mort-vivant."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "Absorption",
+    "icon": "minecraft:textures/mob_effect/absorption.png",
+    "category": "apotheosis:potion/recipes",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(9)Absorption$() est un effet intéressant.$(p)Chaque niveau donne 2 cœurs temporaires supplémentaires.$(p)Cependant, ces cœurs ne se régénèrent pas pendant la durée de l'effet, donc un $(l:apotheosis:potion/charms/charm)charme de potion$() est préférable."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "title": "Recette d'alchimie",
+            "item": "minecraft:golden_apple",
+            "text": "Cette potion s'obtient avec une potion étrange et une pomme dorée.$(p)Elle peut être prolongée, renforcée ou rendue jetable avec les ingrédients habituels."
+        }
+    ]
+}

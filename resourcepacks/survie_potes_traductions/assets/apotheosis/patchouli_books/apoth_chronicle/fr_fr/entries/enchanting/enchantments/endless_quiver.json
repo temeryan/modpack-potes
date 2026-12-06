@@ -1,0 +1,17 @@
+{
+  "name": "Carquois sans fin",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Carquois sans fin$() est un enchantement Chef-d'œuvre pour arcs.$(p)Quand vous tirez à l'arc, les flèches ne sont pas consommées, quel que soit leur type.$(p)C'est une amélioration directe d'$(9)Infinité$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cet enchantement devrait même rendre infinies les flèches des autres mods."
+    }
+  ]
+}

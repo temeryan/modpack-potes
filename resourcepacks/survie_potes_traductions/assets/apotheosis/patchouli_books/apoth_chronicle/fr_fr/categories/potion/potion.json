@@ -1,0 +1,6 @@
+{
+    "name": "Potions",
+    "description": "$(9)Apothic Attributes$() ajoute de nouvelles potions et de nouvelles recettes de potions.",
+    "icon": "minecraft:potion",
+    "flag": "apotheosis:potion"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Savoir des âges",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Savoir des âges$() est un enchantement Chef-d'œuvre$(br)applicable aux épées et aux haches.$(p)Quand vous tuez une créature, tout son butin est converti en expérience.$(p)Chaque objet rapporte la même quantité d'expérience."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il est donc plus rentable de tuer des créatures qui lâchent beaucoup d'objets.$(p)L'expérience par objet augmente avec le niveau de l'enchantement.$(p)Par précaution, tuer un joueur ne convertit pas ses objets."
+    }
+  ]
+}

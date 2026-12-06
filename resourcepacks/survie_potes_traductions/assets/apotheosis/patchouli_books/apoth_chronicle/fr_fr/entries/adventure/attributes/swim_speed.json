@@ -1,0 +1,13 @@
+{
+    "name": "Vitesse de nage",
+    "icon": "minecraft:kelp",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)vitesse de nage$() modifie votre vitesse de nage réelle. Avec une vitesse de nage de 200 %, vous nageriez deux fois plus vite.$(p)On ne la trouve que sur les bottes."
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bienfait de la terre",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)Bienfait de la terre$() est un enchantement Chef-d'œuvre pour pioches.$(p)En minant de la pierre ordinaire, vous avez une chance d'obtenir un minerai brut ou un autre minéral en plus du butin normal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Toucher de soie donne plutôt le bloc de minerai, et Fortune multiplie le butin.$(p)La netherrack a sa propre liste, et certains butins dépendent de la profondeur ou du biome."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "item.integrated_stronghold.music_disc_sight": "Disque de musique",
+  "item.integrated_stronghold.music_disc_sight.desc": "Cama - sight",
+  "item.integrated_stronghold.music_disc_forlorn": "Disque de musique",
+  "item.integrated_stronghold.music_disc_forlorn.desc": "Cama - Forlorn",
+  "jukebox_song.integrated_stronghold.sight": "Cama - sight",
+  "jukebox_song.integrated_stronghold.forlorn": "Cama - Forlorn",
+  "item.integrated_stronghold.disc_fragment_sight": "Fragment de disque",
+  "item.integrated_stronghold.disc_fragment_sight.desc": "Disque de musique - sight",
+  "itemGroup.integrated_stronghold": "Integrated Stronghold"
+}

@@ -1,0 +1,13 @@
+{
+    "name": "Hauteur des pas",
+    "icon": "minecraft:iron_boots",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)hauteur des pas$() change la hauteur de bloc que vous pouvez gravir automatiquement.$(p)On ne la trouve que sur les bottes."
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Enchantement par infusion",
+  "icon": "apothic_enchanting:infused_hellshelf",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'$(9)enchantement par infusion$() est une nouvelle façon de fabriquer avec la table d'enchantement.$(p)Chaque recette d'infusion a un seul objet en entrée et trois conditions de statistiques."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chaque condition exige en général une valeur minimale, et parfois une valeur maximale.$(p)Les infusions n'utilisent que le troisième emplacement, coûtent trois lapis-lazuli et font payer le nombre de niveaux de la condition d'$(eterna) de la recette (3 minimum)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour réaliser une infusion, placez simplement l'objet dans l'emplacement.$(p)Si vous avez les bonnes statistiques, le troisième emplacement s'allume ; cliquez dessus pour réaliser l'infusion."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tentation",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Tentation$() est un enchantement de houe.$(p)Quand vous tenez une houe avec cet enchantement en main principale, tous les animaux vous suivent comme si vous teniez leur nourriture de reproduction."
+    }
+  ]
+}

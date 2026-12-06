@@ -1,0 +1,9 @@
+{
+  "category.azurelib.binds": "AzureLib – raccourcis",
+  "text.azurelib.value.revert.default.dialog": "Voulez-vous vraiment rétablir les valeurs par défaut de la configuration ?",
+  "text.azurelib.value.revert.changes.dialog": "Voulez-vous vraiment abandonner les modifications en cours ?",
+  "text.azurelib.error.character_value_empty": "Le champ caractère ne peut pas être vide !",
+  "text.azurelib.error.nan": "La valeur « %s » n'est pas un nombre valide !",
+  "text.azurelib.error.num_bounds": "La valeur « %s » n'est pas comprise dans l'intervalle <%s;%s> !",
+  "text.azurelib.error.pattern_mismatch": "La valeur « %s » ne correspond pas au motif \\%s\\ !"
+}

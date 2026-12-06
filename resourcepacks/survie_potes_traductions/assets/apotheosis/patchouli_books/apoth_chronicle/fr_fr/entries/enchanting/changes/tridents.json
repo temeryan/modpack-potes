@@ -1,0 +1,20 @@
+{
+  "name": "Tridents",
+  "icon": "minecraft:trident",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En plus des nouveaux enchantements, les tridents peuvent désormais recevoir $(9)Tranchant$(), $(9)Butin$() et $(9)Perforation$().$(p)Tranchant fonctionne comme sur les épées. Butin s'applique aux coups au corps à corps.$(p)Perforation permet aux tridents lancés de toucher des ennemis supplémentaires."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Fabriquer des tridents",
+      "item": "apothic_enchanting:inert_trident",
+      "link_recipe": true,
+      "text": "Apotheosis ajoute aussi un moyen de fabriquer des tridents.$(p)Fabriquez simplement un $(9)Trident inerte$() et améliorez-le par $(l:apotheosis:enchanting/table/infusion)enchantement par infusion$()."
+    }
+  ]
+}

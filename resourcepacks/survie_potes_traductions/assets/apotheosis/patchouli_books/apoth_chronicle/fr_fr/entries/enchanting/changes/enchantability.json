@@ -1,0 +1,17 @@
+{
+  "name": "Enchantabilité",
+  "icon": "minecraft:golden_sword",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En vanilla, tout objet sans $(l:apotheosis:enchanting/table/enchantability)enchantabilité d'objet$() explicite a une valeur par défaut de zéro.$(p)Apotheosis porte cette valeur par défaut à un.$(p)Effet secondaire : certains objets deviennent enchantables sans que ce soit voulu."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ce réglage ne change pas l'enchantabilité des objets qui ont une valeur explicite.$(p)Un objet d'enchantabilité zéro ne peut jamais être enchanté."
+    }
+  ]
+}

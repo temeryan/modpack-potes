@@ -1,0 +1,17 @@
+{
+  "name": "Ferveur du mineur",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Ferveur du mineur$() est un enchantement Tordu applicable aux outils de minage.$(p)Vous cassez les blocs très vite, mais jamais instantanément. Les blocs qui se cassent déjà instantanément ne sont pas affectés."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Malgré ce plafond de vitesse, le bonus par niveau est bien plus élevé que celui d'$(9)Efficacité$().$(p)C'est donc un choix idéal pour les outils lents de base.$(p)Pour des raisons évidentes, il est incompatible avec $(9)Efficacité$()."
+    }
+  ]
+}

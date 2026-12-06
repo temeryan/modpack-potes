@@ -1,0 +1,67 @@
+{
+    "name": "Statistiques de générateur",
+    "icon": "minecraft:writable_book",
+    "category": "apotheosis:spawner/spawner",
+    "flag": "apotheosis:spawner",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Chaque générateur de créatures possède des $(9)statistiques de générateur$() qui dictent son fonctionnement.$(p)Le temps entre deux apparitions, le nombre de créatures générées, etc.$(p)Ce chapitre les détaille toutes."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Délai d'apparition",
+            "text": "Après qu'un générateur a fait apparaître une entité, il y a un délai avant la suivante.$(p)Ce délai est un nombre aléatoire entre le $(9)délai d'apparition min.$() et le $(9)délai d'apparition max.$().$(p)Si le délai max. passe sous le délai min., c'est le délai min. qui s'applique."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Nombre d'apparitions",
+            "text": "Le $(9)nombre d'apparitions$() fixe combien de créatures apparaissent à la fois.$(p)Toutes les apparitions ne réussissent pas, donc il en apparaît parfois moins.$(p)L'apparition compte comme réussie (et le délai repart) dès qu'une entité apparaît."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Entités max.",
+            "text": "Les générateurs comptent les entités à proximité.$(p)Si ce nombre atteint la valeur $(9)entités max.$(), les apparitions s'arrêtent.$(p)Seules les entités du même type que celle générée sont comptées."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Portée d'activation",
+            "text": "Les générateurs ont besoin d'un joueur à proximité pour fonctionner.$(p)Ce joueur doit se trouver dans la $(9)portée d'activation$(), un rayon en blocs, pour que le générateur tourne."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Portée d'apparition",
+            "text": "La $(9)portée d'apparition$() est le rayon en blocs dans lequel les entités peuvent apparaître.$(p)Veillez à ce que cette zone convienne aux entités, sinon certaines apparitions échoueront."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Ignore les joueurs",
+            "text": "Un générateur qui $(9)ignore les joueurs$() n'a pas besoin d'un joueur dans sa $(9)portée d'activation$().$(p)Il fonctionne avec ou sans joueur."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Ignore les conditions",
+            "text": "Un générateur qui $(9)ignore les conditions$() n'exige plus certaines conditions d'apparition propres aux créatures.$(p)Par exemple, l'herbe nécessaire aux animaux.$(p)Il lui faut seulement assez d'espace et peu d'entités à proximité."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Contrôle par redstone",
+            "text": "Un générateur avec $(9)contrôle par redstone$() a besoin d'un signal de redstone pour fonctionner.$(p)Vous décidez ainsi quand le générateur tourne."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Ignore la lumière",
+            "text": "Un générateur qui $(9)ignore la lumière$() fonctionne à tous les niveaux de lumière.$(p)Les créatures peuvent donc apparaître en plein jour.$(p)S'il $(9)ignore les conditions$(), ce modificateur ne sert à rien."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Sans IA",
+            "text": "Un générateur $(9)sans IA$() fait apparaître des créatures dépourvues d'IA.$(p)Normalement, ces créatures flottent sur place, immobiles, sans rien faire.$(p)Celles créées par Apothic Spawners peuvent toutefois encore être déplacées."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Si vous construisez de grandes fermes à créatures, utilisez toujours l'amélioration $(9)sans IA$().$(p)Elle réduit nettement la charge du serveur et rend les créatures plus faciles à contrôler."
+        }
+    ]
+}

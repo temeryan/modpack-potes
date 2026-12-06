@@ -1,0 +1,13 @@
+{
+    "name": "Points d'attaque",
+    "icon": "minecraft:diamond_sword",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Les $(9)points d'attaque$() sont l'attribut qui fixe les dégâts de vos attaques.$(p)En général, ce sont les armes qui donnent cette statistique."
+        }
+    ]
+}

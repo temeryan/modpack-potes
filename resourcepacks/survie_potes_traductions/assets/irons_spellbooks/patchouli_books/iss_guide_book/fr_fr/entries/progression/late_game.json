@@ -1,0 +1,78 @@
+{
+  "name": "Fin de partie",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "irons_spellbooks:root",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Enclume arcanique",
+      "text": "On atteint la fin de partie en obtenant de la netherite et de grandes quantités de ressources de base, et elle repose sur l'enclume arcanique.$(br2)L'enclume arcanique est le poste de fabrication le plus puissant : elle sert à monter le niveau de vos parchemins, à améliorer armures et grimoires, et à imprégner des armes de sorts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:arcane_anvil"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Encore des grimoires",
+      "text": "Voici les meilleurs grimoires à fabriquer. Le livre en ruine se trouve dans les cités antiques.",
+      "recipe": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:dragonskin_spell_book",
+      "text": "La peau de dragon est lâchée par l'Ender Dragon."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:cryomancer_helmet",
+      "recipe2": "irons_spellbooks:pyromancer_helmet",
+      "title": "Armures d'école"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Ex. : armure du cryomancien",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:cryomancer_boots',Count:1b},{id:'irons_spellbooks:cryomancer_leggings',Count:1b},{id:'irons_spellbooks:cryomancer_chestplate',Count:1b},{id:'irons_spellbooks:cryomancer_helmet',Count:1b}],NoBasePlate:1b}",
+      "text": "Les armures d'école se fabriquent avec du tissu arcanique et la rune d'une école, selon ce modèle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:upgrade_orb",
+      "title": "Amélioration",
+      "text": "Les améliorations sont l'ultime forme de progression. Par défaut, toutes les armures et tous les grimoires peuvent être améliorés.$(br2)Les orbes d'amélioration d'un attribut précis se fabriquent avec un orbe d'amélioration de base et 8 runes de l'attribut voulu."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:upgrade_orb",
+      "recipe2": "irons_spellbooks:fire_upgrade_orb"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "Matériaux d'amélioration",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " D S ",
+            "DA0PF"
+          ]
+        ],
+        "mapping": {
+          "D": "minecraft:deepslate",
+          "A": "irons_spellbooks:deepslate_mithril_ore",
+          "P": "irons_spellbooks:armor_pile",
+          "S": "minecraft:soul_sand",
+          "F": "minecraft:soul_fire"
+        }
+      },
+      "text": "Le mithril est un minerai rare de la Surface, présent sous y = -38 et jamais exposé à l'air. Il faut une pioche en netherite."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "irons_spellbooks:citadel_keeper",
+      "text": "L'essence de braise est lâchée par les chevaliers anciens, que l'on réveille en cassant des tas d'armure dans le Nether."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+    "name": "Renforcement",
+    "icon": "apotheosis:augmenting_table",
+    "category": "apotheosis:adventure/affix_loot",
+    "flag": "apotheosis:adventure",
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)table de renforcement$() est un poste d'artisanat de fin de jeu qui sert à renforcer un à un les affixes d'un objet.$(p)Elle permet d'améliorer ou de relancer un seul affixe en laissant les autres intacts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:augmenting_table",
+            "text": "Pour fabriquer une table de renforcement, il faut concentrer l'énergie d'une $(9)étoile du Nether$() à travers deux $(9)perles forgées par les dieux$(), sur une $(9)table d'enchantement$() servant de base."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Emplacements d'entrée",
+            "text": "La table de renforcement a deux emplacements d'entrée.$(p)Celui du haut reçoit l'objet à renforcer, qui doit être un objet à affixes.$(p)En général, on ne renforce que des objets au moins $(#ED7014)mythiques$(), mais les objets $(#BB00BB)épiques$() peuvent aussi valoir le coup."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:sigil_of_enhancement",
+            "title": "Emplacements d'entrée",
+            "text": "Celui du bas reçoit des $(9)sceaux d'amélioration$(), le combustible du renforcement.$(p)Enfin, choisissez l'affixe voulu dans le menu déroulant."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Amélioration",
+            "text": "La première opération possible à la table de renforcement est l'amélioration d'un affixe.$(p)Elle coûte deux $(9)sceaux d'amélioration$() et 225 niveaux, et augmente de 25 % la puissance interne de l'affixe choisi.$(p)Les affixes sans niveaux ne peuvent pas être améliorés."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Relance",
+            "text": "La seconde opération de la table de renforcement est la relance d'un affixe.$(p)Elle coûte un $(9)sceau d'amélioration$() et 175 niveaux, et remplace l'affixe choisi par un autre du même type.$(p)Les autres possibilités sont affichées à gauche."
+        }
+    ]
+}

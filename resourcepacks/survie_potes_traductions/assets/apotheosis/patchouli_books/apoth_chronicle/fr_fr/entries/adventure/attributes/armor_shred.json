@@ -1,0 +1,13 @@
+{
+    "name": "Déchiquetage d'armure",
+    "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Le $(9)déchiquetage d'armure$() vous permet d'ignorer un pourcentage de l'armure de votre cible quand vous attaquez.$(p)Le $(9)déchiquetage d'armure$() s'applique avant la $(9)perforation d'armure$()."
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "Chance de coup critique",
+    "icon": "minecraft:netherite_sword",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)chance de coup critique$() est la probabilité que des dégâts que vous infligez deviennent un coup critique. Au-delà de 100 %, vous pouvez réussir des critiques multiples.$(p)On la trouve sur les armes."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Les dégâts de vos coups critiques dépendent de vos $(l:apotheosis:adventure/attributes/crit_damage)dégâts critiques$()."
+        }
+    ]
+}

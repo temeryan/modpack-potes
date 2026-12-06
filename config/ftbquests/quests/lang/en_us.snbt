@@ -330,4 +330,22 @@
 		"Tuez : Écho de Tyros, premier Porte-flamme (Iron's Spells, 1000 PV de base)."
 		"Débloqué quand au moins 3 boss du palier précédent sont tués."
 	]
+	"quest.A9A1B2C3D4E5F601.title": "Mère du labyrinthe"
+	"quest.A9A1B2C3D4E5F601.quest_subtitle": "Palier 2 · Aquamirae · 100 PV"
+	"quest.A9A1B2C3D4E5F601.quest_desc": [
+		"Palier 2 — Lieutenants et gardiens de ruines"
+		"Elle garde le Labyrinthe de glace, au cœur des océans gelés."
+		""
+		"Tuez : Mère du labyrinthe (Aquamirae, 100 PV de base)."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
+	]
+	"quest.A9A1B2C3D4E5F611.title": "Fantôme du capitaine Cornelia"
+	"quest.A9A1B2C3D4E5F611.quest_subtitle": "Palier 3 · Aquamirae · 300 PV"
+	"quest.A9A1B2C3D4E5F611.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Soufflez dans un cor de coquillage près de son navire pris dans les glaces pour la faire apparaître."
+		""
+		"Tuez : Fantôme du capitaine Cornelia (Aquamirae, 300 PV de base)."
+		"Débloqué quand au moins 6 boss du palier précédent sont tués."
+	]
 }

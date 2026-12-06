@@ -1,0 +1,7 @@
+{
+    "name": "Butin à affixes",
+    "description": "Au fil de vos aventures, vous trouverez peut-être des objets dotés de divers bonus.$(p)Ce sont les objets à affixes, reliques du passé à la puissance variable.",
+    "icon": "minecraft:chest",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}

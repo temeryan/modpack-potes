@@ -1,0 +1,7 @@
+{
+    "name": "Recettes de potions",
+    "parent": "apotheosis:potion/potion",
+    "description": "Cette section détaille toutes les nouvelles recettes de potions vanilla ajoutées.",
+    "icon": "minecraft:nether_wart",
+    "flag": "apotheosis:potion"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Pêche au harpon",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Pêche au harpon$() est un enchantement de trident.$(p)Chaque créature tuée par un trident lancé a 3,5 % de chances par niveau de lâcher quelques poissons aléatoires."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "name": "Enchantement",
+    "description": "$(9)Apothic Enchanting$() est à l'origine de tous les changements du système d'enchantement.$(p)Il y a beaucoup de contenu, alors explorez.",
+    "icon": "minecraft:enchanting_table",
+    "flag": "apotheosis:enchanting"
+}

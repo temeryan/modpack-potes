@@ -1,0 +1,43 @@
+{
+  "name": "Niveaux 60 à 80",
+  "icon": "apothic_enchanting:dormant_deepshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 70",
+      "recipe": "apothic_enchanting:dormant_deepshelf",
+      "text": "Le niveau 70 exige une table d'enchantement de niveau 60 et de l'ardoise des abîmes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Atteindre le niveau 70",
+      "text": "Une fois la $(9)Bibliothèque profonde dormante$() fabriquée, il faut l'infuser.$(p)Cette recette d'infusion demande quelques blocs en plus pour atteindre le seuil de statistiques.$(p)L'infusion donne une $(9)Bibliothèque profonde$(), qui peut vous mener au niveau 70."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Atteindre le niveau 75",
+      "text": "Pour atteindre le niveau 75, il faut améliorer vos Bibliothèques Profondes.$(p)Il faut pour cela des matériaux qu'on ne trouve que dans les $(9)Abîmes$().$(p)Les $(9)éclats d'écho$() se trouvent dans les cités antiques, et le $(9)sculk$() se récolte avec Toucher de soie."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 75",
+      "recipe": "apothic_enchanting:echoing_deepshelf",
+      "recipe2": "apothic_enchanting:soul_touched_deepshelf"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:warden",
+      "title": "Atteindre le niveau 80",
+      "scale": 0.95,
+      "text": "La dernière étape vers le niveau 80 exige de tuer le $(9)Warden$(), ce qui permet de fabriquer les $(9)Bibliothèques Sculk$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 80",
+      "recipe": "apothic_enchanting:echoing_sculkshelf",
+      "recipe2": "apothic_enchanting:soul_touched_sculkshelf"
+    }
+  ]
+}

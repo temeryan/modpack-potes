@@ -1,0 +1,54 @@
+{
+  "name": "Grimoires de base",
+  "icon": "irons_spellbooks:iron_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Grimoires à fabriquer",
+      "text": "Beaucoup de grimoires se fabriquent en combinant des matériaux vanilla et arcaniques. Chaque palier supérieur augmente le nombre d'emplacements du grimoire et apporte souvent des bonus, accroissant la puissance et le nombre de sorts qu'il peut contenir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:copper_spell_book",
+      "recipe2": "irons_spellbooks:iron_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:gold_spell_book",
+      "recipe2": "irons_spellbooks:diamond_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:netherite_spell_book",
+      "recipe2": "irons_spellbooks:dragonskin_spell_book"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Grimoires nommés",
+      "text": "Des grimoires nommés se cachent dans bien des recoins du monde et offrent souvent des bonus aux aventuriers chanceux qui cherchent au bon endroit."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:rotten_spell_book",
+      "text": "Ce qui fut peut-être un livre plus puissant a pourri, et il n'en reste que trois pages. Il dépasse pourtant la plupart des grimoires de la Surface. On le pille dans des lieux tout aussi pourris, partout à la Surface."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:villager_spell_book",
+      "text": "Un livre ordinaire, avec une petite bénédiction, fait un bon canal pour la magie divine. Gagnez la confiance des villageois, surtout en libérant les captifs de l'Archévocateur, et l'un d'eux finira entre vos mains."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blaze_spell_book",
+      "text": "Chaque blaze, sans le savoir, en cache un sur lui. Toute l'astuce est de le tuer en espérant que le livre ne parte pas en cendres."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:druidic_spell_book",
+      "text": "Une forte énergie magique persiste dans le grimoire pourri. Le livre pourrait être béni à nouveau avec le bon remède."
+    }
+  ]
+}

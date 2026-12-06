@@ -1,0 +1,7 @@
+{
+    "name": "Nouveaux effets",
+    "parent": "apotheosis:potion/potion",
+    "description": "Cette section détaille les nouveaux effets de potion ajoutés par Apothic Attributes.",
+    "icon": "minecraft:experience_bottle",
+    "flag": "apotheosis:potion"
+}

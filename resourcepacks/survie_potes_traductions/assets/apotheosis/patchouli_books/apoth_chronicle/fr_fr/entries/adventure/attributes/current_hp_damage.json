@@ -1,0 +1,13 @@
+{
+    "name": "Dégâts selon la vie actuelle",
+    "icon": "minecraft:dragon_head",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Les $(9)dégâts selon la vie actuelle$() sont des dégâts à l'impact. À chaque coup, vous infligez en dégâts physiques supplémentaires un pourcentage de la vie actuelle de la cible.$(p)Cette statistique n'existe que sur les armes de corps à corps."
+        }
+    ]
+}

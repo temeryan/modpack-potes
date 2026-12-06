@@ -1,0 +1,19 @@
+{
+    "name": "Taille de gemmes",
+    "icon": "apotheosis:gem_cutting_table",
+    "category": "apotheosis:adventure/gems",
+    "flag": "apotheosis:adventure",
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:gem_cutting_table",
+            "text": "La $(9)table de taille de gemmes$() sert à améliorer les $(l:apotheosis:adventure/gems/gems)gemmes$().$(p)Améliorer une gemme coûte en général de la $(9)poussière de gemme$(), des $(9)matériaux de rareté$() et une seconde gemme de même pureté."
+        },
+        {
+            "title": "Coût d'amélioration",
+            "type": "patchouli:text",
+            "text": "Le coût d'amélioration d'une gemme augmente avec sa pureté.$(p)Les gemmes plus puissantes exigent plus de $(9)poussière de gemme$() et des $(9)matériaux de rareté$() de niveau supérieur.$(p)Le coût exact d'amélioration d'une gemme est visible dans JEI."
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "name": "Gemmes",
+    "icon": "apotheosis:gem",
+    "category": "apotheosis:adventure/gems",
+    "flag": "apotheosis:adventure",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Une $(9)gemme$() est un cristal de force condensée.$(p)Sertie dans un objet à affixes, une gemme confère un puissant bonus.$(p)Une gemme peut donner des bonus différents selon l'objet, et peut être améliorée."
+        },
+        {
+            "title": "Pureté",
+            "type": "patchouli:text",
+            "text": "Chaque gemme a une pureté, de $(#808080)fêlée$() à $(6)parfaite$().$(p)La pureté seule détermine la puissance de la gemme, et les gemmes plus pures coûtent plus cher à améliorer.$(p)Une gemme $(6)parfaite$() ne peut plus être améliorée."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Obtenir des gemmes",
+            "text": "On trouve des gemmes dans les coffres, et parfois en tuant des créatures. Elles tombent plus souvent pour de vrais joueurs, mais ont une très faible chance de tomber via des machines ou d'autres sources automatisées.$(p)Les boss ont plus de chances de lâcher des gemmes."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Sertir des gemmes",
+            "text": "Pour sertir une gemme dans un objet, combinez les deux dans une table de forge, ou prenez la gemme et faites un clic droit sur l'objet dans n'importe quel inventaire.$(p)Chaque gemme indique dans quels objets elle peut être sertie.$(p)Certaines gemmes sont $(#C73912)uniques$() : un seul exemplaire peut être serti dans un même objet."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Retirer des gemmes",
+            "text": "Retirer des gemmes d'un objet était difficile, mais d'habiles alchimistes ont trouvé comment faire.$(p)Leurs notes figurent à la page suivante."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:sigil_of_withdrawal",
+            "title": "Sceau de retrait",
+            "text": "Combinez un objet serti avec un $(9)sceau de retrait$() dans une table de forge pour retirer ses gemmes serties. L'objet et toutes les gemmes vous sont rendus."
+        }
+    ]
+}

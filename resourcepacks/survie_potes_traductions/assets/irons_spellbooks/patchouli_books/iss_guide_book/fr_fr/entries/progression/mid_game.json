@@ -1,0 +1,50 @@
+{
+  "name": "Milieu de partie",
+  "icon": "irons_spellbooks:scroll_forge",
+  "category": "irons_spellbooks:root",
+  "sortnum": -2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Forge à parchemins",
+      "text": "Une fois les ressources du Nether atteintes, vous débloquez une toute nouvelle façon de gagner en puissance : la forge à parchemins.$(br2)La forge à parchemins sert à fabriquer des parchemins avec de l'encre, du papier et un focus. L'encre fixe la rareté (et donc le niveau), le focus fixe l'école du sort."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:scroll_forge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Nouveaux grimoires",
+      "text": "De plus, les grimoires intermédiaires se fabriquent avec des ressources du Nether.",
+      "recipe": "irons_spellbooks:gold_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:diamond_spell_book",
+      "text": "La peau de hoglin est lâchée par les hoglins."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:magic_cloth",
+      "title": "Nouveaux matériaux",
+      "text": "Commencez aussi à fabriquer des armures plus solides en tissu arcanique. Pour obtenir beaucoup d'essence arcanique, vous devrez piller les structures magiques."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Armure d'épouvantail",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:pumpkin_boots',Count:1b},{id:'irons_spellbooks:pumpkin_leggings',Count:1b},{id:'irons_spellbooks:pumpkin_chestplate',Count:1b},{id:'irons_spellbooks:pumpkin_helmet',Count:1b}],NoBasePlate:1b}"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blank_rune",
+      "title": "Matériaux rares",
+      "text": "Pour continuer à progresser, cherchez des pierres runiques dans les structures magiques. Elles servent à fabriquer des armures encore plus puissantes. Les mages de classe lâchent toujours une rune de leur école."
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

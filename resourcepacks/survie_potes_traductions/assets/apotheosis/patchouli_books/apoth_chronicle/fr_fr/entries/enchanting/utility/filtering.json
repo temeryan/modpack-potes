@@ -1,0 +1,27 @@
+{
+  "name": "Filtrage d'enchantements",
+  "icon": "apothic_enchanting:filtering_shelf",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il est parfois souhaitable d'éviter complètement certains enchantements lors de l'enchantement.$(p)La $(9)Bibliothèque marine de filtration aquatique$() le permet."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:filtering_shelf",
+      "title": "Filtration aquatique",
+      "text": "Cette bibliothèque accepte jusqu'à six livres à enchantement unique, et empêche ces enchantements d'apparaître."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour l'utiliser, insérez simplement un livre à enchantement unique de l'enchantement à bannir.$(p)Cet enchantement ne sera plus disponible à la table d'enchantement.$(p)La bibliothèque gagne aussi de l'$(eterna) et de l'$(arcana) selon le nombre de livres insérés."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Note : les livres s'insèrent comme dans une bibliothèque sculptée, et la bibliothèque doit être à un emplacement de bibliothèque valide pour fonctionner.$(p)Les enchantements bannis apparaissent dans l'$(l:apotheosis:enchanting/table/info)écran d'informations d'enchantement$()."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Niveaux 1 à 30",
+  "icon": "minecraft:bookshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Atteindre le niveau 30",
+      "recipe": "minecraft:bookshelf",
+      "text": "Le niveau 30 s'atteint comme d'habitude, avec quinze bibliothèques."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Autres statistiques",
+      "item": "minecraft:skeleton_skull",
+      "text": "À ce stade, quelques options simples permettent d'augmenter les autres statistiques.$(p)Les bougies augmentent l'$(arcana), et les crânes augmentent la $(quanta)."
+    }
+  ]
+}

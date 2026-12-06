@@ -1,0 +1,13 @@
+{
+    "name": "Déchiquetage de protection",
+    "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Le $(9)déchiquetage de protection$() vous permet d'ignorer un pourcentage des points de protection de votre cible quand vous attaquez.$(p)Le $(9)déchiquetage de protection$() s'applique avant la $(9)perforation de protection$()."
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "name": "Écrin à gemmes",
+    "icon": "apotheosis:gem_case",
+    "category": "apotheosis:adventure/gems",
+    "flag": "apotheosis:adventure",
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "apotheosis:gem_case",
+            "text": "L'$(9)écrin à gemmes$() sert à ranger des $(l:apotheosis:adventure/gems/gems)gemmes$().$(p)Il peut contenir jusqu'à trente-deux mille gemmes de chaque type et de chaque pureté, et peut être amélioré pour en contenir plus."
+        },
+        {
+            "title": "Filtres",
+            "type": "patchouli:text",
+            "text": "L'écrin à gemmes a deux filtres : un filtre par nom et un filtre par objet.$(p)Le filtre par nom permet de chercher une gemme par son nom ; le filtre par objet, de chercher les gemmes qui peuvent être serties dans un objet précis."
+        },
+        {
+            "title": "Taille de gemmes",
+            "type": "patchouli:text",
+            "text": "L'écrin à gemmes a aussi six emplacements annexes pour ranger des matériaux d'amélioration.$(p)S'il contient assez de matériaux et de gemmes, selon les recettes d'amélioration de pureté, vous pouvez améliorer vos gemmes directement dans l'écrin.$(p)Cela rend la $(l:apotheosis:adventure/gems/gem_cutting)table de taille de gemmes$() pratiquement inutile."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "apotheosis:ender_gem_case",
+            "title": "Un écrin suprême",
+            "link_recipe": true,
+            "text": "L'$(9)écrin à gemmes de la maison Fabergé$() a une $(6)capacité de stockage$() de deux milliards.$(p)Il ne peut pas être fabriqué directement : il faut le créer par $(l:apotheosis:enchanting/table/infusion)enchantement par infusion$()."
+        }
+    ]
+}

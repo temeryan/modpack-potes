@@ -1,0 +1,17 @@
+{
+    "name": "Savoir ancien",
+    "icon": "minecraft:experience_bottle",
+    "category": "apotheosis:potion/effects",
+    "flag": "apotheosis:potion",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La potion de $(9)savoir ancien$() donne un effet bénéfique.$(p)Tant qu'il agit, l'expérience produite par les créatures que vous tuez et les blocs que vous minez est multipliée."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Au niveau I, elle quadruple l'expérience obtenue.$(p)Au niveau II, elle la multiplie par 8.$(p)La potion renforcée est de niveau IV, pour x16. Le multiplicateur est configurable."
+        }
+    ]
+}

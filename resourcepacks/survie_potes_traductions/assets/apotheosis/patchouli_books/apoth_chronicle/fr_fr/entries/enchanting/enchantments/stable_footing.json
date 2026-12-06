@@ -1,0 +1,17 @@
+{
+  "name": "Assise stable",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Assise stable$() est un enchantement pour bottes.$(p)Il annule le malus de vitesse de minage en vol.$(p)Cela inclut tous les malus liés au fait de ne pas être au sol."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combiné à $(9)Affinité aquatique$(), vous minez à pleine vitesse même en nageant."
+    }
+  ]
+}

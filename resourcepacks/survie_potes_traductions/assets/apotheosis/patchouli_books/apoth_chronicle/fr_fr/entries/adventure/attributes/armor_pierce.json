@@ -1,0 +1,13 @@
+{
+    "name": "Perforation d'armure",
+    "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)perforation d'armure$() vous permet d'ignorer une quantité fixe de l'armure de votre cible quand vous attaquez.$(p)Un surplus de perforation d'armure peut donner à votre cible une armure négative."
+        }
+    ]
+}

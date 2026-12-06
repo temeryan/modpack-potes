@@ -1,0 +1,16 @@
+{
+  "name": "Graine d'enchantement",
+  "icon": "minecraft:wheat_seeds",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tout ce qui touche à l'enchantement (et quelques autres mécaniques) repose sur votre $(9)graine d'enchantement$().$(p)La graine change chaque fois que vous enchantez un objet à une table d'enchantement."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tant que votre graine ne change pas, tous les résultats aléatoires qui en dépendent restent identiques.$(p)Par exemple, les enchantements choisis pour un emplacement donné dépendent de la graine."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "Capture",
+    "icon": "minecraft:enchanted_book",
+    "category": "apotheosis:spawner/spawner",
+    "flag": "apotheosis:spawner",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "On peut changer la créature d'un générateur de créatures avec un $(9)œuf d'apparition$().$(p)D'habitude, ceux-ci sont impossibles à obtenir. Pour y remédier, Apothic Spawners ajoute l'enchantement $(9)Capture$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "minecraft:cow_spawn_egg",
+            "title": "Œufs d'apparition",
+            "text": "Chaque niveau de l'enchantement $(9)Capture$() donne une très faible chance que les créatures lâchent leur œuf d'apparition en mourant.$(p)Les créatures sans œuf d'apparition, ou celles mises sur liste noire (les boss, par exemple), ne peuvent pas en lâcher."
+        }
+    ]
+}

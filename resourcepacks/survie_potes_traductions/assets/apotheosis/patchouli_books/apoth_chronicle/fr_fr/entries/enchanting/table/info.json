@@ -1,0 +1,64 @@
+{
+  "name": "L'écran d'informations",
+  "icon": "apotheosis:textures/gui/book/question_mark.png",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La table d'enchantement dispose d'un écran pratique pour découvrir les enchantements disponibles.$(p)Pour l'ouvrir, placez un objet dans la table d'enchantement et cliquez sur le point d'interrogation en haut à droite."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ce chapitre présente cet écran et vous aide à vous y retrouver.$(p)Une fois que vous le maîtrisez, l'enchantement n'aura plus de secret pour vous."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Le sélecteur d'emplacement",
+      "images": [
+        "apotheosis:textures/gui/book/slot_selector.png"
+      ],
+      "text": "Il permet de choisir l'emplacement d'enchantement à examiner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "L'emplacement sélectionné est mis en surbrillance, et les emplacements indisponibles sont grisés.$(p)Survoler un emplacement affiche son niveau, sa $(4)puissance minimale$() et sa $(9)puissance maximale$()."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Fenêtre des enchantements",
+      "images": [
+        "apotheosis:textures/gui/book/enchantments_window.png"
+      ],
+      "text": "Elle montre les enchantements disponibles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Selon l'objet et le niveau de puissance sélectionné, un certain ensemble d'enchantements est disponible.$(p)Cette fenêtre affiche chaque enchantement, son niveau, sa rareté et sa probabilité d'être choisi.$(p)Elle indique aussi quels enchantements sont incompatibles entre eux."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Le curseur de puissance",
+      "images": [
+        "apotheosis:textures/gui/book/power_slider.png"
+      ],
+      "text": "Il permet de changer le niveau de puissance simulé."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quand vous choisissez un emplacement, le curseur de puissance se place automatiquement au milieu de la plage de puissance.$(p)Le curseur ne descend pas sous la $(4)puissance minimale$() et ne monte pas au-delà de la $(9)puissance maximale$() de l'emplacement."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Poids de rareté",
+      "images": [
+        "apotheosis:textures/gui/book/weights.png"
+      ],
+      "text": "Montre le poids de chaque rareté."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chaque enchantement a une rareté, et chaque rareté a un poids.$(p)La probabilité de choisir un enchantement est son poids divisé par le total (la somme des poids de tous les enchantements disponibles).$(p)L'$(arcana) peut modifier les poids de rareté."
+    }
+  ]
+}

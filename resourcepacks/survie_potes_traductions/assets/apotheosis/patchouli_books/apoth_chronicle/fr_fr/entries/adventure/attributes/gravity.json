@@ -1,0 +1,13 @@
+{
+    "name": "Gravité",
+    "icon": "minecraft:elytra",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La $(9)gravité$() est la vitesse à laquelle vous tombez, appliquée à chaque tick (0,08 en vanilla).$(p)On la trouve sur les plastrons et certaines gemmes de base.$(p)Remarque : la gravité peut être négative. Avec une gravité négative, vous flottez vers le haut."
+        }
+    ]
+}

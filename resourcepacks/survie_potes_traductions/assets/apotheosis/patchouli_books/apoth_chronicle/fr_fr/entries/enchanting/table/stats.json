@@ -1,0 +1,56 @@
+{
+  "name": "Statistiques d'enchantement",
+  "icon": "minecraft:bookshelf",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Avec Apotheosis, l'enchantement ne dépend plus seulement des niveaux.$(p)Il existe actuellement cinq nouvelles statistiques d'enchantement.$(p)Les blocs qui en donnent les affichent dans leur infobulle."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Eterna",
+      "text": "L'$(eterna) est la statistique principale de l'enchantement.$(p)Chaque point d'$(eterna) augmente de un le niveau d'enchantement maximal. Une bibliothèque vanilla en donne deux, donc quinze bibliothèques atteignent le niveau 30.$(p)Certains blocs ne donnent de l'$(eterna) que jusqu'à une certaine valeur maximale."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quanta",
+      "anchor": "quanta",
+      "text": "La $(quanta) est une statistique secondaire. Elle règle la variance de l'enchantement.$(p)Quand vous enchantez, vous avez une $(6)puissance de base$(), le niveau dépensé, puis une $(#CC00CC)puissance finale$() après toutes les modifications.$(p)La $(quanta) est l'un des facteurs de ces modifications."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Une valeur est tirée entre $(4)1 - Quanta$() et $(9)1 + Quanta$().$(p)Votre $(#CC00CC)puissance finale$() est égale à cette valeur multipliée par votre $(6)puissance de base$().$(p)Plus la $(quanta) est élevée, plus la plage de puissance est large : votre $(#CC00CC)puissance finale$() devient moins régulière."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Arcana",
+      "text": "L'$(arcana) est une statistique secondaire. Elle règle les poids de rareté et, à certains seuils, garantit des enchantements supplémentaires.$(p)À 25 % d'$(arcana), vous recevez toujours au moins deux enchantements. À 75 %, toujours trois."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Par défaut, les raretés ont ces poids :$(p)Commun : 10$(br)Peu commun : 5$(br)Rare : 2$(br)Très rare : 1$(p)Chaque tranche de 10 % d'$(arcana) modifie les poids, jusqu'à les inverser complètement.$(p)Survoler la barre d'$(arcana) affiche les poids actuels."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Stabilité quantique",
+      "anchor": "rectification",
+      "text": "La stabilité quantique est une statistique tertiaire. Elle agit directement sur la borne basse des modifications de $(quanta).$(p)Quand elle est présente, vous ne pouvez plus obtenir de modificateurs de $(quanta) négatifs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Maths quantiques",
+      "text": "Si vous n'aimez pas les maths, passez à la page suivante.$(p)Normalement, les tirages de $(quanta) suivent une loi normale sur toute la plage ; une fois stabilisés, ils suivent une loi uniforme sur la partie positive."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Indices",
+      "text": "Les indices sont une autre statistique tertiaire.$(p)Chaque table commence avec un indice, et chaque indice vous permet de voir un élément de plus dans la fenêtre d'aperçu.$(p)Quand vous voyez tous les enchantements disponibles, le texte change légèrement."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Vous pouvez aussi tomber à zéro indice, et ne plus rien voir du tout."
+    }
+  ]
+}

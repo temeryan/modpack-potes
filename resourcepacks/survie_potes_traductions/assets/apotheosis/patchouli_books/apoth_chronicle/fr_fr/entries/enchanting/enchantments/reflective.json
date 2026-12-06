@@ -1,0 +1,17 @@
+{
+  "name": "Défenses réfléchissantes",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)Défenses réfléchissantes$() est un enchantement de bouclier.$(p)Chaque attaque bloquée a une chance de renvoyer à l'attaquant une partie des dégâts bloqués.$(p)Chaque renvoi coûte de la durabilité au bouclier."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Les dégâts renvoyés deviennent des dégâts magiques.$(p)À niveau assez élevé, $(9)Défenses réfléchissantes$() inflige plus que les dégâts d'origine."
+    }
+  ]
+}

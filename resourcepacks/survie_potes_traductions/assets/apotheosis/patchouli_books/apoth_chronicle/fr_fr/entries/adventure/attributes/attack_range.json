@@ -1,0 +1,13 @@
+{
+    "name": "Portée d'interaction avec les entités",
+    "icon": "minecraft:skeleton_skull",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Votre $(9)portée d'interaction avec les entités$() est la distance maximale à laquelle vous pouvez frapper une cible avec une arme de corps à corps.$(p)On la trouve en général sur les armes."
+        }
+    ]
+}

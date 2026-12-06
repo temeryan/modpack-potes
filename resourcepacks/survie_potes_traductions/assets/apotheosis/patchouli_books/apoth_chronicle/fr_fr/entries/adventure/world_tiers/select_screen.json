@@ -1,0 +1,32 @@
+{
+    "name": "Choix du palier",
+    "icon": "apotheosis:textures/gui/book/haven_icon.png",
+    "category": "apotheosis:adventure/world_tiers",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "L'$(9)écran de choix du palier du monde$() est votre page tout-en-un pour découvrir et gérer les $(6)paliers du monde$().$(p)On l'ouvre avec le raccourci « Ouvrir le choix du palier du monde », par défaut Ctrl+T."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Activer un palier",
+            "text": "Les paliers ne s'activent pas tout seuls. Quand vous débloquez un nouveau palier, il faut d'abord l'activer avec le bouton « Activer ».$(p)Pour choisir un palier, cliquez sur son symbole à l'écran, puis activez-le avec le bouton."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Infos du palier",
+            "text": "Pour voir les infos d'un palier, choisissez-le puis appuyez sur le bouton « Infos détaillées ».$(p)Vous verrez les poids de rareté et de pureté de ce palier, ainsi que les augmentations de palier qui s'appliqueront.$(p)Les poids affichés tiennent compte de votre chance. Maintenez Maj pour voir les valeurs par défaut."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Tutoriel",
+            "text": "Le bouton « ? » ouvre le tutoriel des paliers du monde.$(p)Tant que vous n'avez jamais activé de palier, les objets à affixes sont $(9)non identifiés$() et cachent leur description."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Remarques",
+            "text": "Vous pouvez passer d'un palier débloqué à l'autre à tout moment, sauf si un modpack a désactivé le changement manuel.$(p)En multijoueur, chaque joueur peut avoir un palier différent sans gêner les autres. La plupart du contenu se fonde sur le palier du joueur le plus proche."
+        }
+    ]
+}

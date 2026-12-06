@@ -1,0 +1,13 @@
+{
+    "name": "Dégâts de froid",
+    "icon": "minecraft:blue_ice",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Les $(9)dégâts de froid$() sont des dégâts magiques bonus ajoutés aux attaques au corps à corps. Ils ralentissent aussi la cible, selon la force des dégâts.$(p)On les trouve sur les armes de corps à corps."
+        }
+    ]
+}

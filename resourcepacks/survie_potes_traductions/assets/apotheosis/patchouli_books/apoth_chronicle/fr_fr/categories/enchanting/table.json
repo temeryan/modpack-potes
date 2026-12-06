@@ -1,0 +1,8 @@
+{
+    "name": "La table d'enchantement",
+    "description": "Cette section présente les changements apportés à la table d'enchantement.",
+    "icon": "minecraft:enchanting_table",
+    "flag": "apotheosis:enchanting",
+    "parent": "apotheosis:enchanting/enchanting",
+    "sortnum": -2
+}

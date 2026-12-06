@@ -1,0 +1,33 @@
+{
+    "name": "Envahisseurs apothiques",
+    "icon": "minecraft:beacon",
+    "category": "apotheosis:adventure/mobs",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Un bruit étrange, un message singulier et un immense rayon de lumière tombé du ciel…$(p)Tout indique l'incursion d'un envahisseur apothique !"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Apparition",
+            "text": "Les envahisseurs remplacent une petite partie des apparitions naturelles de monstres. À la Surface, ils apparaissent en surface ou sous terre près de votre profondeur ; dans le Nether, n'importe où ; dans l'End, seulement sur les îles extérieures.$(p)Ils n'apparaissent jamais au palier $(9)Havre$()."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Apparition",
+            "text": "Leur arrivée est signalée par un bruit fort, un message et un rayon de balise.$(p)Les envahisseurs sont plus fréquents aux paliers du monde élevés, et leur taux varie selon la dimension."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Rareté des envahisseurs",
+            "text": "Chaque envahisseur a une rareté, indiquée par la couleur de son nom et de son contour.$(p)Les envahisseurs plus rares sont plus forts, mais lâchent un meilleur butin."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Butin",
+            "text": "Les envahisseurs lâchent forcément un $(l:apotheosis:adventure/mobs/invader_items)objet à affixes spécial$() et peuvent avoir des tables de butin bonus en plus de celles de leur créature normale.$(p)Ils ont aussi plus de chances de lâcher des gemmes."
+        }
+    ]
+}

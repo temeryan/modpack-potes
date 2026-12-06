@@ -1,0 +1,17 @@
+{
+    "name": "Surplus de soin",
+    "icon": "minecraft:experience_bottle",
+    "category": "apotheosis:adventure/attributes",
+    "flag": "apotheosis:adventure",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Avec le $(9)surplus de soin$(), une partie des dégâts physiques que vous infligez vous revient sous forme de bouclier d'absorption.$(p)Contrairement au vol de vie, le surplus de soin fonctionne quand votre vie est pleine."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "L'absorption est plafonnée à la moitié de votre vie maximale et ne s'applique qu'aux coups au corps à corps.$(p)Cette statistique n'existe que sur les armes de corps à corps."
+        }
+    ]
+}

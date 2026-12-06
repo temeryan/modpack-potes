@@ -1,0 +1,19 @@
+{
+    "name": "Wither",
+    "icon": "minecraft:textures/mob_effect/wither.png",
+    "category": "apotheosis:potion/recipes",
+    "flag": "&apotheosis:potion,apotheosis:wstloaded",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(c)Wither$() est un effet hostile qui ne peut normalement pas être fabriqué.$(p)Tant que vous en êtes affligé, vous subissez des dégâts à chaque tick.$(p)Contrairement au poison, ces dégâts peuvent être mortels."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "title": "Recette d'alchimie",
+            "item": "wstweaks:fragment",
+            "text": "Cette potion s'obtient avec une potion étrange et un fragment de crâne de wither.$(p)Elle peut être prolongée, renforcée ou rendue jetable avec les ingrédients habituels."
+        }
+    ]
+}

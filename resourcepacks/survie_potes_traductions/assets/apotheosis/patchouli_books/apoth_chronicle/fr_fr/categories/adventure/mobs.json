@@ -1,0 +1,7 @@
+{
+    "name": "Créatures apothiques",
+    "description": "Apotheosis introduit diverses variantes de créatures qui apparaîtront dans votre monde.$(p)Cette section présente les types de créatures existants et où les trouver.",
+    "icon": "apotheosis:boss_summoner",
+    "flag": "apotheosis:adventure",
+    "parent": "apotheosis:adventure/adventure"
+}
