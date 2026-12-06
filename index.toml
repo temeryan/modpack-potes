@@ -358,6 +358,10 @@ file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/advanceme
 hash = "66e519fee49d34252af4224451cfd0b31d025bd977c313ee1e1e4e1216e11f4d"
 
 [[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/advancement/progression/haven.json"
+hash = "473e583e6e0243ae6105378fab76bbfc0d7981fa115c33810b2e304b5435b502"
+
+[[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/advancement/progression/pinnacle.json"
 hash = "afeb9a5fbfbeaef746fdec54da3a8972e05ca5c972df3e7c140e4e2f229eb260"
 
