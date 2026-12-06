@@ -1,0 +1,21 @@
+{
+  "ftbteams.team_already_exists": "L'équipe %s existe déjà !",
+  "ftbteams.out_of_lives": "Votre équipe n'a plus de vies ! Impossible d'inviter de nouveaux membres !",
+  "ftbteams.lost_a_life": "Votre équipe a perdu une vie ! %s / %s vies restantes !",
+  "ftbteams.kicked_no_lives": "Le joueur %s a été exclu car il est mort et votre équipe n'a plus de vies !",
+  "ftbteams.disbanded_no_lives": "Votre équipe a été dissoute car vous n'aviez plus de vies ni de joueurs !",
+  "ftbteams.party_full": "Impossible d'ajouter de nouveaux joueurs, votre équipe est complète ! Taille maximale : %s membre(s)",
+  "ftbteams.gui.toggle_chat": "Cliquez pour activer/désactiver",
+  "ftbteams.message.limited_lives": "Votre équipe a %s / %s vies restantes !",
+  "ftbteams.message.limited_lives.warn": "Si vous mourez, vous serez exclu de l'équipe !",
+  "ftbteams.message.chat_redirected.on": "Les messages sont redirigés vers le tchat d'équipe",
+  "ftbteams.message.chat_redirected.off": "Les messages sont envoyés dans le tchat normal",
+  "ftbteams.message.added_stage": "Étape d'équipe ajoutée : %s",
+  "ftbteams.message.no_team_stages": "Aucune étape pour cette équipe",
+  "ftbteams.message.removed_stage": "Étape d'équipe retirée : %s",
+  "ftbteams.message.team_stages_header": "%s étape(s) pour cette équipe :",
+  "ftbteams.message.set_property": "Propriété %s définie sur %s",
+  "ftbteams.message.parse_failed": "Impossible de lire la valeur : %s",
+  "ftbteams.message.property_not_editable": "La propriété %s ne peut pas être modifiée !",
+  "ftbteams.click_show_info": "Cliquez pour afficher les infos de l'équipe"
+}

@@ -435,12 +435,100 @@ hash = "6da7a2963e50027ed4eaf763bcc5f5cf7e039742d11b40ac9f80cb283c0f62e7"
 preserve = true
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apotheosis/lang/fr_fr.json"
+hash = "18dd893c340eed9d58abfc47620d0e93dc862ff70b81fbb9152fa05e1168943a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apothic_attributes/lang/fr_fr.json"
+hash = "e0935815822d726fc79e63eaccb5d9fa6632a4a43a8bc5e977c814fb59179e52"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apothic_enchanting/lang/fr_fr.json"
+hash = "5bb6255b26fce3b60ae950604e0ef15cfd0733db850a26f7391dc27d3dfb76d4"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/apothic_spawners/lang/fr_fr.json"
+hash = "52ec25772c98e4de6621b14bdb9f12e7f3e4273c722bc84a57430b2cda2dcad0"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/cataclysm/lang/fr_fr.json"
 hash = "7a31bdd3a5e4a279b8ca65c7e9f3fd51f9754b8a47f8cc06719f9ba96d1385a6"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/cataclysm_spellbooks/lang/fr_fr.json"
+hash = "f03f4b1d168906c7b5ea63ad564eb589728f0306122d18a494a05831af4b0735"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/ftblibrary/lang/fr_fr.json"
+hash = "46f84ad84aadf752f2492d50af2da10529439879a9338a7bbae328e3dadee300"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/ftbquests/lang/fr_fr.json"
+hash = "cb7841651cbe243e9820f8175dff6a1b28d933aff538f7106e77c5ebb55387f9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/ftbteams/lang/fr_fr.json"
+hash = "bed06f4013b183ff337e8f51879a1e13d158d92cfa124ad9ccfba2de03d2c161"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/hazennstuff/lang/fr_fr.json"
+hash = "695ae80d776b1bdc11cddeba773413a2da45020c0c6ce231a7f9e77176f34dbb"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/hazentouvelib/lang/fr_fr.json"
+hash = "8ac40a452206403880218414c6d8bc76c772eb853066727bf8eb81b40c289d44"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iris/lang/fr_fr.json"
+hash = "589fa014ccaa6a661c4bd3f0f8ccb47fdca3b7742d57f3f02cdd58acaf8dbc91"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_apothic/lang/fr_fr.json"
+hash = "e776ac0041b375920d781073eb23cba71d21ac81b02347ebb5ed8ef2df34897d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/lang/fr_fr.json"
+hash = "e27a0f283b9cc13b3f278a8daef62d5379ecb7375b4892b989423444e7dcbe8b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/jade/lang/fr_fr.json"
+hash = "f9be8306ce0ba3828333064227e888c17dbcf62606844c131950faf3b7e2804c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/jei/lang/fr_fr.json"
+hash = "565d3253355720b04a34f9e718a6c4f396ca915903465ae4d0701eda8ca91d4f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/sodium/lang/fr_fr.json"
+hash = "f7093cdca2d937ee70724ad21c32bf467bb19c6ba343020e2a5805bb16eef280"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/sophisticatedbackpacks/lang/fr_fr.json"
+hash = "70f1957b4500c632a972afbe301040d8df36602b5d0b71c195c7e125af32f6ad"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/sophisticatedcore/lang/fr_fr.json"
+hash = "3c499151759b871a59c566c61b64075079cb9df79678f193b2258f673f853177"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/waystones/lang/fr_fr.json"
+hash = "eec089edee6dc56fb791c4bd03d5d501597c85885232d6ff597993146bee20a1"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/xaerolib/lang/fr_fr.json"
+hash = "1fc52fc93cba228ffa49c8e2da05d8bad1f64c6249ef0590e4143f0f3acfab72"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/xaerominimap/lang/fr_fr.json"
+hash = "a9d46cbaffaaa2cc6454a9bbfe05eabdc37fbd27e2b79bada49784617e2762d6"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/xaeroworldmap/lang/fr_fr.json"
+hash = "6ad7b73ea780b5f4f938356c201bbb6c083d07cd76af563146622c7f65119513"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/pack.mcmeta"
-hash = "f6fed8fed3773e2ff63b61d52c6b23c09af6d6b4705fa8bb42807ef21d9a901a"
+hash = "c06c110883458a8ee77fd5218f1fd3b178aa10725487c2c3ccbea8f9b68b800f"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
