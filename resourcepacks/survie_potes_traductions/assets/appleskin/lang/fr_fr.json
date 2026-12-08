@@ -1,0 +1,5 @@
+{
+  "appleskin.configuration.showFoodStatsInDebugOverlay": "Afficher les valeurs nutritives sur l'écran de débogage",
+  "appleskin.configuration.showFoodValuesInTooltip": "Afficher les valeurs nutritives dans les infobulles",
+  "appleskin.configuration.showFoodValuesInTooltipAlways": "Toujours afficher les valeurs nutritives dans les infobulles"
+}

@@ -47,6 +47,10 @@ file = "config/simplebackups-common.toml"
 hash = "c5457fd9a55eabfdca689b8f8e8a30b6fda8440928ee1c0e3a4f303c4fb58307"
 
 [[files]]
+file = "config/solonion.json"
+hash = "643b421cdcb835159c79f94ccff735785b0640fc9b903dd5c9b17d0cb40cb646"
+
+[[files]]
 file = "config/towns_and_towers/structure_rarity_new.json5"
 hash = "9d8bc42216d8bb5fd9010d57df55b294381cf73b23a6ad86946475c500d5f6bd"
 
@@ -90,6 +94,11 @@ hash = "e3cf8a1207e85580723e384bf59688be26b80373b49c1d64972528cdc0dcac6d"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
+metafile = true
+
+[[files]]
 file = "mods/aquamirae.pw.toml"
 hash = "10dc7afc136128d610ab128437036a531169ed44195386403366336fa831dffb"
 metafile = true
@@ -107,6 +116,11 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
 
 [[files]]
@@ -130,8 +144,23 @@ hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
 metafile = true
 
 [[files]]
+file = "mods/create-central-kitchen.pw.toml"
+hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "1eb81b032d31a3e8985cff247e8318dce7993883c32f6f2a37fe0011e16f4105"
 metafile = true
 
 [[files]]
@@ -150,8 +179,28 @@ hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
+file = "mods/enders-delight.pw.toml"
+hash = "bfacd9df75ed4c19ba58ed123f6a9dab58ab6e4b66d412c019db1d7e3bf73e78"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
+file = "mods/farmers-cutting-quark.pw.toml"
+hash = "9bae8288a67ea91ce6f099c5409be7d142ca65b08a2fbd52629baa2ecb6c0509"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/farmers-spell.pw.toml"
+hash = "f07797dbb73e10ed3c6778c0425925ef39b6bf90249f9beb5e2f2d500d8b0829"
 metafile = true
 
 [[files]]
@@ -162,6 +211,11 @@ metafile = true
 [[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
+metafile = true
+
+[[files]]
+file = "mods/friends-and-foes-forge.pw.toml"
+hash = "c9cc02fd0b4808964c9b04f5888bd18da03e8ea2523ac0b0eb30124c0075fdde"
 metafile = true
 
 [[files]]
@@ -245,6 +299,11 @@ hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
+file = "mods/l_enders-cataclysm-delight.pw.toml"
+hash = "cbeeca4c51745ea29bc906e6ced2077ab4600fcd9febe041987d284a3cc64589"
+metafile = true
+
+[[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
 metafile = true
@@ -257,6 +316,41 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "8fcf9b022a79aeabcd6b22dce076f9523f5d030e425a085902482201de3d2f0e"
+metafile = true
+
+[[files]]
+file = "mods/macaws-bridges.pw.toml"
+hash = "0c961c709297bcc89f2f07e1eb1049e4d21a331adb020f1786e5a9a0883e037c"
+metafile = true
+
+[[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "b00f8b696187f092a939b7bbbf2ad2f249665776465bac594e2d0f4f37d36dc4"
+metafile = true
+
+[[files]]
+file = "mods/macaws-fences-and-walls.pw.toml"
+hash = "ea28bcac23c070998d1f7df5dcbf248831c33f59067eaf2fd125adfa07c5722c"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "52019f01292cb860fa135485f941fff42f97910267bf122f2f797e31109bb93f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-roofs.pw.toml"
+hash = "b5f1c37740051774214d8dd035df9bac68ddd4d8c71ed8949fdaabd5949829de"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "4a1f84dbcd179fa481a4d0e5f45da24415158d373117348d4438eaceff4f5fcc"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
 metafile = true
 
 [[files]]
@@ -277,6 +371,21 @@ metafile = true
 [[files]]
 file = "mods/more-villagers.pw.toml"
 hash = "f186680e1906cd6fc01c060f48e4e38b2d7401bbfaab538a52ba1b858bc6c3ae"
+metafile = true
+
+[[files]]
+file = "mods/my-nethers-delight.pw.toml"
+hash = "cf98a93ea429786de97d9d7b70c72468909e0b9d1799def65b7c29c419c8d362"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
+metafile = true
+
+[[files]]
+file = "mods/oceans-delight.pw.toml"
+hash = "7bf7c8369bd28212a1e294c60310ccb72f1eb773630970e6ab106ae666766cd3"
 metafile = true
 
 [[files]]
@@ -305,6 +414,11 @@ hash = "2b05d3abd5691664ab4c0914f420bcced2fb3097514810e709992a7b5b0f8738"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
 file = "mods/simple-backups.pw.toml"
 hash = "bb3916bd466676b43fa6e5298a964c445191fa9178b956bf1692cc08249069a1"
 metafile = true
@@ -327,6 +441,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-onion.pw.toml"
+hash = "4ce7b2b172bcaa1e82f43362f12ebfa791612432351912f7c47ed3993033ddc0"
 metafile = true
 
 [[files]]
@@ -400,6 +519,42 @@ file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/recipe/ga
 hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 
 [[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/botanypots/recipe/farmers_spell/crop/amethyst_beetroot_seeds.json"
+hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/botanypots/recipe/farmers_spell/soil/amethyst_block.json"
+hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/botanypots/recipe/farmers_spell/soil/budding_amethyst.json"
+hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/botanypots/recipe/farmers_spell/soil/calcite.json"
+hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/endersdelight/recipe/chorus_pie_slice.json"
+hash = "888fcb241c47f45132ba03120bf6ababe781781acff57db2c2ca21c35ff4dbd7"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/farmers_spell/recipe/create_compat/create_fill_amethyst_tequila.json"
+hash = "57008793039b9e248efd30b92529a0741ce36a7ad03b9a8ec77628823f501dd4"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/farmers_spell/recipe/create_compat/create_fill_catacombs_wine.json"
+hash = "0572e46269a2337dbb93bdae0dd5a6fac9c9b001a3b17dbc5cedfbe6679a7e79"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/farmers_spell/recipe/create_compat/create_fill_ice_venom_wine.json"
+hash = "0fc64bdd2688c9412b5b719315697fa01c2287af31d113c233f3251f2896da0a"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/farmers_spell/recipe/create_compat/create_fill_original_nectar.json"
+hash = "7db4cd5f307a7bbc14ef1da3f334958cb27799b9c98cc0a4c4b3f735090361a2"
+
+[[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/gateways/recipe/basic/blaze.json"
 hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 
@@ -430,6 +585,14 @@ hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/minecraft/tags/function/load.json"
 hash = "129cf5fa0d04087ce171f8eb2415c40332a2a480082bb787c069d348e3a5fa83"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/mynethersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json"
+hash = "8aa14bedfb5bf61fbb9284a744f0e20e4b01cc7c51676a771f5506fa2fb0d4ff"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
+hash = "1739b6bf0fadca881c0a91e5b887db8477c112a24e75c481787b3a07a1ff1ba6"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/function/regles.mcfunction"
@@ -977,12 +1140,20 @@ file = "resourcepacks/survie_potes_traductions/assets/apothic_spawners/lang/fr_f
 hash = "a42159813d71689c1cfc37aeea0ae33f0529be00ebcebcbe2d322729e97b9166"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/appleskin/lang/fr_fr.json"
+hash = "a191d4eacd55d62ac4988d842a2fcdc06bc4cb57fe45bcb24a8ff3e05522c857"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/aquamirae/lang/fr_fr.json"
 hash = "3d2d85c9cec17d73e8c7cfcc661bdd919427c2f65eac58bdc45eb0ca99e1df80"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/azurelib/lang/fr_fr.json"
 hash = "d66a49553960397c8df8832114ae3207d917044e6ffde324dfac94aab53fc84e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/brewinandchewin/lang/fr_fr.json"
+hash = "7babb45190a0237030f928f8639fc2729ce527f17e5a18ab3df955302abd993f"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/cataclysm/lang/fr_fr.json"
@@ -1001,12 +1172,36 @@ file = "resourcepacks/survie_potes_traductions/assets/create/lang/fr_fr.json"
 hash = "3b08ad3da36dd8c8d57fbd4fde98c56d876f4df8bdd37eccf1f91deb59f2316c"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/create_central_kitchen/lang/fr_fr.json"
+hash = "ff5a4ddc0b62747fcc7149ae1729f5a8bc9ec59e3590a7e83b28356b2a9c5e61"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/create_dragons_plus/lang/fr_fr.json"
+hash = "03e1a23f8ec2d03553e7b986ee91e136451c03d60ab097f1dd33c3d542cdb490"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/creativecore/lang/fr_fr.json"
+hash = "7d4a52a660e89de3c01281e8c80434a8253eea6ee9b5c697577fb32c199bc1f1"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/curios/lang/fr_fr.json"
 hash = "2fdc52ade7383efc7198bc9c38320976feea5bce8356b180c5d8ae586d4dd413"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/distanthorizons/lang/fr_fr.json"
 hash = "828bc3f1cffc1c8c0dd45668eb423aae71a28b8ead9414fc53feb6b931c3f9e9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/endersdelight/lang/fr_fr.json"
+hash = "701db2fddfb56e4a5261d62c97039413ed7bb2db7956b18c1992fda9bd5cc5b8"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/farmers_spell/lang/fr_fr.json"
+hash = "780018c88f99f1942465a6202a8e160167d50d01a84110594689898af494ed75"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/farmersdelight/lang/fr_fr.json"
+hash = "e5df48807fc793278950ff17a3d66aba240424ef580a91c3fa6734bcb5d4a5ae"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/fragmentum/lang/fr_fr.json"
@@ -1101,8 +1296,52 @@ file = "resourcepacks/survie_potes_traductions/assets/jei/lang/fr_fr.json"
 hash = "6e2609bebca11b164e1aa589a9a4fb9abf034fe29b52800c17b9bca397996f5e"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/lendersdelight/lang/fr_fr.json"
+hash = "30eb08dbbbd1f988e0bb415e574c6b1e57a870035c30ed517ee28963a276a6cf"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwbridges/lang/fr_fr.json"
+hash = "d84d949d53f3ff5f290ea0ea5ceee514663f2e1f17db871f2d962687d90ea6ec"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwdoors/lang/fr_fr.json"
+hash = "8a3321b8829455d3a3a32575c268644ccd44f5974d8e2a53054f1a1831ca5d1c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwfences/lang/fr_fr.json"
+hash = "d20562ab0c97d26faaabc5cd2a25a5802d752330d1c5579548bdd2ebecc1df1b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwfurnitures/lang/fr_fr.json"
+hash = "4682d698cf09a3c1e7f2bb625962ef6cd8a22c7277335907a484cbb67e08302d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwroofs/lang/fr_fr.json"
+hash = "e33ed5dab724276d1a2651fb700d059598188f69ec8b40a8869238692b0c89cc"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwtrpdoors/lang/fr_fr.json"
+hash = "d8578b8cc2d88c97127b91ede80fb6b9459ad49f51e54f46f6180667bb239ec0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mcwwindows/lang/fr_fr.json"
+hash = "74d4b236a357b0dc46a5ff85a43917785d23b8ee98014453dc6de7dc2aa0b4bd"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/morevillagers/lang/fr_fr.json"
 hash = "e6d3e57907e09e9fcd573f1b67f588d3eeb7def052252488b52e3da73808e644"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/mynethersdelight/lang/fr_fr.json"
+hash = "9af9d00d683335ecd50f3a0d43c7dd82ef1b5f0856e14c84efc8936910e70608"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/naturalist/lang/fr_fr.json"
+hash = "cc6612b1ea1a3865b6f7d632c58c9a5db1846df7cddf4480ea0ad029a435fe7e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/oceansdelight/lang/fr_fr.json"
+hash = "c6319b86098a5feee5772336b337e065e4d8427f962ce7285fe4e12168c73e5b"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/patchouli/lang/fr_fr.json"
@@ -1123,6 +1362,10 @@ hash = "7f2d731bfe9ef317b52786bb8c7d07316535b8c23e98cf15aefea27b5a0c8a82"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/sodium/lang/fr_fr.json"
 hash = "f7093cdca2d937ee70724ad21c32bf467bb19c6ba343020e2a5805bb16eef280"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/solonion/lang/fr_fr.json"
+hash = "7b31478caf83a93738d7b7d7824e9a2d554909d9084dccfb980f2677ebe2315b"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/sophisticatedbackpacks/lang/fr_fr.json"

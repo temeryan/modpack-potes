@@ -1,0 +1,16 @@
+{
+  "dialog.button.ABORT": "Abandonner",
+  "gui.content": "Contenu",
+  "gui.day": "j",
+  "gui.false": "faux",
+  "gui.hour": "h",
+  "gui.ingredient.latest": "Ingrédients récents :",
+  "gui.minute": "min",
+  "gui.perm.add": "Ajouter un groupe",
+  "gui.perm.open": "Ouvrir les permissions",
+  "gui.play": "lire",
+  "gui.second": "s",
+  "gui.true": "vrai",
+  "minecraft.blocks": "Blocs",
+  "minecraft.blocks.counting": "%s bloc(s)"
+}

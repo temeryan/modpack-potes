@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 59 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 84 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -30,6 +30,10 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
   seulement la liste (packwiz) qui les télécharge depuis Modrinth et CurseForge, plus nos réglages.
 - Traduction française de L_Ender's Cataclysm : **notre propre traduction** (pack de ressources
   `survie_potes_traductions`), parce que le fichier français du mod 3.33 est illisible par le jeu.
+- Ce même pack complète le français des autres mods (clés absentes) et corrige les traductions fausses ;
+  rien pour Supplementaries, Moonlight et Friends&Foes (leurs licences ne permettent pas de publier une adaptation).
+- Spice of Life: Onion est un fork de Spice of Life (Sweet Potato / Potato / Carrot Edition) ; Farmer's Delight
+  par vectorwing et ses addons par leurs auteurs respectifs (voir les liens).
 - Outil : [packwiz](https://packwiz.infra.link/) et packwiz-installer.
 
 ## Liste des mods
@@ -48,13 +52,34 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Addons | [Cataclysm: Spellbooks](https://modrinth.com/mod/cataclysm-spellbooks) (Modrinth) | joueurs + serveur | Sorts, bâtons et armures de mage aux couleurs des boss de Cataclysm (+ 2 boss). |
 | Addons | [Gateways to Eternity](https://modrinth.com/mod/gateways-to-eternity) (Modrinth) | joueurs + serveur | Des portails qu'on ouvre pour affronter des vagues de monstres, avec récompenses à la fin. |
 | Addons | [Iron's Apothic Invaders](https://modrinth.com/mod/irons-apothic-invaders) (Modrinth) | joueurs + serveur | Les mages d'Iron's (Nécromancien, Pyromancien, Archévocateur…) peuvent apparaître comme « envahisseurs » d'Apotheosis. |
+| Ajouts | [Aquamirae](https://modrinth.com/mod/aquamirae) (Modrinth) | joueurs + serveur | Biome glacé du Labyrinthe de glace : pirates, Mère du labyrinthe, Capitaine Cornelia, Briseur de navires. |
 | Ajouts | [Create](https://modrinth.com/mod/create) (Modrinth) | joueurs + serveur | Machines et mécanismes (Flywheel et Ponder sont inclus dans le jar de Create). |
 | Ajouts | [Integrated Stronghold](https://modrinth.com/mod/integrated-stronghold) (Modrinth) | joueurs + serveur | Forteresse de l'End (stronghold) refaite et bien plus grande. |
 | Ajouts | [Quark](https://modrinth.com/mod/quark) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold. RÉDUIT au minimum : on garde surtout ses blocs. |
 | Ajouts | [Supplementaries](https://modrinth.com/mod/supplementaries) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold : objets et blocs décoratifs. |
+| Cuisine | [Brewin' And Chewin'](https://modrinth.com/mod/brewin-and-chewin) (Modrinth) | joueurs + serveur | Boissons fermentées et fromages : le fût, les chopes, l'affinage. |
+| Cuisine | [Create: Central Kitchen](https://modrinth.com/mod/create-central-kitchen) (Modrinth) | joueurs + serveur | Lien Create × Farmer's Delight : marmites, poêles, planches et fûts automatisés par les machines de Create. |
+| Cuisine | [Ender's Delight](https://modrinth.com/mod/enders-delight) (Modrinth) | joueurs + serveur | Cuisine de l'End : cultures de l'End, plats au chorus, cuisinière en pierre de l'End. |
+| Cuisine | [Farmer's Cutting: Quark](https://modrinth.com/mod/farmers-cutting-quark) (Modrinth) | serveur | Recettes de planche à découper pour les bois de Quark (données seulement). |
+| Cuisine | [Farmer's Delight](https://modrinth.com/mod/farmers-delight) (Modrinth) | joueurs + serveur | Cuisine et agriculture : couteaux, planche à découper, marmite, poêle, nouvelles cultures (chou, tomate, oignon, riz) et des dizaines de plats. |
+| Cuisine | [Farmer's Spell 'n Spell Book](https://modrinth.com/mod/farmers-spell) (Modrinth) | joueurs + serveur | Lien Iron's Spells × Farmer's Delight : école de magie Gourmandise, marmite arcanique, plats par école de magie. |
+| Cuisine | [L_Ender 's Cataclysm Delight](https://modrinth.com/mod/l_enders-cataclysm-delight) (Modrinth) | joueurs + serveur | Lien Cataclysm × Farmer's Delight : nourriture tirée des créatures et boss de Cataclysm, couteaux, plats de boss qui améliorent les statistiques. |
+| Cuisine | [My Nether's Delight](https://modrinth.com/mod/my-nethers-delight) (Modrinth) | joueurs + serveur | Cuisine du Nether (remplace « Nether's Delight », qui n'existe pas en 1.21.1) : hoglin, arpenteur, piments, brasero. |
+| Cuisine | [Ocean's Delight](https://modrinth.com/mod/oceans-delight) (Modrinth) | joueurs + serveur | Plats de la mer : poulpe, gardien, algues… cuisinés à la façon Farmer's Delight. |
+| Cuisine | [Spice of Life Onion](https://modrinth.com/mod/spice-of-life-onion) (Modrinth) | joueurs + serveur | Le livre de nourriture : manger varié donne des cœurs en plus (jusqu'à +6), sans perte à la mort. |
+| Nature | [Friends&Foes (Forge/NeoForge)](https://modrinth.com/mod/friends-and-foes-forge) (Modrinth) | joueurs + serveur | Les créatures perdantes des votes de Mojang : golem de cuivre, lumimeuh, crabe, fripouille, cryologiste, Wildfire… |
+| Nature | [Naturalist](https://modrinth.com/mod/naturalist) (Modrinth) | joueurs + serveur | Animaux sauvages : ours, cerfs, lions, serpents, papillons, escargots, oiseaux… qui vivent entre eux. |
+| Construction | [Macaw's Bridges](https://modrinth.com/mod/macaws-bridges) (Modrinth) | joueurs + serveur | Ponts et escaliers de pont. |
+| Construction | [Macaw's Doors](https://modrinth.com/mod/macaws-doors) (Modrinth) | joueurs + serveur | Portes (style vanilla) dans toutes les essences. |
+| Construction | [Macaw's Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls) (Modrinth) | joueurs + serveur | Clôtures, murets, haies et portails. |
+| Construction | [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture) (Modrinth) | joueurs + serveur | Meubles : chaises, tables, armoires, cuisines, lits… |
+| Construction | [Macaw's Roofs](https://modrinth.com/mod/macaws-roofs) (Modrinth) | joueurs + serveur | Toits en pente de toutes matières. |
+| Construction | [Macaw's Trapdoors](https://modrinth.com/mod/macaws-trapdoors) (Modrinth) | joueurs + serveur | Trappes décoratives. |
+| Construction | [Macaw's Windows](https://modrinth.com/mod/macaws-windows) (Modrinth) | joueurs + serveur | Fenêtres, volets, rideaux. |
 | Quêtes | [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) (CurseForge) | joueurs + serveur | Rien de visible. |
 | Quêtes | [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) (CurseForge) | joueurs + serveur | Le livre de quêtes (touche, ou icône en haut à gauche de l'inventaire) : missions qui se suivent, cochées automatiquement. |
 | Quêtes | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (CurseForge) | joueurs + serveur | Les équipes (/ftbteams) : la progression des quêtes est partagée dans l'équipe. |
+| Confort | [AppleSkin](https://modrinth.com/mod/appleskin) (Modrinth) | joueurs + serveur | Montre la faim et la saturation que rend chaque aliment (barre de faim et infobulles). |
 | Confort | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) (Modrinth) | joueurs + serveur | Sacs à dos améliorables (cuir → fer → or → diamant → netherite) avec modules : ramassage auto, tri, aimant… |
 | Confort | [Waystones](https://modrinth.com/mod/waystones) (Modrinth) | joueurs + serveur | Pierres de téléportation trouvées dans les villages ou posées ; on se téléporte de l'une à l'autre. |
 | Villages | [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers) (CurseForge) | joueurs + serveur | 8 nouveaux métiers de villageois avec leurs postes de travail et échanges : Océanographe, Nethérologue, Endérologue, Forestier (menuisier), Ingénieur, Fleuriste, Chasseur, Mineur. |
@@ -82,8 +107,11 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Bibliothèques | [Balm](https://modrinth.com/mod/balm) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Caelus API](https://modrinth.com/mod/caelus) (Modrinth) | joueurs + serveur | Rien de visible (gère le vol avec des ailes/élytres de mods). |
 | Bibliothèques | [Cloth Config API](https://modrinth.com/mod/cloth-config) (Modrinth) | joueurs + serveur | Les écrans de réglages de certains mods. |
+| Bibliothèques | [Create: Dragons Plus](https://modrinth.com/mod/create-dragons-plus) (Modrinth) | joueurs + serveur | Bibliothèque de Create: Central Kitchen (quelques ajouts à Create : teintures liquides, refroidissement en masse). |
+| Bibliothèques | [CreativeCore](https://modrinth.com/mod/creativecore) (Modrinth) | joueurs + serveur | Bibliothèque de Spice of Life: Onion. |
 | Bibliothèques | [Cristel Lib](https://modrinth.com/mod/cristel-lib) (Modrinth) | serveur | Rien de visible (réglages des structures). |
 | Bibliothèques | [Curios API](https://modrinth.com/mod/curios) (Modrinth) | joueurs + serveur | Les emplacements d'accessoires (anneaux, amulettes, livre de sorts). |
+| Bibliothèques | [Fragmentum](https://modrinth.com/mod/fragmentum) (Modrinth) | joueurs + serveur | Bibliothèque d'Aquamirae. |
 | Bibliothèques | [Geckolib](https://modrinth.com/mod/geckolib) (Modrinth) | joueurs + serveur | Rien de visible : fait bouger les modèles animés (mobs, armures, sorts). |
 | Bibliothèques | [HazentouveLib](https://modrinth.com/mod/hazentouvelib) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Integrated API](https://modrinth.com/mod/integrated-api) (Modrinth) | joueurs + serveur | Bibliothèque d'Integrated Stronghold. |
@@ -94,13 +122,14 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Bibliothèques | [Patchouli](https://modrinth.com/mod/patchouli) (Modrinth) | joueurs + serveur | Les livres-guides illustrés en jeu. |
 | Bibliothèques | [Placebo](https://modrinth.com/mod/placebo) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [playerAnimator](https://modrinth.com/mod/playeranimator) (Modrinth) | joueurs + serveur | Rien de visible : anime le joueur pendant les sorts. |
+| Bibliothèques | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) (Modrinth) | joueurs + serveur | Bibliothèque de Friends&Foes. |
 | Bibliothèques | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Zeta](https://modrinth.com/mod/zeta) (Modrinth) | joueurs + serveur | Bibliothèque de Quark. |
 
 ## Ce que contient ce dépôt
 
 - `pack.toml`, `index.toml`, `mods/`, `shaderpacks/` : la liste packwiz.
-- `config/` : nos réglages (Quark réduit, sauvegardes, zones, villages espacés, Distant Horizons, shaders, quêtes des boss).
-- `moonlight-global-datapacks/survie_potes_regles/` : nos règles (Apotheosis bloqué au palier Havre, Gateways désactivé, keepInventory).
-- `resourcepacks/survie_potes_traductions/` : notre traduction de Cataclysm.
+- `config/` : nos réglages (Quark réduit, sauvegardes, zones, villages espacés, Distant Horizons, shaders, quêtes des boss, paliers de Spice of Life).
+- `moonlight-global-datapacks/survie_potes_regles/` : nos règles (Apotheosis bloqué au palier Havre, Gateways désactivé, keepInventory) et quelques fichiers de données de mods « Delight » remis au bon format.
+- `resourcepacks/survie_potes_traductions/` : notre traduction française (Cataclysm et compléments/corrections des autres mods).
 - `serveur/` : réglages propres au serveur (hors pack joueur).
