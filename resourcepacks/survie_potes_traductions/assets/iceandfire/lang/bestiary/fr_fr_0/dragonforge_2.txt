@@ -1,0 +1,46 @@
+<recipe><iceandfire:chain 0 minecraft:air 0 minecraft:chain 0 minecraft:air 0 minecraft:air 0 minecraft:chain 0 minecraft:air 0 minecraft:air 0 minecraft:chain 0 minecraft:air 0 4 10 1>
+
+
+
+
+
+
+
+
+Les chaînes capturent les
+dragons sauvages et tout autre
+monstre, et s'attachent aux murets.
+Les dragons brisent la plupart des
+murets : pour alimenter une forge
+avec un dragon, il faut des murets
+en os de dragon.
+<recipe><iceandfire:dragon_bone_wall 0 minecraft:air 0 minecraft:air 0 minecraft:air 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 25 145 0.75>
+
+
+
+
+
+Pour bien alimenter une forge,
+placez le dragon enchaîné ou
+apprivoisé juste devant
+l'ouverture. Il crachera alors
+flammes ou givre tant que la
+forge contient des objets valides.
+
+
+Dans une forge, la plupart des
+objets deviennent cendres ou glace
+de dragon. Mais un lingot de fer et
+du sang de dragon (de feu pour une
+forge de feu, de glace pour une
+de glace) donnent un puissant
+métal alchimique.
+<item><minecraft:iron_ingot 0 110 64 1>
+<item><iceandfire:fire_dragon_blood 0 130 64 1>
+<item><iceandfire:dragonsteel_fire_ingot 0 170 64 1>
+<item><minecraft:iron_ingot 0 110 78 1>
+<item><iceandfire:ice_dragon_blood 0 130 78 1>
+<item><iceandfire:dragonsteel_ice_ingot 0 170 78 1>
+<item><minecraft:iron_ingot 0 110 92 1>
+<item><iceandfire:lightning_dragon_blood 0 130 92 1>
+<item><iceandfire:dragonsteel_lightning_ingot 0 170 92 1>

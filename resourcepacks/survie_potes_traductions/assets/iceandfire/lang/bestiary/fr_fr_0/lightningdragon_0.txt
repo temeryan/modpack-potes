@@ -1,0 +1,44 @@
+    On nous conte depuis longtemps
+l'histoire de reptiles géants
+incarnant un élément primordial : le
+feu et la glace. Mais on parle aussi
+d'une créature semblable, qui ne
+vit que dans les biomes les plus
+exotiques : le dragon de foudre.
+
+
+<image><drawings_lightningdragon.png 0 80 0 0 194 93 1>
+
+
+
+
+
+
+Hantant les cieux noirs des
+savanes, des badlands et des
+jungles, le dragon de foudre est
+nocturne, à la différence de ses
+cousins de feu et de glace. Il
+habite des perchoirs et des
+antres souterrains remplis de
+blocs craquelés frappés par la
+foudre. Comme les dragons de feu
+et de glace aiment certains métaux
+et gemmes, les dragons de foudre
+adorent le cuivre et l'améthyste.
+
+<item><minecraft:copper_ingot 100 130 40 1>
+<item><minecraft:copper_ore 100 110 40 1>
+<item><minecraft:amethyst_shard 100 170 40 1>
+<item><minecraft:amethyst_block 100 150 40 1>
+
+
+
+Le minerai de cuivre se trouve
+en altitude partout à la Surface.
+L'améthyste n'apparaît qu'en
+profondeur dans les savanes.
+
+Le cuivre se travaille
+comme l'argent, mais c'est
+un métal bien plus faible.

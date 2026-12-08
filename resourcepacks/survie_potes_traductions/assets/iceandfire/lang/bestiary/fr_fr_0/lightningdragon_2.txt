@@ -1,0 +1,43 @@
+C'est l'attaque principale du
+dragon de foudre. Puissante et
+rapide, elle est rarement mortelle
+sur le coup. Mais le dragon a une
+attaque de mêlée plus rare :
+secouer sa proie à mort.
+
+<image><drawings_lightningdragon_attacks.png 40 112 290 124 186 69 0.7>
+
+
+
+
+Le dragon saisit sa cible
+dans sa gueule et la
+secoue violemment pour
+la blesser grièvement.
+
+
+<image><drawings_lightningdragon_attacks.png 80 234 330 20 117 77 0.7>
+
+
+
+
+Sa dernière attaque de mêlée
+consiste à charger de force
+sa queue pour l'abattre sur
+sa cible. Très efficace, elle
+est longue à préparer. Il
+peut aussi battre des ailes
+pour repousser sa proie.
+
+Abattre un dragon, quel que soit
+son stade, n'a rien de facile.
+Comme les dragons de foudre
+attaquent à distance, mieux vaut
+s'abriter et utiliser des armes à
+longue portée. Pour vaincre
+l'une de ces bêtes, évitez les
+éclairs et guettez les signes de
+charge avant ses attaques. Une
+fois le dragon vaincu, vous
+aurez accès à des ressources
+précieuses.

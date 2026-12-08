@@ -1,0 +1,29 @@
+Le crâne de dragon ne tombe
+lui aussi qu'une fois. Ce
+grand os sert à fabriquer
+les bâtons de commandement
+et peut être posé au sol. Sur
+une bannière, il donne un
+motif de dragon.
+
+
+
+
+
+
+Le sang de dragon, de feu
+comme de glace, a sans
+aucun doute de puissantes
+vertus magiques. Mais elles
+restent insaisissables, et je
+dois les étudier davantage...
+
+Il semble que les os et écailles
+de dragon puissent désormais
+être compactés sans risque en
+gros blocs, pour le stockage. Je
+prédis qu'une telle masse de
+magie réunie en un bloc pourrait
+avoir des usages inattendus.
+<recipe><iceandfire:dragonscale_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 210 80 0.75>
+<recipe><iceandfire:dragon_bone_block 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 210 140 0.75>

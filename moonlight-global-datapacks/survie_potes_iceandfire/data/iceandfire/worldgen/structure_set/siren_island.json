@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "iceandfire:siren_island",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 9810327,
+    "separation": 16,
+    "spacing": 40
+  }
+}

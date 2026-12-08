@@ -1,0 +1,48 @@
+On obtient un métal appelé
+acier draconique, l'un des
+matériaux les plus solides et
+polyvalents connus. Il sert
+à fabriquer outils, armures
+et armures de dragon.
+<item><iceandfire:dragonsteel_fire_sword 0 10 40 1>
+<item><iceandfire:dragonsteel_fire_pickaxe 0 26 40 1>
+<item><iceandfire:dragonsteel_fire_axe 0 42 40 1>
+<item><iceandfire:dragonsteel_fire_shovel 0 58 40 1>
+<item><iceandfire:dragonsteel_fire_hoe 0 74 40 1>
+<item><iceandfire:dragonsteel_fire_helmet 0 20 60 1>
+<item><iceandfire:dragonsteel_fire_chestplate 0 35 60 1>
+<item><iceandfire:dragonsteel_fire_leggings 0 50 60 1>
+<item><iceandfire:dragonsteel_fire_boots 0 65 60 1>
+
+
+
+
+
+
+
+
+Sachez qu'une forge draconique
+peut aussi servir aux dragons
+de glace, pour créer de l'acier
+draconique de glace grâce au
+froid de leur souffle.
+<item><iceandfire:dragonforge_ice_brick 0 70 4 1.5>
+<item><iceandfire:dragonforge_ice_input 0 90 4 1.5>
+<item><iceandfire:dragonforge_ice_core 0 110 4 1.5>
+
+
+
+
+
+
+L'acier draconique de feu
+embrase les ennemis jusqu'à
+15 secondes et les repousse
+très fort. L'acier draconique
+de glace les enferme dans un
+énorme bloc de glace. Les deux
+infligent de lourds dégâts et
+viennent vite à bout d'un grand
+dragon. L'armure en acier
+draconique protège aussi mieux
+du souffle des dragons.

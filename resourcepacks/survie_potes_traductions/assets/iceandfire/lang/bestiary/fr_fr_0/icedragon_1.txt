@@ -1,0 +1,43 @@
+Souffler la glace n'est pas la
+seule arme des dragons de glace
+contre leurs proies : ils disposent
+de bien d'autres attaques.
+
+<image><drawings_icedragon_attacks.png 20 110 0 91 264 90 0.65>
+
+
+
+
+
+
+Le jet de glace projette
+un flot continu de givre
+par la gueule de la bête.
+Les jeunes dragons s'en
+servent mal, mais les plus
+grands peuvent geler le
+terrain alentour et infliger
+des dégâts énormes.
+
+
+<image><drawings_icedragon_attacks.png 280 10 0 0 210 81 0.75>
+
+
+
+
+
+Le jet de glace n'est pas sa
+seule attaque élémentaire.
+Le dragon peut aussi
+concentrer sa glace en une
+masse solide, un cube de
+glace explosif qu'il lance sur
+sa proie. Seuls les dragons
+âgés en sont capables.
+
+<image><drawings_icedragon_attacks.png 360 242 262 211 213 78 0.6>
+
+
+
+Sa morsure est l'une de
+ses attaques les plus courantes.

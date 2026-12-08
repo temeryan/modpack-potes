@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "iceandfire:pixie_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 7407931,
+    "separation": 10,
+    "spacing": 24,
+    "exclusion_zone": {
+      "chunk_count": 6,
+      "other_set": "minecraft:villages"
+    }
+  }
+}

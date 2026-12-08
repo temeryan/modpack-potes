@@ -1,0 +1,45 @@
+<recipe><iceandfire:graveyard_soil 0 minecraft:air 0 iceandfire:ectoplasm 0 minecraft:air 0 iceandfire:ectoplasm 0 minecraft:coarse_dirt 0 iceandfire:ectoplasm 0 minecraft:air 0 iceandfire:ectoplasm 0 minecraft:air 0 5 60 1>
+Un fantôme peut aussi
+apparaître quand un
+humain est tué de façon
+horrible par un autre.
+
+
+
+
+
+
+
+
+
+
+
+Ouvert, un coffre maudit
+invoque un fantôme qui hante
+même de jour. La terre de
+cimetière fait apparaître des
+fantômes la nuit, dans le noir.
+
+<item><iceandfire:ghost_ingot 10 110 4 1.25>
+
+
+
+
+
+Les fantômes peuvent
+laisser un lingot
+fantasmagorique, qui améliore
+une épée en os de dragon à
+la table de forgeron en lame
+fantasmagorique.
+<item><iceandfire:ghost_sword 10 110 55 1.25>
+
+
+
+
+
+
+La lame fantasmagorique
+est une épée puissante, qui
+tire aussi des apparitions
+traversant les blocs.

@@ -1,0 +1,45 @@
+de leur vie passée.
+<image><drawings_2.png 70 30 0 96 58 36 1>
+
+
+
+
+Les Goules de l'effroi sont
+des zombies rapides aux
+griffes acérées, prêtes à
+déchiqueter leurs proies.
+
+<image><drawings_2.png 65 110 0 133 69 28 1>
+
+
+
+Les Bêtes de l'effroi sont
+les restes mutilés d'animaux
+transformés par la liche.
+Rapides, elles mordent tout
+être vivant à leur portée.
+
+<image><drawings_2.png 275 5 70 111 37 50 1>
+
+
+
+
+
+
+Les Rampants de l'effroi sont
+d'énormes arthropodes
+morts-vivants, prêts à planter
+leurs crocs dans toute cible
+désignée par leur maître.
+
+<item><iceandfire:dread_shard 0 95 43 1.25>
+<item><iceandfire:dread_key 0 125 43 1.25>
+
+
+
+Toutes les créatures de l'effroi
+laissent des éclats de l'effroi, qui
+servent à fabriquer des blocs
+décoratifs. La Liche laisse aussi,
+rarement, une clé de l'effroi, qui
+ouvre la grille d'un mausolée...

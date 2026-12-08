@@ -199,8 +199,8 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "hazennstuff:void_wanderer", id: "26079ACCA887E6E3", type: "kill", value: 1L }]
 		}
 		{
@@ -210,8 +210,8 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "cataclysm:clawdian", id: "6D81BB5C347E37E8", type: "kill", value: 1L }]
 		}
 		{
@@ -221,8 +221,8 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "hazennstuff:the_inferno", id: "05A6F7F6DF680689", type: "kill", value: 1L }]
 		}
 		{
@@ -232,8 +232,8 @@
 			shape: "circle"
 			size: 1.30d
 			icon: { count: 1, id: "minecraft:nether_star" }
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "minecraft:wither", id: "620ABE76C62EB655", type: "kill", value: 1L }]
 		}
 		{
@@ -243,8 +243,8 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "cataclysm:the_harbinger", id: "279777D110422626", type: "kill", value: 1L }]
 		}
 		{
@@ -254,8 +254,8 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "irons_spellbooks:dead_king", id: "7D0190BCCEEC5915", type: "kill", value: 1L }]
 		}
 		{
@@ -265,8 +265,8 @@
 			shape: "circle"
 			size: 1.30d
 			icon: { count: 1, id: "minecraft:sculk_catalyst" }
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "minecraft:warden", id: "A872C6C0D5F6C4C7", type: "kill", value: 1L }]
 		}
 		{
@@ -276,8 +276,8 @@
 			y: 7.5d
 			shape: "circle"
 			size: 1.45d
-			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611"]
-			min_required_dependencies: 4
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
 			tasks: [{ entity: "cataclysm:maledictus", id: "5FFD735C15EA4783", type: "kill", value: 1L }]
 		}
 		{
@@ -287,8 +287,8 @@
 			y: 7.5d
 			shape: "circle"
 			size: 1.45d
-			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611"]
-			min_required_dependencies: 4
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
 			tasks: [{ entity: "cataclysm:ancient_remnant", id: "F089692A19EDD2A6", type: "kill", value: 1L }]
 		}
 		{
@@ -298,8 +298,8 @@
 			y: 7.5d
 			shape: "circle"
 			size: 1.45d
-			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611"]
-			min_required_dependencies: 4
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
 			tasks: [{ entity: "cataclysm:ignis", id: "B4F3AD77B0324362", type: "kill", value: 1L }]
 		}
 		{
@@ -309,8 +309,8 @@
 			y: 7.5d
 			shape: "circle"
 			size: 1.45d
-			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611"]
-			min_required_dependencies: 4
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
 			tasks: [{ entity: "cataclysm:netherite_monstrosity", id: "80546F43FC592E0B", type: "kill", value: 1L }]
 		}
 		{
@@ -320,8 +320,8 @@
 			y: 7.5d
 			shape: "circle"
 			size: 1.45d
-			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611"]
-			min_required_dependencies: 4
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
 			tasks: [{ entity: "cataclysm_spellbooks:nameless_sorcerer", id: "537F8DDCFD4FE5BB", type: "kill", value: 1L }]
 		}
 		{
@@ -331,8 +331,8 @@
 			y: 10.0d
 			shape: "hexagon"
 			size: 1.60d
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "cataclysm:ender_golem", id: "92CC4D6A535586D5", type: "kill", value: 1L }]
 		}
 		{
@@ -342,8 +342,8 @@
 			shape: "hexagon"
 			size: 1.60d
 			icon: { count: 1, id: "minecraft:dragon_head" }
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "minecraft:ender_dragon", id: "C1E9C9D4A503C0AC", type: "kill", value: 1L }]
 		}
 		{
@@ -353,8 +353,8 @@
 			y: 10.0d
 			shape: "hexagon"
 			size: 1.60d
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "cataclysm:ender_guardian", id: "EA08DAD636783D9A", type: "kill", value: 1L }]
 		}
 		{
@@ -364,8 +364,8 @@
 			y: 10.0d
 			shape: "hexagon"
 			size: 1.60d
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "cataclysm:scylla", id: "E366A9DB4B9AF8D6", type: "kill", value: 1L }]
 		}
 		{
@@ -375,8 +375,8 @@
 			y: 10.0d
 			shape: "hexagon"
 			size: 1.60d
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "cataclysm:the_leviathan", id: "DBAC1E9B8110971B", type: "kill", value: 1L }]
 		}
 		{
@@ -386,8 +386,8 @@
 			y: 10.0d
 			shape: "hexagon"
 			size: 1.60d
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "cataclysm_spellbooks:ancient_ancient_remnant", id: "00B19428B92516F6", type: "kill", value: 1L }]
 		}
 		{
@@ -397,8 +397,8 @@
 			y: 10.0d
 			shape: "hexagon"
 			size: 1.60d
-			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9"]
-			min_required_dependencies: 3
+			dependencies: ["6BA029E0F36B8C9D", "4A424BDB9B1209D0", "637A799852C90E1F", "DA44A2801EEA8B8D", "07630AE2BECB4EA9", "CC458DB1E7DEF591", "B5A725E040A10D3A", "B2DDDAEC19ECED41"]
+			min_required_dependencies: 4
 			tasks: [{ entity: "irons_spellbooks:fire_boss", id: "BD9326BC85BF9F29", type: "kill", value: 1L }]
 		}
 		{
@@ -419,9 +419,97 @@
 			y: 5.0d
 			shape: "circle"
 			size: 1.30d
-			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601"]
-			min_required_dependencies: 6
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
 			tasks: [{ entity: "aquamirae:captain_cornelia", id: "A9A1B2C3D4E5F612", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:lich_staff" }
+			id: "6FE6A9F60D30550B"
+			x: 10.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.15d
+			dependencies: ["AFFFEF0D1D005C1F", "B4EA41158AC6B1FC", "CA9D7DD90070B928", "7E1F0CA8DDE3185A", "ACBEC304F768E004", "A05220BD95A19603", "84ABB791ECA5527B"]
+			min_required_dependencies: 4
+			tasks: [{ entity: "iceandfire:dread_lich", id: "2D9FC46D2B26AC63", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:gorgon_head" }
+			id: "E52AF1038A84EEC6"
+			x: 12.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.15d
+			dependencies: ["AFFFEF0D1D005C1F", "B4EA41158AC6B1FC", "CA9D7DD90070B928", "7E1F0CA8DDE3185A", "ACBEC304F768E004", "A05220BD95A19603", "84ABB791ECA5527B"]
+			min_required_dependencies: 4
+			tasks: [{ entity: "iceandfire:gorgon", id: "9BE38A25A82DACE2", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:sea_serpent_fang" }
+			id: "E25E3DC461462A66"
+			x: 13.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.15d
+			dependencies: ["AFFFEF0D1D005C1F", "B4EA41158AC6B1FC", "CA9D7DD90070B928", "7E1F0CA8DDE3185A", "ACBEC304F768E004", "A05220BD95A19603", "84ABB791ECA5527B"]
+			min_required_dependencies: 4
+			tasks: [{ entity: "iceandfire:sea_serpent", id: "5DF2602EF90C6F0D", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:cyclops_eye" }
+			id: "B7D9D66EDF0E443D"
+			x: 7.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.30d
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
+			tasks: [{ entity: "iceandfire:cyclops", id: "387A2BBDD9645B83", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:hydra_heart" }
+			id: "164A8C91C1AE2CEA"
+			x: 9.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.30d
+			dependencies: ["5D344C74D6BA101B", "EBB9E7DC048BCEFA", "D57FA7A0BCB4FF16", "8CEDD0C9FB679BD6", "2CB250826204A39F", "838090987A0FFE57", "07712794AD2977C8", "171CB54DFC7D0868", "4B804A95BF5F172D", "9DCF1CEEAFFACDC8", "89991D1E25073A89", "A9A1B2C3D4E5F601", "6FE6A9F60D30550B", "E52AF1038A84EEC6", "E25E3DC461462A66"]
+			min_required_dependencies: 8
+			tasks: [{ entity: "iceandfire:hydra", id: "15C0F8A58EBEA9C7", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:fire_dragon_heart" }
+			id: "CC458DB1E7DEF591"
+			x: 4.5d
+			y: 7.5d
+			shape: "circle"
+			size: 1.45d
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
+			tasks: [{ entity: "iceandfire:fire_dragon", id: "6C2E1FFAE1E40737", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:ice_dragon_heart" }
+			id: "B5A725E040A10D3A"
+			x: 6.0d
+			y: 7.5d
+			shape: "circle"
+			size: 1.45d
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
+			tasks: [{ entity: "iceandfire:ice_dragon", id: "3CCF28A82F7988EF", type: "kill", value: 1L }]
+		}
+		{
+			icon: { count: 1, id: "iceandfire:lightning_dragon_heart" }
+			id: "B2DDDAEC19ECED41"
+			x: 7.5d
+			y: 7.5d
+			shape: "circle"
+			size: 1.45d
+			dependencies: ["E50DFE1FB8014383", "34E66AE155B41ED7", "ECF408F291692D6B", "8435F9EA0C0EDAAF", "F357B41558ED62DC", "4FD4A9922BE54179", "D5B71E762E57A467", "A9A1B2C3D4E5F611", "B7D9D66EDF0E443D", "164A8C91C1AE2CEA"]
+			min_required_dependencies: 5
+			tasks: [{ entity: "iceandfire:lightning_dragon", id: "9EF111732787D4DE", type: "kill", value: 1L }]
 		}
 	]
 }

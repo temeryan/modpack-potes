@@ -1,0 +1,15 @@
+    Une fois le lutrin posé, faites
+un clic droit dessus pour
+l'utiliser. Il possède trois
+emplacements : à gauche, le
+bestiaire à compléter ; en
+bas, les manuscrits ; à
+droite, le bestiaire obtenu.
+Chaque manuscrit ajoute une
+nouvelle entrée au bestiaire.
+Ces nouvelles pages peuvent
+parler de créatures
+mythiques, de différents
+peuples, donner des guides
+de fabrication, et même
+    des bases d'alchimie.

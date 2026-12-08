@@ -1,0 +1,42 @@
+Le pouvoir le plus
+saisissant du dragon de
+foudre est de cracher des
+éclairs crépitants. Mais il
+dispose aussi de toute une
+    panoplie d'attaques.
+
+
+<image><drawings_lightningdragon_attacks.png 20 130 0 101 270 77 0.65>
+
+
+
+
+Le souffle de foudre du
+dragon projette un éclair
+droit depuis sa gueule. Il
+n'enflamme ni ne gèle la
+victime, mais inflige bien plus
+de dégâts directs qu'un
+souffle de feu ou de glace.
+
+
+<image><drawings_lightningdragon_attacks.png 280 10 0 0 220 90 0.75>
+
+
+
+
+L'éclair n'est pas son
+unique attaque
+élémentaire. Les dragons de
+foudre plus âgés peuvent aussi
+lancer une boule de foudre sur
+leur cible, qui pulvérise le terrain
+alentour et inflige de terribles
+dégâts.
+
+<image><drawings_lightningdragon_attacks.png 360 220 262 212 230 78 0.6>
+
+
+
+Son attaque la plus
+courante est la morsure.
