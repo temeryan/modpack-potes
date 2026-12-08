@@ -1,0 +1,41 @@
+Quand une tête subit
+de lourds dégâts, elle
+est tranchée et laisse
+un moignon sanglant.
+
+<image><drawings_2.png 40 70 0 210 114 44 1>
+
+
+
+
+
+Si la créature n'est pas en
+feu dans les secondes qui
+suivent, ce moignon donne
+deux nouvelles têtes.
+<image><drawings_2.png 40 160 0 255 114 48 1>
+
+
+
+
+
+
+Le seul moyen de blesser ce
+serpent sans le renforcer
+est de s'assurer qu'il est en
+feu. En feu, l'hydre ne peut
+pas faire repousser ses
+têtes et chaque moignon finit
+par brûler. Elle perd aussi
+ses effets de régénération.
+
+L'hydre ne meurt vraiment
+que lorsqu'il ne lui reste
+qu'une tête. Sinon, elle survit.
+
+Une fois l'hydre abattue, on
+peut piller son repaire, plein
+des biens de voyageurs moins
+chanceux. Elle lâche aussi deux
+butins uniques : ses crocs et,
+plus rarement, son cœur.

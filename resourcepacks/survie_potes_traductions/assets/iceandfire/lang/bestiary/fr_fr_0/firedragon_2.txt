@@ -1,0 +1,42 @@
+C'est l'attaque principale du
+dragon de feu. Rapide et
+puissante, elle tue rarement d'un
+coup. Plus rare, une autre attaque
+au corps à corps : secouer sa
+proie à mort.
+
+<image><drawings_firedragon_attacks.png 40 100 290 124 186 69 0.7>
+
+
+
+Le dragon saisit alors sa
+cible dans sa gueule et la
+secoue violemment pour
+la blesser gravement.
+
+
+<image><drawings_firedragon_attacks.png 80 220 330 20 117 77 0.7>
+
+
+
+
+Sa dernière attaque au corps à
+corps consiste à accumuler de
+la force dans sa queue pour en
+frapper sa cible. Très efficace,
+elle est longue à préparer. Il
+peut aussi battre des ailes
+pour repousser ses proies.
+
+Abattre un dragon, quel que soit
+son stade, n'est pas chose facile.
+Comme les dragons de feu
+attaquent à distance par leur
+élément, il est sage d'emporter des
+potions de protection et des armes
+à longue portée. Pour vaincre l'une
+de ces bêtes, évitez les flammes et
+guettez les signes de préparation
+de ses attaques. Une fois le
+dragon vaincu, de précieuses
+ressources seront à votre portée.

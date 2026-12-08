@@ -1,0 +1,43 @@
+Les fantômes sont la
+manifestation des morts-vivants
+sur le plan spirituel. Immatériels,
+ils ne craignent aucun projectile,
+comme les flèches ou le feu.
+<image><drawings_2.png 20 45 115 210 20 31 2>
+<image><drawings_2.png 40 35 136 210 20 31 2>
+<image><drawings_2.png 60 45 157 210 20 31 2>
+
+
+
+
+
+
+
+
+
+
+Les fantômes hantent les
+cimetières de l'Overworld et
+attendent que le voile de la nuit
+les révèle. Ils traversent
+n'importe quel bloc grâce à leurs
+
+
+
+
+pouvoirs spectraux, et
+n'aiment guère ceux qui
+tombent sur leurs tombes.
+
+Le meilleur moyen d'en venir à
+bout est une épée en argent,
+car ils sont insensibles au feu,
+aux flèches et aux autres armes
+terrestres. Morts-vivants, ils
+subissent aussi plus de dégâts.
+<item><iceandfire:ectoplasm 20 110 4 1.25>
+
+Les fantômes laissent parfois
+de l'ectoplasme, qui sert à
+fabriquer des coffres maudits
+et de la terre de cimetière.

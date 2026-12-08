@@ -1,0 +1,43 @@
+Dans les régions les plus froides
+de l'Overworld, une force
+maléfique a été scellée. D'immenses
+édifices, les mausolées, bâtis en
+pierre de l'effroi indestructible,
+emprisonnent un mal antique.
+
+Mais leur pouvoir faiblit. Des
+êtres venus d'un autre temps
+et d'un autre lieu sortent de
+ces bâtisses et parcourent
+les étendues gelées.
+
+Le plus courant est la Liche
+de l'effroi, un nécromancien
+mort-vivant qui invoque des
+abominations pour se
+défendre.
+
+<image><drawings_2.png 230 25 0 0 36 42 1>
+<image><drawings_2.png 300 10 37 0 38 59 1>
+
+
+
+
+
+
+
+
+Armé de son bâton, le
+nécromancien lance sur sa
+cible un crâne d'âme glacé,
+ou invoque l'un des suivants :
+<image><drawings_2.png 250 120 0 60 87 35 1>
+
+
+
+
+Les Serfs de l'effroi sont des
+squelettes lents et faibles
+invoqués par le nécromancien.
+Sortant du sol, ils portent des
+épées et armures brisées

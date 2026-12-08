@@ -1,0 +1,43 @@
+<item><iceandfire:hydra_fang 0 35 4 1.25>
+<item><iceandfire:hydra_heart 0 110 4 1.25>
+
+
+
+Le croc d'hydre est un objet
+précieux qui sert à fabriquer des
+flèches empoisonnant leur cible.
+
+<recipe><iceandfire:hydra_arrow 0 minecraft:air 0 iceandfire:hydra_fang 0 minecraft:air 0 minecraft:air 0 minecraft:stick 0 minecraft:air 0 minecraft:air 0 minecraft:waterlily 0 minecraft:air 0 0 75 1>
+
+
+
+
+
+
+
+
+Ces flèches ont une autre
+propriété importante :
+quand elles touchent la
+cible, elles lui volent de la
+vie et soignent le tireur.
+
+
+
+
+
+
+Le cœur d'hydre est un
+butin rare de la bête, très
+recherché pour ses effets.
+Dans la barre d'action, il
+donne une régénération
+d'autant plus forte que son
+porteur a perdu de la vie.
+
+Le puissant cœur de
+ce monstre vaut bien
+ce difficile combat, et
+explique peut-être les
+nombreux ossements
+du repaire de l'hydre.

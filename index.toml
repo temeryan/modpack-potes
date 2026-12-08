@@ -11,7 +11,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gros_boss.snbt"
-hash = "ae970d296cd04a5bc2652bbd715a8af7cd8d50bf4c66aeebe261ea62b04c87f5"
+hash = "1447247e39751e0157515938f9596abc211f0129d20f0f7d625ad40ab0df6f4a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -19,16 +19,28 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "59c7e69192d4489f319917e8d53f77096936bccc75106accccb8d4088e1962d6"
+hash = "21057ccf1ce373be70ff85e9080127f7edcd37d500adbb540dd51373768189e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "59c7e69192d4489f319917e8d53f77096936bccc75106accccb8d4088e1962d6"
+hash = "21057ccf1ce373be70ff85e9080127f7edcd37d500adbb540dd51373768189e0"
+
+[[files]]
+file = "config/iceandfire/iaf-client.json"
+hash = "0f338c822ebc6cad040079c0959987c141e8847b73cb6f75b4c2e8044c8e7be0"
+
+[[files]]
+file = "config/iceandfire/iaf-common.json"
+hash = "37eb06d1bf9395dc691505ecef76287454b218bf94b7938f3ee2a1a3f949c1aa"
 
 [[files]]
 file = "config/iris.properties"
 hash = "8a3b3d8e4c7ac690c10a379ddface3d45f3b590b0a59493a10535f502e7225b1"
 preserve = true
+
+[[files]]
+file = "config/jupiter.json"
+hash = "c89c0940d0252fe2b8bba72c4a243e35700491435acef7103e4f9a7e86f929c9"
 
 [[files]]
 file = "config/morevillagers-common.toml"
@@ -200,6 +212,16 @@ hash = "30a4fd7bea6950616484f5d25f21afa58657ff72a07ceb37c9bcb0ccf587a276"
 metafile = true
 
 [[files]]
+file = "mods/iceandfire-ce.pw.toml"
+hash = "2ba1a9e22eac0f5b282bacf6374f1224bf071cf6affb2507fc456ade1d39fd6a"
+metafile = true
+
+[[files]]
+file = "mods/iceandfire_smithing.pw.toml"
+hash = "c7a7746881e006695cf1bf51fd2bc94d47140ef994345a5d38a8f5773c98432c"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
@@ -242,6 +264,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/jupiter.pw.toml"
+hash = "a3d803079f7cba47f9d6bf728198f2c335a13938ef50bbdaa3f7ae2457bef58d"
 metafile = true
 
 [[files]]
@@ -340,6 +367,11 @@ hash = "e3b27c73f9e913c5707f391e78beec82e0f5b2699f84182652f2392db6eb4672"
 metafile = true
 
 [[files]]
+file = "mods/uranus.pw.toml"
+hash = "9dc074ad00875a9764529cd51063ecf1f22fd4f049ecb3a5466719f0c26e944a"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
@@ -358,6 +390,54 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/tags/worldgen/biome/entity_gen/sea_serpent.json"
+hash = "ea311bfeecf76502ef9abd7f5ab4b3c478833c92740341b03e359ae08ae89a79"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/tags/worldgen/biome/structure_gen/siren_island.json"
+hash = "ea311bfeecf76502ef9abd7f5ab4b3c478833c92740341b03e359ae08ae89a79"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/cyclops_cave.json"
+hash = "81406c4dfa50ffc60bbe1818bd96996764d4fb7e745b686ea020841fadbf7a87"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/dragon_cave.json"
+hash = "9cc8ef180f1dfe4914f29129096df30bd10a94a6de2d25b5c2e72f3c4626cc0a"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/dragon_roost.json"
+hash = "b99e777929196444233c6213e7204f0e382938b8e8917350e3fb445a9964d862"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/gorgon_temple.json"
+hash = "b462d4631de0c3bb0c44b2853b8188acf9947670b4f5af39fdc2a2f7b0907e97"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/graveyard.json"
+hash = "cf0a30224df050d133f3770e02072e5af627cff038758aac5401b5f56b1a67fc"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/hydra_cave.json"
+hash = "5d4b4afc869374b46640899375919495741079e704149669ad18643537f6007c"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/mausoleum.json"
+hash = "0857de9f9dbe44b3ac223b5e246c8b117ee0f56cd6b28992b6c5e63c35793398"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/pixie_village.json"
+hash = "dd7ef2cf4008b041fe6fce2878d47ab7c7c1c59e10f8bf9d95ff7bc6a98c18da"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/data/iceandfire/worldgen/structure_set/siren_island.json"
+hash = "96a4b83f48bdce7b5b6220edd4a90df5e1ed1a3771554ceeafaf702e598095a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_iceandfire/pack.mcmeta"
+hash = "ff07a0549c92f98256798f0dd692d2a5c77a34cd8e79c526fc72e858fa2eff63"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/advancement/progression/ascent.json"
@@ -1033,6 +1113,330 @@ file = "resourcepacks/survie_potes_traductions/assets/hazentouvelib/lang/fr_fr.j
 hash = "8ac40a452206403880218414c6d8bc76c772eb853066727bf8eb81b40c289d44"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/alchemy_0.txt"
+hash = "1f26bad3ef3fb38ac91a9cce33c3f643010eda61ef33625b3afed0f282b64937"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/alchemy_1.txt"
+hash = "01d7f710d5e627888a7304b274ec6904fc47ccadd2914a1aaa6c222bd48046ef"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/amphithere_0.txt"
+hash = "dcc7285ec62bfe5fde1856f060e44f1819d048c29aff27b955fc69079d2f1d42"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/amphithere_1.txt"
+hash = "a4cc29c497c9fdb791a7fc18bf019c9f8f6a2800e8fbcb42d11701328c07d644"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/amphithere_2.txt"
+hash = "73bb2bf4088795b13d591f8d0f44ba3f035674132e8455acc7f18ece08b93ec7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/cockatrice_0.txt"
+hash = "957f792587fa1e2fe2afc55155f6eafa761efc4a450c8bbe4282c9cff9fbe391"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/cockatrice_1.txt"
+hash = "7490c77bd073574753810fe1ca29bc4e41e186cb0025c97675622b5dfdd1f913"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/cockatrice_2.txt"
+hash = "007d44a60fd22e4eedf0e6deb1ab86178c08ac4db7d9fcc220ed235547d98e83"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/cyclops_0.txt"
+hash = "7c84a201bccab4a3f4a2c885dbba42073c7868bc3bd5dec0eed2bedfb97ff712"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/cyclops_1.txt"
+hash = "4782d0cfb285fcc8d04a717b31b99927ccc9aff23b8b4da03d32068b1cfe0d21"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/cyclops_2.txt"
+hash = "01304022bfed02e7b8acf0ff813820116f9416a88a95e206715051e42e2e725b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/deathworm_0.txt"
+hash = "c67969729ceb0462aa7c3410957de141b0a93a4246890b7d92ea07e69dc1b8cb"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/deathworm_1.txt"
+hash = "d60028e1837532cf8ff98f7f2c3efbed20b624540824f99c1d0e504d3393e9e2"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/deathworm_2.txt"
+hash = "f99846f07e973a45b84e06d28f81112c217848b7e3f66a8f6d6834ca6a4affbd"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/deathworm_3.txt"
+hash = "b1af1e4fef6df83851409a4421a31ab425d8e98f57ce3ff188422db1e9a4771e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/dragonforge_0.txt"
+hash = "627fae0dd430af7e996e89434037d43f06d629259fe5039ee5ca12ac6561eb96"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/dragonforge_1.txt"
+hash = "b5329b7e357c8f9b327dfc50ba3f114362eec33d65076659acda6d1dd8ff78d0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/dragonforge_2.txt"
+hash = "590571838e24b9180765888967d7154b3db853bd5a8b9eeee64813e3930b737c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/dragonforge_3.txt"
+hash = "d25cebd486b9d7319301e235b097592b801fc1b589e14a1b16f7acfe1b1172e0"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/dread_mobs_0.txt"
+hash = "0a15fe7635170fb9a84bde40116af3eccee77897598d2d1989ec02639db00c6f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/dread_mobs_1.txt"
+hash = "dfc9747c9c756f887fd8f764f2a9548da06b6bdf98163e2a5510ec630cd5f156"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/example.txt"
+hash = "adca261df2f75a8b9275ad87f18d3d5dd00e0aa37f523b1478eb18f2ed89db62"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragon_0.txt"
+hash = "9e921f4f326b1bdbe0d051447aed8b4288815b96d39d941780f75bb705161799"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragon_1.txt"
+hash = "66bf8d5a1815bdf17ce6928299f377cdab7032735a3a744fd469cc9493584794"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragon_2.txt"
+hash = "540cc301807bfa08fcdc620233f2e30ad1cda0006325d72c065a50dcd6e49bdd"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragon_3.txt"
+hash = "45895dde1deaf1c8651a828662caf136707b5e8e2c5ecf065ad3a3f51d1852cc"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragon_4.txt"
+hash = "5321682b4a434e80bbdccd393da1b2098bd7c89d3b1c772e1bd761f0869e2fb4"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragonegg_0.txt"
+hash = "b35a2aef5a641e5d1d3a0ee0e90894ea06d65e52845f0590d038ac8c93bc136b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/firedragonegg_1.txt"
+hash = "350ea2d19e5f6f90d0935179f99406374acb12a726534d71dce15a3c1e314d36"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/ghost_0.txt"
+hash = "5ec8cc14c4cd9ac4c55119e1c63c31f15411417ba085eb0bd6972aa55660c05d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/ghost_1.txt"
+hash = "8148439869a90161e23687d0ab9eba4af40a7484c3c43428523e9e87d29ea0e8"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/gorgon_0.txt"
+hash = "0da7f81f7d162535b6ed0cc6d1be68a5dd9d85af29a28e24565ed263277cab8c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/gorgon_1.txt"
+hash = "e6f2c61050ed63f14d5554b9c6a20a3890bd2f87545d08337c6b590091e899c4"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hippocampus_0.txt"
+hash = "f8fc2df6131983bbb8b492e09f3d001b4e00e0bb5abb991d3f07eb3cc0accdc9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hippocampus_1.txt"
+hash = "add6a50f03d58ab081668059b3f6a9f0bd02c73a882d3352e1d5c73e6bc9a6b8"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hippocampus_2.txt"
+hash = "a156136d65580ecc8b856c2fc168bfc503474c18211df3eaf06fc643576ae151"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hippogryph_0.txt"
+hash = "13bdd74edc734eec2a3bd535a44dbed29cb8ff6b24a8e9e0ea695aab7ca7d9f3"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hippogryph_1.txt"
+hash = "46432920c46564604da4a308a314c9ec53b08296f27f2d01847e5c11ff20e471"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hydra_0.txt"
+hash = "e50e90b3a3abaf893b817d344d6e292ee51765108943cff34fead9d7cbd3ac67"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hydra_1.txt"
+hash = "847bbfaf25fa60a64eb6f7d112f88d86bd08d10e40690f0c90f0ea3c473050ce"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/hydra_2.txt"
+hash = "cfccfc13d86ad785cc0153080bf30ede21ad5dfcf551b1c66fe7e9b2db0cc336"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragon_0.txt"
+hash = "7805c494eea26a5f4bfda4e450a0fb9f63d91d7b03a4e22ba472e4a272f908ed"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragon_1.txt"
+hash = "5c9555ae029fc5a265ca433e5a711cea7b311be2620914b616e9dbb2e70b06ec"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragon_2.txt"
+hash = "5cbd2a3c3c6070662fac8b9725e6df78fc4a649c822bd5c8dbf986765344d552"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragon_3.txt"
+hash = "4f611a945d1f3b656d241fd9215099f8637ba21ef5be28ca7f18159a691d4d17"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragon_4.txt"
+hash = "dbcdca341f1e4b44e55fd5031049ec6b465a44b69c121e44068d22db6dadc13a"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragonegg_0.txt"
+hash = "54fb84d602366df82a58cdb4eb6cfffafe54b5b6b5c01efba61962340d229786"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/icedragonegg_1.txt"
+hash = "cb87e568964e317e107eea63f393685f9cdd3ac409990ed7163e127e6900b7fc"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/introduction_0.txt"
+hash = "0bfa28e4e1401dc22d6fdbe3f63b832e9153accc8d60af4cd78fac6c2d6a536e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/introduction_1.txt"
+hash = "9d46412b8d8b06974d6a9936aadf1ad966f7b9d943d7f40d6b84c13be68d2d86"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/introduction_2.txt"
+hash = "03335917be25a68b8db60109b606320d8d11c97f812f7cd5d2afa2c75e5220ae"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragon_0.txt"
+hash = "9c6b9f4b95155774fad35278e191568974ec38b1f5a8c46ae4458f3bc64a541b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragon_1.txt"
+hash = "9d8650898f58508f95ff1b8a2db2d88a91d2d8eeeb2c963ee9a8a75def2c5302"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragon_2.txt"
+hash = "b73399ed08d599ad1e0a90c3a8c59291e60bbb0a7f2b4497533da5d1682cd181"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragon_3.txt"
+hash = "ad7a362d79f776a3ef651d5effa5c88476cb6d5b91c3e1749b8b0005bf1118ba"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragon_4.txt"
+hash = "04a3598cf2495138a7e8756a975bde910530931a31bbe873a725bae7fb8d7c2e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragon_5.txt"
+hash = "3fed3db9d5717eab3461a9f40704bab71d2cd298323db90333e833277b2e9afb"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragonegg_0.txt"
+hash = "5edffc4bf52fa00135d7656e22340456a0aff6a0e4851c377d78b5137bac0151"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/lightningdragonegg_1.txt"
+hash = "86175408267442b3bd72cf068aabd09343ac0dfcdec7db27fede2c0dea56b754"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/materials_0.txt"
+hash = "eadf505046b645f2eef878b4dd97484f49e2b63335dac3ba4d83ab4f26dfce2f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/materials_1.txt"
+hash = "f8997e8e5958989781011ce850a8bf8be54adeee5681f3fe6989a12474e88b4b"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/materials_2.txt"
+hash = "96be2c50afde3154488421dda30969e26caf592213d4e310521f097430cf9601"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/pixie_0.txt"
+hash = "695c92407d99eb2750a52e9eab9d940707a89ffe2245b297a074fda7090922e5"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/pixie_1.txt"
+hash = "af0f5c279e156da5d7f010b54e451813c10a6b80b63607efa8289d9982650c36"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/seaserpent_0.txt"
+hash = "68a57ce6afcb62c88f603a3d760c3851ab26ce59bf48095cf55e5eb93093bc11"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/seaserpent_1.txt"
+hash = "f20c0dc400377ab2526f14b100ac413a173363c18bfff1072014b2ab078767d3"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/seaserpent_2.txt"
+hash = "9f722203d726c653ddce00aef66c3d5ab3454983a5d385006bac3b25faeb4154"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/siren_0.txt"
+hash = "b9f3c37f9f3cc5dab441cfda3a6d1d0ba34e4f6e56f8fe62ac663475c928e446"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/siren_1.txt"
+hash = "12248c2221f3296c3bd89f6b220e2ced8d09d7d51d9b9b2a86c582015c22a9da"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/siren_2.txt"
+hash = "c575e7e376e6a769b707694933b224e2aa266648a2cc3ffb80782977db98e80f"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/stymphalianbird_0.txt"
+hash = "8c96505298149d7d526063997e89621a01679342159e8b31a273d555044b79b5"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/stymphalianbird_1.txt"
+hash = "0e8bb5f00f4d1762bcdf6461d7dea31ec93257dfc213edda5402a2c292d80b5d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/tameddragons_0.txt"
+hash = "8656207a527b4354d11031c3997ea79b7c594efbb9233b7cb274e44de94a5759"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/tameddragons_1.txt"
+hash = "ebeba97c7bb26033ce068d3a610d4cf88b4d0eb131eb85d49fd86af8c41d4eac"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/tameddragons_2.txt"
+hash = "7da2ebf4d08aa2fad8b4951b157d97677a366379f640a3f342e3b6cb6df31cb7"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/tameddragons_3.txt"
+hash = "f989fb8851757e43df7ecd14f9aff11127e1a809b5b586c329f700935edbc5a6"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/troll_0.txt"
+hash = "762ad24b240ee6d44604e9cd3e5a8add117965d940fb6606798abafeb4f066d1"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/troll_1.txt"
+hash = "dbc0aa5fca470848f2a47ae30b88989b21de8a64e7fd5156e1df42e06c0bfe13"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/troll_2.txt"
+hash = "7353c08ed933e68b9b66e703f59c5d6575cb9adb26ac68c583ed79eeebde4caa"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/bestiary/fr_fr_0/villagers_0.txt"
+hash = "76de68bb21f437246e81e66c44fed80723ce28f10ac2930de60fc807d5ff563d"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/iceandfire/lang/fr_fr.json"
+hash = "4fcd28dcd944e7b18aff1568676b73d6491d7ee26fa4a1486a56212cf54b80dc"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/integrated_stronghold/lang/fr_fr.json"
 hash = "69830ad906f557daad4df10bdae7de259fab618ac0a8c6e4a02509d9760f22e5"
 
@@ -1099,6 +1503,10 @@ hash = "f9be8306ce0ba3828333064227e888c17dbcf62606844c131950faf3b7e2804c"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/jei/lang/fr_fr.json"
 hash = "6e2609bebca11b164e1aa589a9a4fb9abf034fe29b52800c17b9bca397996f5e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/jupiter/lang/fr_fr.json"
+hash = "8a4bd0e7ab651f2b285ee48565e9ba9ff2e164a9f72ddfa40073280b64d6c20a"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/morevillagers/lang/fr_fr.json"

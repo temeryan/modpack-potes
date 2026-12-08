@@ -1,0 +1,43 @@
+Cracher du feu n'est pas la seule
+arme des dragons de feu contre
+leurs proies : ils disposent de
+bien d'autres attaques.
+
+
+
+<image><drawings_firedragon_attacks.png 20 110 0 106 264 77 0.65>
+
+
+
+
+Le jet de flammes projette
+un flot continu de feu par
+la gueule de la bête. Les
+jeunes dragons s'en
+servent mal, mais les plus
+grands peuvent embraser
+le terrain alentour et
+infliger des dégâts énormes.
+
+
+<image><drawings_firedragon_attacks.png 280 10 0 0 210 81 0.75>
+
+
+
+
+
+Le jet de flammes n'est pas sa
+seule attaque élémentaire. Le
+dragon peut aussi concentrer
+ses flammes en une masse
+solide, une boule de feu
+explosive qu'il lance sur sa
+proie. Seuls les dragons âgés
+en sont capables.
+
+<image><drawings_firedragon_attacks.png 360 242 262 220 213 78 0.6>
+
+
+
+Sa morsure est l'une de
+ses attaques les plus courantes.

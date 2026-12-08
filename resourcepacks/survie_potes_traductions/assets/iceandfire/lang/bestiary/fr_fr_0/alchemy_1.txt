@@ -1,0 +1,27 @@
+Un diamant, une perle de l'Ender
+et une émeraude ou un saphir
+donnent un cristal d'invocation.
+
+<item><iceandfire:summoning_crystal_fire 0 10 19 1.25>
+<item><iceandfire:summoning_crystal_ice 0 30 19 1.25>
+<item><iceandfire:summoning_crystal_lightning 0 50 19 1.25>
+
+
+
+
+D'un clic droit sur un
+dragon, le cristal s'y lie.
+Un nouveau clic n'importe
+où, dans la même dimension,
+téléporte le dragon et le
+délie du cristal.
+
+Si le dragon est mort
+ou introuvable, le
+cristal ne se délie pas.
+
+
+
+Pour délier le cristal à la
+main, placez-le seul dans
+la grille de fabrication.
