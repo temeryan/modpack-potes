@@ -2,6 +2,10 @@ package fr.survie.potes;
 
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import fr.survie.potes.butin.ButinPartage;
+import fr.survie.potes.villages.MaisonsVillages;
+import fr.survie.potes.villages.Recensement;
+import net.neoforged.bus.api.EventPriority;
+import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -12,12 +16,13 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** « Survie entre potes » : petites règles propres au modpack. Aujourd'hui : butin partagé (Lootr). */
+/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages. */
 @Mod(SurviePotes.MODID)
 public final class SurviePotes {
     public static final String MODID = "survie_potes";
@@ -25,7 +30,15 @@ public final class SurviePotes {
 
     public SurviePotes(IEventBus bus, ModContainer mod) {
         mod.registerConfig(ModConfig.Type.COMMON, Reglages.SPEC);
+        if (FMLEnvironment.dist.isClient()) {
+            // client seulement (jamais chargé sur le serveur dédié) : activer une fois le pack de ressources Better Leaves
+            mod.registerConfig(ModConfig.Type.CLIENT, fr.survie.potes.client.FeuillagesUneFois.SPEC);
+            NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.FeuillagesUneFois::tick);
+        }
         NeoForge.EVENT_BUS.addListener(SurviePotes::commandes);
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaisonsVillages::injecter);
+        NeoForge.EVENT_BUS.addListener(Recensement::tick);
+        NeoForge.EVENT_BUS.addListener(SurviePotes::verifierPlafond);
         if (ModList.get().isLoaded("lootr")) verifierBranchement();
         else LOG.info("Survie entre potes : butin partagé inactif (Lootr absent)");
     }
@@ -50,11 +63,27 @@ public final class SurviePotes {
         }
     }
 
+    /** Vérifie que le mixin « au plus N par village » est entré dans l'assembleur de villages (comme pour Lootr). */
+    private static void verifierPlafond(ServerStartedEvent e) {
+        try {
+            Class<?> c = Class.forName("net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement$Placer", false, SurviePotes.class.getClassLoader());
+            for (var m : c.getDeclaredMethods()) {
+                if (m.getName().contains("survie_potes$plafondParVillage")) {
+                    LOG.info("Survie entre potes : plafond de maisons par village branché ({})", m.getName());
+                    return;
+                }
+            }
+            LOG.error("Survie entre potes : mixin NON appliqué à JigsawPlacement$Placer : pas de plafond par village");
+        } catch (Throwable t) {
+            LOG.error("Survie entre potes : impossible de vérifier le plafond de maisons par village", t);
+        }
+    }
+
     private static void commandes(RegisterCommandsEvent e) {
         LiteralArgumentBuilder<CommandSourceStack> butin = Commands.literal("butin")
                 .then(Commands.literal("cibles").executes(c -> cibles(c.getSource())));
         if (ModList.get().isLoaded("lootr")) butin.then(fr.survie.potes.butin.lootr.LootrEssai.commande());
-        e.getDispatcher().register(Commands.literal(MODID).requires(s -> s.hasPermission(2)).then(butin));
+        e.getDispatcher().register(Commands.literal(MODID).requires(s -> s.hasPermission(2)).then(butin).then(Recensement.commande()));
     }
 
     /** Écrit dans le log la liste réelle des objets attrapés par objets_cibles (moins objets_exclus). */

@@ -12,6 +12,14 @@ public final class Reglages {
     public static final ModConfigSpec.ConfigValue<List<? extends String>> OBJETS_EXCLUS;
     public static final ModConfigSpec.BooleanValue AFFIXES_APOTHEOSIS;
     public static final ModConfigSpec.BooleanValue MESSAGE;
+    public static final ModConfigSpec.BooleanValue VILLAGES_ACTIVER;
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> POOLS_EXCLUES;
+    public static final ModConfigSpec.IntValue PRETRE_VILLAGES;
+    public static final ModConfigSpec.IntValue PRETRE_MAX;
+    public static final ModConfigSpec.IntValue CHARPENTIER_VILLAGES;
+    public static final ModConfigSpec.IntValue CHARPENTIER_MAX;
+    public static final ModConfigSpec.DoubleValue MV_PART_TT;
+    public static final ModConfigSpec.IntValue MV_MAX_MEME;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -56,6 +64,40 @@ public final class Reglages {
                               .define("objets_a_affixes_apotheosis", true);
         MESSAGE = b.comment("Prévenir le joueur (message gris dans le chat) quand quelque chose a été réduit.")
                    .define("message", true);
+        b.pop();
+
+        b.comment("Maisons d'autres mods dans les villages (lu au démarrage du serveur ; redémarrer après un changement).",
+                  "Iron's Spellbooks (maison du prêtre), Sawmill (maison du charpentier) et More Villagers n'ajoutent leurs maisons",
+                  "qu'aux villages VANILLA. Ce mod les ajoute aussi aux villages de Towns and Towers (variante la plus proche du style),",
+                  "et complète le prêtre et le charpentier dans les villages vanilla. Un mod absent = rien n'est ajouté pour lui.",
+                  "Chaque village est tiré au sort une fois (toujours le même résultat pour un même monde) pour le prêtre et le charpentier.")
+         .push("maisons_villages");
+        VILLAGES_ACTIVER = b.comment("false = ne rien ajouter et aucun plafond (villages tels que les mods les font).")
+                            .define("activer", true);
+        POOLS_EXCLUES = b.comment("Pools à laisser telles quelles, ex. \"kaisyn:village/wooded_badlands_tipi/houses\" (liste complète dans le log au démarrage).")
+                         .defineListAllowEmpty("pools_exclues", List.of(), () -> "kaisyn:village/swamp_boat/houses",
+                                               o -> o instanceof String s && s.contains(":"));
+        b.comment("Maison du prêtre (Iron's Spellbooks) : villages vanilla ET Towns and Towers.").push("pretre");
+        PRETRE_VILLAGES = b.comment("Pourcentage des villages qui ont une maison du prêtre (s'il reste une place assez grande).",
+                                    "100 = pas de tirage (fréquence d'origine des mods), 0 = aucune maison du prêtre nulle part.")
+                           .defineInRange("villages_pourcent", 85, 0, 100);
+        PRETRE_MAX = b.comment("Au plus N maisons du prêtre par village (0 = pas de limite).")
+                      .defineInRange("max_par_village", 1, 0, 10);
+        b.pop();
+        b.comment("Maison du charpentier (Sawmill) : villages vanilla ET Towns and Towers.").push("charpentier");
+        CHARPENTIER_VILLAGES = b.comment("Pourcentage des villages qui ont une maison du charpentier (s'il reste une place assez grande).",
+                                         "100 = pas de tirage (fréquence d'origine des mods), 0 = aucune maison du charpentier nulle part.")
+                                .defineInRange("villages_pourcent", 55, 0, 100);
+        CHARPENTIER_MAX = b.comment("Au plus N maisons du charpentier par village (0 = pas de limite).")
+                           .defineInRange("max_par_village", 1, 0, 10);
+        b.pop();
+        b.comment("Maisons More Villagers (5 métiers) : seulement Towns and Towers (dans les villages vanilla, More Villagers reste tel quel).")
+         .push("more_villagers");
+        MV_PART_TT = b.comment("Part visée (%) dans les villages Towns and Towers, les 5 maisons ensemble. 0 = aucune.")
+                      .defineInRange("part_pourcent_towns_and_towers", 12.0, 0.0, 40.0);
+        MV_MAX_MEME = b.comment("Au plus N fois la MÊME maison More Villagers par village (0 = pas de limite, comme le mod d'origine).")
+                       .defineInRange("max_meme_maison_par_village", 0, 0, 10);
+        b.pop();
         b.pop();
         SPEC = b.build();
     }

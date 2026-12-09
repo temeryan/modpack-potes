@@ -19,3 +19,49 @@
 	objets_a_affixes_apotheosis = true
 	#Prévenir le joueur (message gris dans le chat) quand quelque chose a été réduit.
 	message = true
+
+#Maisons d'autres mods dans les villages (lu au démarrage du serveur ; redémarrer après un changement).
+#Iron's Spellbooks (maison du prêtre), Sawmill (maison du charpentier) et More Villagers n'ajoutent leurs maisons
+#qu'aux villages VANILLA. Ce mod les ajoute aussi aux villages de Towns and Towers (variante la plus proche du style),
+#et complète le prêtre et le charpentier dans les villages vanilla. Un mod absent = rien n'est ajouté pour lui.
+#Chaque village est tiré au sort une fois (toujours le même résultat pour un même monde) pour le prêtre et le charpentier.
+[maisons_villages]
+	#false = ne rien ajouter et aucun plafond (villages tels que les mods les font).
+	activer = true
+	#Pools à laisser telles quelles, ex. "kaisyn:village/wooded_badlands_tipi/houses" (liste complète dans le log au démarrage).
+	pools_exclues = []
+
+	#Maison du prêtre (Iron's Spellbooks) : villages vanilla ET Towns and Towers.
+	[maisons_villages.pretre]
+		#Pourcentage des villages qui ont une maison du prêtre (s'il reste une place assez grande).
+		#100 = pas de tirage (fréquence d'origine des mods), 0 = aucune maison du prêtre nulle part.
+		# Default: 85
+		# Range: 0 ~ 100
+		villages_pourcent = 85
+		#Au plus N maisons du prêtre par village (0 = pas de limite).
+		# Default: 1
+		# Range: 0 ~ 10
+		max_par_village = 1
+
+	#Maison du charpentier (Sawmill) : villages vanilla ET Towns and Towers.
+	[maisons_villages.charpentier]
+		#Pourcentage des villages qui ont une maison du charpentier (s'il reste une place assez grande).
+		#100 = pas de tirage (fréquence d'origine des mods), 0 = aucune maison du charpentier nulle part.
+		# Default: 55
+		# Range: 0 ~ 100
+		villages_pourcent = 55
+		#Au plus N maisons du charpentier par village (0 = pas de limite).
+		# Default: 1
+		# Range: 0 ~ 10
+		max_par_village = 1
+
+	#Maisons More Villagers (5 métiers) : seulement Towns and Towers (dans les villages vanilla, More Villagers reste tel quel).
+	[maisons_villages.more_villagers]
+		#Part visée (%) dans les villages Towns and Towers, les 5 maisons ensemble. 0 = aucune.
+		# Default: 12.0
+		# Range: 0.0 ~ 40.0
+		part_pourcent_towns_and_towers = 12.0
+		#Au plus N fois la MÊME maison More Villagers par village (0 = pas de limite, comme le mod d'origine).
+		# Default: 0
+		# Range: 0 ~ 10
+		max_meme_maison_par_village = 0
