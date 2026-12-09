@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 84 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 89 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -51,9 +51,11 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Addons | [Apothic-Spawners](https://modrinth.com/mod/apothic-spawners) (Modrinth) | joueurs + serveur | Les cages à monstres qu'on peut miner et améliorer. |
 | Addons | [Cataclysm: Spellbooks](https://modrinth.com/mod/cataclysm-spellbooks) (Modrinth) | joueurs + serveur | Sorts, bâtons et armures de mage aux couleurs des boss de Cataclysm (+ 2 boss). |
 | Addons | [Gateways to Eternity](https://modrinth.com/mod/gateways-to-eternity) (Modrinth) | joueurs + serveur | Des portails qu'on ouvre pour affronter des vagues de monstres, avec récompenses à la fin. |
+| Addons | [Ice And Fire Smithing](https://modrinth.com/mod/iceandfire_smithing) (Modrinth) | joueurs + serveur | L'acier draconique devient une amélioration à la table de forgeron, comme la netherite (données seulement). |
 | Addons | [Iron's Apothic Invaders](https://modrinth.com/mod/irons-apothic-invaders) (Modrinth) | joueurs + serveur | Les mages d'Iron's (Nécromancien, Pyromancien, Archévocateur…) peuvent apparaître comme « envahisseurs » d'Apotheosis. |
 | Ajouts | [Aquamirae](https://modrinth.com/mod/aquamirae) (Modrinth) | joueurs + serveur | Biome glacé du Labyrinthe de glace : pirates, Mère du labyrinthe, Capitaine Cornelia, Briseur de navires. |
 | Ajouts | [Create](https://modrinth.com/mod/create) (Modrinth) | joueurs + serveur | Machines et mécanismes (Flywheel et Ponder sont inclus dans le jar de Create). |
+| Ajouts | [IceAndFire Community Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce) (CurseForge) | joueurs + serveur | Dragons (feu, glace, foudre) à apprivoiser et à monter, et le bestiaire légendaire : cyclopes, gorgone, hydre, sirènes, serpents de mer, trolls… Les dragons ne détruisent pas les constructions. |
 | Ajouts | [Integrated Stronghold](https://modrinth.com/mod/integrated-stronghold) (Modrinth) | joueurs + serveur | Forteresse de l'End (stronghold) refaite et bien plus grande. |
 | Ajouts | [Quark](https://modrinth.com/mod/quark) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold. RÉDUIT au minimum : on garde surtout ses blocs. |
 | Ajouts | [Supplementaries](https://modrinth.com/mod/supplementaries) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold : objets et blocs décoratifs. |
@@ -81,6 +83,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Quêtes | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (CurseForge) | joueurs + serveur | Les équipes (/ftbteams) : la progression des quêtes est partagée dans l'équipe. |
 | Confort | [AppleSkin](https://modrinth.com/mod/appleskin) (Modrinth) | joueurs + serveur | Montre la faim et la saturation que rend chaque aliment (barre de faim et infobulles). |
 | Confort | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) (Modrinth) | joueurs + serveur | Sacs à dos améliorables (cuir → fer → or → diamant → netherite) avec modules : ramassage auto, tri, aimant… |
+| Confort | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) (Modrinth) | joueurs + serveur | Coffres, tonneaux, boîtes de Shulker et réservoirs améliorables (cuivre → fer → or → diamant → netherite) avec les mêmes modules que les sacs à dos ; contrôleur de stockage relié. Sans limites. |
 | Confort | [Waystones](https://modrinth.com/mod/waystones) (Modrinth) | joueurs + serveur | Pierres de téléportation trouvées dans les villages ou posées ; on se téléporte de l'une à l'autre. |
 | Villages | [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers) (CurseForge) | joueurs + serveur | 8 nouveaux métiers de villageois avec leurs postes de travail et échanges : Océanographe, Nethérologue, Endérologue, Forestier (menuisier), Ingénieur, Fleuriste, Chasseur, Mineur. |
 | Villages | [Towns and Towers](https://modrinth.com/mod/towns-and-towers) (Modrinth) | serveur | Villages plus grands et différents selon le biome (≈20 styles), avant-postes de pillards variés, bateaux. |
@@ -116,6 +119,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Bibliothèques | [HazentouveLib](https://modrinth.com/mod/hazentouvelib) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Integrated API](https://modrinth.com/mod/integrated-api) (Modrinth) | joueurs + serveur | Bibliothèque d'Integrated Stronghold. |
 | Bibliothèques | [Iron's Lib](https://modrinth.com/mod/irons-lib) (Modrinth) | joueurs + serveur | Rien de visible. |
+| Bibliothèques | [Jupiter](https://www.curseforge.com/minecraft/mc-mods/jupiter) (CurseForge) | joueurs + serveur | Bibliothèque d'Ice and Fire (configuration). |
 | Bibliothèques | [Lionfish-API](https://modrinth.com/mod/lionfish-api) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [MezzConfig](https://modrinth.com/mod/mezzconfig) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Moonlight Lib](https://modrinth.com/mod/moonlight) (Modrinth) | joueurs + serveur | Bibliothèque de Supplementaries (charge aussi nos règles de serveur). |
@@ -124,6 +128,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Bibliothèques | [playerAnimator](https://modrinth.com/mod/playeranimator) (Modrinth) | joueurs + serveur | Rien de visible : anime le joueur pendant les sorts. |
 | Bibliothèques | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) (Modrinth) | joueurs + serveur | Bibliothèque de Friends&Foes. |
 | Bibliothèques | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) (Modrinth) | joueurs + serveur | Rien de visible. |
+| Bibliothèques | [Uranus](https://www.curseforge.com/minecraft/mc-mods/uranus) (CurseForge) | joueurs + serveur | Bibliothèque d'Ice and Fire. |
 | Bibliothèques | [Zeta](https://modrinth.com/mod/zeta) (Modrinth) | joueurs + serveur | Bibliothèque de Quark. |
 
 ## Ce que contient ce dépôt

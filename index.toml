@@ -466,6 +466,11 @@ hash = "a716161a4dd3d0a6818ad797f6f4e3ee3c4908a57bd87b31094654882aa4bb93"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "6f316d52fbc40ac84d89c417675d65892c70a95818769d53668ed3b7255d3ffc"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "5995decc8738d7ddccec218dfa1ed95db9eca5bb64c98fd2cede8bf9bbc837c2"
 metafile = true
@@ -1782,6 +1787,10 @@ hash = "f634992ed052ac7818de15779f603c6f74e4b4802da10cf705c69b8a9be97c68"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/sophisticatedcore/lang/fr_fr.json"
 hash = "3c499151759b871a59c566c61b64075079cb9df79678f193b2258f673f853177"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/sophisticatedstorage/lang/fr_fr.json"
+hash = "4930e8d308469e00e78906b2d54c3e1f8621301d17078f9db90c1a01fb89a81c"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/waystones/lang/fr_fr.json"
