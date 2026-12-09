@@ -1,3 +1,3 @@
 version:3955
 lang:fr_fr
-resourcePacks:["vanilla","mod_resources","file/survie_potes_traductions"]
+resourcePacks:["vanilla","mod_resources","file/Better-Leaves-9.6.zip","file/survie_potes_traductions"]

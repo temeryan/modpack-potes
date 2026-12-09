@@ -181,6 +181,11 @@ hash = "cad8d0bb87faf724c90b488fa7e4d8e32c0a51a0a5b847ec77b1a33f8712551c"
 metafile = true
 
 [[files]]
+file = "mods/cull-leaves.pw.toml"
+hash = "a9b9623c952949837c1c6827b94b5969241c44825483a901cad12fcda12d40e9"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
@@ -198,6 +203,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
+file = "mods/falling-leaves-plus.pw.toml"
+hash = "f0509a882af8fedd9be0df9b9bc3a688b8db77986e9e7b1766da001a1577acbc"
 metafile = true
 
 [[files]]
@@ -388,6 +398,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "5c4078f8ff8f2ec7aeba3e6b4066a9a67e0d57be42afe16871fd32f0c4429347"
 metafile = true
 
 [[files]]
@@ -719,8 +734,13 @@ hash = "3b017ffdf2936cb37b20ea23458e2ecd3f5951d9b9cb9d1748b1d348bcddc86b"
 
 [[files]]
 file = "options.txt"
-hash = "6da7a2963e50027ed4eaf763bcc5f5cf7e039742d11b40ac9f80cb283c0f62e7"
+hash = "885fa4d532eb1c9a48223e7727722e8e4efc6ce6922b0fa754fc92183e4b821d"
 preserve = true
+
+[[files]]
+file = "resourcepacks/better-leaves.pw.toml"
+hash = "eb0b5f269171cd5b891d9bdf2c5da89698e21a71ffec1172ead75bc19411cbdc"
+metafile = true
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/aces_spell_utils/lang/fr_fr.json"

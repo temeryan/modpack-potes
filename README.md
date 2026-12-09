@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 95 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 98 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -20,6 +20,8 @@ qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **pet
 
 Mémoire : 6 Go réservés par défaut (Prism → Modifier l'instance → Paramètres → Mémoire). PC modeste :
 touche **K** pour couper les shaders, et réduire la distance de Distant Horizons dans ses options.
+Ça rame en forêt : **Options → Packs de ressources** → retirer **Better Leaves** (feuillages touffus) ;
+et/ou **Mods → Falling Leaves Plus → Config** → mettre la chance d'apparition des feuilles à 0.
 
 ## Crédits
 
@@ -81,20 +83,22 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Construction | [Macaw's Roofs](https://modrinth.com/mod/macaws-roofs) (Modrinth) | joueurs + serveur | Toits en pente de toutes matières. |
 | Construction | [Macaw's Trapdoors](https://modrinth.com/mod/macaws-trapdoors) (Modrinth) | joueurs + serveur | Trappes décoratives. |
 | Construction | [Macaw's Windows](https://modrinth.com/mod/macaws-windows) (Modrinth) | joueurs + serveur | Fenêtres, volets, rideaux. |
+| Construction | [Sawmill](https://modrinth.com/mod/universal-sawmill) (Modrinth) | joueurs + serveur | Scierie : le tailleur de pierre du bois (escaliers, dalles, portes… de toutes les essences, tous mods) ; villageois Charpentier et ses maisons. |
 | Quêtes | [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) (CurseForge) | joueurs + serveur | Rien de visible. |
 | Quêtes | [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) (CurseForge) | joueurs + serveur | Le livre de quêtes (touche, ou icône en haut à gauche de l'inventaire) : missions qui se suivent, cochées automatiquement. |
 | Quêtes | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (CurseForge) | joueurs + serveur | Les équipes (/ftbteams) : la progression des quêtes est partagée dans l'équipe. |
-| Quêtes | [Sawmill](https://modrinth.com/mod/universal-sawmill) (Modrinth) | joueurs + serveur |  |
-| Quêtes | [Visual Workbench](https://modrinth.com/mod/visual-workbench) (Modrinth) | joueurs + serveur |  |
 | Confort | [AppleSkin](https://modrinth.com/mod/appleskin) (Modrinth) | joueurs + serveur | Montre la faim et la saturation que rend chaque aliment (barre de faim et infobulles). |
 | Confort | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) (Modrinth) | joueurs + serveur | Liste des objets et de l'expérience ramassés, en bas à droite de l'écran. |
 | Confort | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) (Modrinth) | joueurs + serveur | Sacs à dos améliorables (cuir → fer → or → diamant → netherite) avec modules : ramassage auto, tri, aimant… |
 | Confort | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) (Modrinth) | joueurs + serveur | Coffres, tonneaux, boîtes de Shulker et réservoirs améliorables (cuivre → fer → or → diamant → netherite) avec les mêmes modules que les sacs à dos ; contrôleur de stockage relié. Sans limites. |
+| Confort | [Visual Workbench](https://modrinth.com/mod/visual-workbench) (Modrinth) | joueurs + serveur | Les objets restent dans l'établi quand on le ferme, et sont affichés posés dessus. |
 | Confort | [Waystones](https://modrinth.com/mod/waystones) (Modrinth) | joueurs + serveur | Pierres de téléportation trouvées dans les villages ou posées ; on se téléporte de l'une à l'autre. |
 | Villages | [More Villagers](https://www.curseforge.com/minecraft/mc-mods/more-villagers) (CurseForge) | joueurs + serveur | 8 nouveaux métiers de villageois avec leurs postes de travail et échanges : Océanographe, Nethérologue, Endérologue, Forestier (menuisier), Ingénieur, Fleuriste, Chasseur, Mineur. |
 | Villages | [Towns and Towers](https://modrinth.com/mod/towns-and-towers) (Modrinth) | serveur | Villages plus grands et différents selon le biome (≈20 styles), avant-postes de pillards variés, bateaux. |
 | Graphismes | [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined) (Modrinth) | joueurs | Le pack de shaders activé chez tout le monde : look proche de Minecraft, joli, profils de Potato à Ultra. |
+| Graphismes | [Cull Leaves](https://modrinth.com/mod/cull-leaves) (Modrinth) | joueurs | Ne dessine pas l'intérieur des feuillages : plus de FPS en forêt (va avec Better Leaves). |
 | Graphismes | [Distant Horizons](https://modrinth.com/mod/distanthorizons) (Modrinth) | joueurs + serveur | Voir très loin (montagnes à l'horizon) grâce à des versions simplifiées des chunks lointains (LOD). |
+| Graphismes | [Falling Leaves Plus](https://modrinth.com/mod/falling-leaves-plus) (Modrinth) | joueurs | Feuilles qui tombent des arbres (glands, pommes de pin, flocons…). Se coupe dans ses réglages (Mods → Falling Leaves Plus). |
 | Graphismes | [Iris Shaders](https://modrinth.com/mod/iris) (Modrinth) | joueurs | Les shaders : lumière, ombres, eau, ciel. Touche K = activer/couper, O = choisir le pack. |
 | Graphismes | [Sodium](https://modrinth.com/mod/sodium) (Modrinth) | joueurs | Beaucoup plus d'images par seconde. |
 | Indispensables | [Chunky](https://modrinth.com/mod/chunky) (Modrinth) | serveur | Rien de visible : prépare la carte à l'avance. |
@@ -128,6 +132,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Bibliothèques | [Jupiter](https://www.curseforge.com/minecraft/mc-mods/jupiter) (CurseForge) | joueurs + serveur | Bibliothèque d'Ice and Fire (configuration). |
 | Bibliothèques | [Lionfish-API](https://modrinth.com/mod/lionfish-api) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [MezzConfig](https://modrinth.com/mod/mezzconfig) (Modrinth) | joueurs + serveur | Rien de visible. |
+| Bibliothèques | [MidnightLib](https://modrinth.com/mod/midnightlib) (Modrinth) | joueurs | Bibliothèque de Cull Leaves. |
 | Bibliothèques | [Moonlight Lib](https://modrinth.com/mod/moonlight) (Modrinth) | joueurs + serveur | Bibliothèque de Supplementaries (charge aussi nos règles de serveur). |
 | Bibliothèques | [Patchouli](https://modrinth.com/mod/patchouli) (Modrinth) | joueurs + serveur | Les livres-guides illustrés en jeu. |
 | Bibliothèques | [Placebo](https://modrinth.com/mod/placebo) (Modrinth) | joueurs + serveur | Rien de visible. |
