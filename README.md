@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 93 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 94 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -84,6 +84,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Quêtes | [FTB Library (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) (CurseForge) | joueurs + serveur | Rien de visible. |
 | Quêtes | [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) (CurseForge) | joueurs + serveur | Le livre de quêtes (touche, ou icône en haut à gauche de l'inventaire) : missions qui se suivent, cochées automatiquement. |
 | Quêtes | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (CurseForge) | joueurs + serveur | Les équipes (/ftbteams) : la progression des quêtes est partagée dans l'équipe. |
+| Quêtes | [Sawmill](https://modrinth.com/mod/universal-sawmill) (Modrinth) | joueurs + serveur |  |
 | Confort | [AppleSkin](https://modrinth.com/mod/appleskin) (Modrinth) | joueurs + serveur | Montre la faim et la saturation que rend chaque aliment (barre de faim et infobulles). |
 | Confort | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) (Modrinth) | joueurs + serveur | Liste des objets et de l'expérience ramassés, en bas à droite de l'écran. |
 | Confort | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) (Modrinth) | joueurs + serveur | Sacs à dos améliorables (cuir → fer → or → diamant → netherite) avec modules : ramassage auto, tri, aimant… |

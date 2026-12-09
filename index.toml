@@ -511,6 +511,11 @@ hash = "e3b27c73f9e913c5707f391e78beec82e0f5b2699f84182652f2392db6eb4672"
 metafile = true
 
 [[files]]
+file = "mods/universal-sawmill.pw.toml"
+hash = "374f727e655fba152a24f3904559b5bb5d4b24221e6556e54092fb64aaf1a8dc"
+metafile = true
+
+[[files]]
 file = "mods/uranus.pw.toml"
 hash = "9dc074ad00875a9764529cd51063ecf1f22fd4f049ecb3a5466719f0c26e944a"
 metafile = true
