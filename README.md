@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 98 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 100 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -88,6 +88,7 @@ et/ou **Mods → Falling Leaves Plus → Config** → mettre la chance d'apparit
 | Quêtes | [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) (CurseForge) | joueurs + serveur | Le livre de quêtes (touche, ou icône en haut à gauche de l'inventaire) : missions qui se suivent, cochées automatiquement. |
 | Quêtes | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (CurseForge) | joueurs + serveur | Les équipes (/ftbteams) : la progression des quêtes est partagée dans l'équipe. |
 | Confort | [AppleSkin](https://modrinth.com/mod/appleskin) (Modrinth) | joueurs + serveur | Montre la faim et la saturation que rend chaque aliment (barre de faim et infobulles). |
+| Confort | [Durability Tooltip](https://modrinth.com/mod/durability-tooltip) (Modrinth) | joueurs | Affiche la durabilité (« Durabilité : 1245 / 1561 ») dans l'info-bulle des outils, armes et armures. |
 | Confort | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) (Modrinth) | joueurs + serveur | Liste des objets et de l'expérience ramassés, en bas à droite de l'écran. |
 | Confort | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) (Modrinth) | joueurs + serveur | Sacs à dos améliorables (cuir → fer → or → diamant → netherite) avec modules : ramassage auto, tri, aimant… |
 | Confort | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) (Modrinth) | joueurs + serveur | Coffres, tonneaux, boîtes de Shulker et réservoirs améliorables (cuivre → fer → or → diamant → netherite) avec les mêmes modules que les sacs à dos ; contrôleur de stockage relié. Sans limites. |
@@ -140,6 +141,7 @@ et/ou **Mods → Falling Leaves Plus → Config** → mettre la chance d'apparit
 | Bibliothèques | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) (Modrinth) | joueurs + serveur | Bibliothèque de Pick Up Notifier. |
 | Bibliothèques | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) (Modrinth) | joueurs + serveur | Bibliothèque de Friends&Foes. |
 | Bibliothèques | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) (Modrinth) | joueurs + serveur | Rien de visible. |
+| Bibliothèques | [SuperMartijn642's Config Lib](https://modrinth.com/mod/supermartijn642s-config-lib) (Modrinth) | joueurs | Bibliothèque de Durability Tooltip. |
 | Bibliothèques | [Uranus](https://www.curseforge.com/minecraft/mc-mods/uranus) (CurseForge) | joueurs + serveur | Bibliothèque d'Ice and Fire. |
 | Bibliothèques | [Zeta](https://modrinth.com/mod/zeta) (Modrinth) | joueurs + serveur | Bibliothèque de Quark. |
 

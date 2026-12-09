@@ -196,6 +196,11 @@ hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
+file = "mods/durability-tooltip.pw.toml"
+hash = "91044869b5c597936f6841e23975c4a5082a6f7f7faf0d151a5b1a491d4ffc5f"
+metafile = true
+
+[[files]]
 file = "mods/enders-delight.pw.toml"
 hash = "bfacd9df75ed4c19ba58ed123f6a9dab58ab6e4b66d412c019db1d7e3bf73e78"
 metafile = true
@@ -508,6 +513,11 @@ metafile = true
 [[files]]
 file = "mods/spice-of-life-onion.pw.toml"
 hash = "4ce7b2b172bcaa1e82f43362f12ebfa791612432351912f7c47ed3993033ddc0"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "3e785b076f036be93dd0023da0f716bbedce87cfe67669ab8228e2217d6bcfd6"
 metafile = true
 
 [[files]]
@@ -1325,6 +1335,10 @@ hash = "2fdc52ade7383efc7198bc9c38320976feea5bce8356b180c5d8ae586d4dd413"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/distanthorizons/lang/fr_fr.json"
 hash = "828bc3f1cffc1c8c0dd45668eb423aae71a28b8ead9414fc53feb6b931c3f9e9"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/durabilitytooltip/lang/fr_fr.json"
+hash = "2e3c1905489f98cb753cd44f12048d22261edea62634aa27c1475f12045f47df"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/endersdelight/lang/fr_fr.json"
