@@ -1,0 +1,29 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+// « Survie entre potes » — petit mod du modpack (MIT). Reconstruire : voir docs/installation.md (§ Notre mod).
+version = project.mod_version
+group = 'fr.survie.potes'
+base { archivesName = 'survie_potes' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories { mavenCentral() }
+neoForge {
+    version = project.neo_version
+    parchment { mappingsVersion = project.parchment_mappings_version; minecraftVersion = project.parchment_minecraft_version }
+}
+dependencies {
+    // Lootr : seulement pour compiler (le mod marche sans Lootr : le mixin n'est chargé que si Lootr est là)
+    compileOnly files(project.lootr_jar)
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+processResources {
+    inputs.property 'version', project.mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.mod_version }
+}
+test { useJUnitPlatform(); testLogging { events 'passed', 'failed'; exceptionFormat 'full' } }
+// jar identique d'une construction à l'autre (même hash sha256 dans le .pw.toml) + licence dans le jar
+tasks.withType(AbstractArchiveTask).configureEach { preserveFileTimestamps = false; reproducibleFileOrder = true }
+jar { from('LICENSE') }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 89 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 93 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -26,8 +26,9 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 - **Shaders : [Complementary Shaders – Reimagined](https://modrinth.com/shader/complementary-reimagined) par EminGT**
   ([complementary.dev](https://www.complementary.dev/)) — activé par défaut dans ce pack (touche K pour le couper),
   **non modifié**, téléchargé depuis Modrinth au lancement. Merci à EminGT !
-- Tous les mods appartiennent à leurs auteurs ; ce dépôt ne contient **aucun jar** ni fichier de mod :
+- Tous les mods appartiennent à leurs auteurs ; ce dépôt ne contient **aucun jar** de leurs mods :
   seulement la liste (packwiz) qui les télécharge depuis Modrinth et CurseForge, plus nos réglages.
+  Seule exception : **notre propre mod** « Survie entre potes » (`mods-maison/`, licence MIT, sources dans `source-mod-survie-potes/`).
 - Traduction française de L_Ender's Cataclysm : **notre propre traduction** (pack de ressources
   `survie_potes_traductions`), parce que le fichier français du mod 3.33 est illisible par le jeu.
 - Ce même pack complète le français des autres mods (clés absentes) et corrige les traductions fausses ;
@@ -57,8 +58,10 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Ajouts | [Create](https://modrinth.com/mod/create) (Modrinth) | joueurs + serveur | Machines et mécanismes (Flywheel et Ponder sont inclus dans le jar de Create). |
 | Ajouts | [IceAndFire Community Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce) (CurseForge) | joueurs + serveur | Dragons (feu, glace, foudre) à apprivoiser et à monter, et le bestiaire légendaire : cyclopes, gorgone, hydre, sirènes, serpents de mer, trolls… Les dragons ne détruisent pas les constructions. |
 | Ajouts | [Integrated Stronghold](https://modrinth.com/mod/integrated-stronghold) (Modrinth) | joueurs + serveur | Forteresse de l'End (stronghold) refaite et bien plus grande. |
+| Ajouts | [Lootr](https://modrinth.com/mod/lootr) (Modrinth) | joueurs + serveur | Butin personnel : chaque joueur trouve son propre butin dans les coffres, tonneaux, wagonnets et boîtes de Shulker des structures (plus de course au premier arrivé). |
 | Ajouts | [Quark](https://modrinth.com/mod/quark) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold. RÉDUIT au minimum : on garde surtout ses blocs. |
 | Ajouts | [Supplementaries](https://modrinth.com/mod/supplementaries) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold : objets et blocs décoratifs. |
+| Ajouts | [Survie entre potes](https://github.com/temeryan/modpack-potes/tree/main/source-mod-survie-potes) (ce dépôt) | joueurs + serveur | NOTRE petit mod (MIT, sources dans source-mod-survie-potes/) : butin partagé — sur un même coffre Lootr, minerais, lingots, gemmes, essence arcanique et objets à affixes sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). |
 | Cuisine | [Brewin' And Chewin'](https://modrinth.com/mod/brewin-and-chewin) (Modrinth) | joueurs + serveur | Boissons fermentées et fromages : le fût, les chopes, l'affinage. |
 | Cuisine | [Create: Central Kitchen](https://modrinth.com/mod/create-central-kitchen) (Modrinth) | joueurs + serveur | Lien Create × Farmer's Delight : marmites, poêles, planches et fûts automatisés par les machines de Create. |
 | Cuisine | [Ender's Delight](https://modrinth.com/mod/enders-delight) (Modrinth) | joueurs + serveur | Cuisine de l'End : cultures de l'End, plats au chorus, cuisinière en pierre de l'End. |
@@ -82,6 +85,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Quêtes | [FTB Quests (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) (CurseForge) | joueurs + serveur | Le livre de quêtes (touche, ou icône en haut à gauche de l'inventaire) : missions qui se suivent, cochées automatiquement. |
 | Quêtes | [FTB Teams (NeoForge)](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) (CurseForge) | joueurs + serveur | Les équipes (/ftbteams) : la progression des quêtes est partagée dans l'équipe. |
 | Confort | [AppleSkin](https://modrinth.com/mod/appleskin) (Modrinth) | joueurs + serveur | Montre la faim et la saturation que rend chaque aliment (barre de faim et infobulles). |
+| Confort | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) (Modrinth) | joueurs + serveur | Liste des objets et de l'expérience ramassés, en bas à droite de l'écran. |
 | Confort | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) (Modrinth) | joueurs + serveur | Sacs à dos améliorables (cuir → fer → or → diamant → netherite) avec modules : ramassage auto, tri, aimant… |
 | Confort | [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) (Modrinth) | joueurs + serveur | Coffres, tonneaux, boîtes de Shulker et réservoirs améliorables (cuivre → fer → or → diamant → netherite) avec les mêmes modules que les sacs à dos ; contrôleur de stockage relié. Sans limites. |
 | Confort | [Waystones](https://modrinth.com/mod/waystones) (Modrinth) | joueurs + serveur | Pierres de téléportation trouvées dans les villages ou posées ; on se téléporte de l'une à l'autre. |
@@ -126,6 +130,7 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 | Bibliothèques | [Patchouli](https://modrinth.com/mod/patchouli) (Modrinth) | joueurs + serveur | Les livres-guides illustrés en jeu. |
 | Bibliothèques | [Placebo](https://modrinth.com/mod/placebo) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [playerAnimator](https://modrinth.com/mod/playeranimator) (Modrinth) | joueurs + serveur | Rien de visible : anime le joueur pendant les sorts. |
+| Bibliothèques | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) (Modrinth) | joueurs + serveur | Bibliothèque de Pick Up Notifier. |
 | Bibliothèques | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) (Modrinth) | joueurs + serveur | Bibliothèque de Friends&Foes. |
 | Bibliothèques | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Uranus](https://www.curseforge.com/minecraft/mc-mods/uranus) (CurseForge) | joueurs + serveur | Bibliothèque d'Ice and Fire. |
@@ -137,4 +142,5 @@ touche **K** pour couper les shaders, et réduire la distance de Distant Horizon
 - `config/` : nos réglages (Quark réduit, sauvegardes, zones, villages espacés, Distant Horizons, shaders, quêtes des boss, paliers de Spice of Life).
 - `moonlight-global-datapacks/survie_potes_regles/` : nos règles (Apotheosis bloqué au palier Havre, Gateways désactivé, keepInventory) et quelques fichiers de données de mods « Delight » remis au bon format.
 - `resourcepacks/survie_potes_traductions/` : notre traduction française (Cataclysm et compléments/corrections des autres mods).
-- `serveur/` : réglages propres au serveur (hors pack joueur).
+- `mods-maison/` : le jar de notre mod « Survie entre potes » (téléchargé par packwiz comme les autres) ; `source-mod-survie-potes/` : ses sources (MIT).
+- `serveur/` : réglages propres au serveur (hors pack joueur), dont `config/survie_potes-common.toml` (pourcentages du butin partagé).

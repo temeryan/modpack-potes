@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+issueTrackerURL="https://github.com/temeryan/modpack-potes/issues"
+[[mods]]
+modId="survie_potes"
+version="${version}"
+displayName="Survie entre potes"
+authors="temeryan"
+displayURL="https://github.com/temeryan/modpack-potes"
+description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
+# Mixin sur Lootr : chargé seulement si Lootr est installé (sans Lootr, le mod ne fait rien et ne plante pas).
+[[mixins]]
+config="survie_potes.mixins.json"
+requiredMods=["lootr"]
+[[dependencies.survie_potes]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.survie_potes]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.survie_potes]]
+modId="lootr"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="BOTH"

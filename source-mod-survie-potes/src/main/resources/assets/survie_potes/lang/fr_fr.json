@@ -1,0 +1,4 @@
+{
+  "survie_potes.butin_partage.message.un": "Butin partagé : ce coffre a déjà été pillé par %s joueur ; vous recevez %s %% des objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes).",
+  "survie_potes.butin_partage.message.plusieurs": "Butin partagé : ce coffre a déjà été pillé par %s joueurs ; vous recevez %s %% des objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes)."
+}

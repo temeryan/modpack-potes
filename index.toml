@@ -346,6 +346,11 @@ hash = "8fcf9b022a79aeabcd6b22dce076f9523f5d030e425a085902482201de3d2f0e"
 metafile = true
 
 [[files]]
+file = "mods/lootr.pw.toml"
+hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+metafile = true
+
+[[files]]
 file = "mods/macaws-bridges.pw.toml"
 hash = "0c961c709297bcc89f2f07e1eb1049e4d21a331adb020f1786e5a9a0883e037c"
 metafile = true
@@ -426,6 +431,11 @@ hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]
+file = "mods/pick-up-notifier.pw.toml"
+hash = "49c0bacf8e4cb3ade6c384ad379282f92d7fa3075f2affd8e3093feb685288dd"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
@@ -433,6 +443,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
@@ -483,6 +498,11 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
+metafile = true
+
+[[files]]
+file = "mods/survie-potes.pw.toml"
+hash = "826b1bebc9e95320f4160a44a90f2326e3fb35bf1a65cfcf35173b55fdab0461"
 metafile = true
 
 [[files]]
@@ -1711,6 +1731,10 @@ hash = "8a4bd0e7ab651f2b285ee48565e9ba9ff2e164a9f72ddfa40073280b64d6c20a"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/lendersdelight/lang/fr_fr.json"
 hash = "30eb08dbbbd1f988e0bb415e574c6b1e57a870035c30ed517ee28963a276a6cf"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/lootr/lang/fr_fr.json"
+hash = "31d64f79f1a1e91f52eb9c2811367dcf85780cfcb617325bc82c3135c6a90b84"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/mcwbridges/lang/fr_fr.json"

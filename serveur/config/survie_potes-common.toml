@@ -1,0 +1,21 @@
+#Butin partagé (Lootr) : chaque joueur a son propre butin dans un coffre Lootr, mais les objets
+#« de puissance » ci-dessous sont réduits pour les joueurs suivants sur un MÊME conteneur
+#(coffre, coffre piégé, tonneau, boîte de Shulker, wagonnet). Le reste du butin reste à 100 %.
+[butin_partage]
+	#Activer la réduction (false = Lootr normal, 100 % pour tout le monde).
+	activer = true
+	#Pourcentage reçu selon le rang : 1er joueur, 2e, 3e, 4e… (le dernier vaut pour tous les suivants).
+	#Rang = nombre de joueurs distincts ayant déjà ouvert ce conteneur. Valeurs de 0 à 100.
+	pourcentages_par_rang = [100, 75, 50, 30]
+	#Objets réduits : identifiants (mod:objet) ou tags (#mod:tag). Une pile voit sa quantité
+	#multipliée par le pourcentage (arrondi au hasard). Pas les pépites (#c:nuggets absent exprès).
+	#Liste réelle des objets attrapés : commande /survie_potes butin cibles (log du serveur).
+	objets_cibles = ["irons_spellbooks:arcane_essence", "#c:ores", "#c:raw_materials", "#c:ingots", "#c:gems", "#c:storage_blocks/coal", "#c:storage_blocks/copper", "#c:storage_blocks/iron", "#c:storage_blocks/gold", "#c:storage_blocks/diamond", "#c:storage_blocks/emerald", "#c:storage_blocks/lapis", "#c:storage_blocks/redstone", "#c:storage_blocks/netherite", "#c:storage_blocks/raw_copper", "#c:storage_blocks/raw_iron", "#c:storage_blocks/raw_gold", "#c:storage_blocks/silver", "#c:storage_blocks/raw_silver", "#c:storage_blocks/zinc", "#c:storage_blocks/raw_zinc", "#c:storage_blocks/brass"]
+	#Jamais réduits, même s'ils sont dans un tag ciblé (objets de quête, matériaux de boss…).
+	#Identifiants (mod:objet) ou tags (#mod:tag).
+	objets_exclus = ["iceandfire:dragonsteel_fire_ingot", "iceandfire:dragonsteel_ice_ingot", "iceandfire:dragonsteel_lightning_ingot", "iceandfire:ghost_ingot", "irons_spellbooks:pyrium_ingot"]
+	#Réduire aussi les objets à affixes d'Apotheosis (objet portant une rareté ou des affixes) :
+	#chacun est gardé avec une probabilité égale au pourcentage.
+	objets_a_affixes_apotheosis = true
+	#Prévenir le joueur (message gris dans le chat) quand quelque chose a été réduit.
+	message = true
