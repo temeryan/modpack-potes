@@ -521,6 +521,11 @@ hash = "9dc074ad00875a9764529cd51063ecf1f22fd4f049ecb3a5466719f0c26e944a"
 metafile = true
 
 [[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "2684f71394862cff4c20d0f4d8491c0f86f12e66879381295e9088e0eded025d"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
