@@ -20,6 +20,7 @@ public final class Reglages {
     public static final ModConfigSpec.IntValue CHARPENTIER_MAX;
     public static final ModConfigSpec.DoubleValue MV_PART_TT;
     public static final ModConfigSpec.IntValue MV_MAX_MEME;
+    public static final ModConfigSpec.BooleanValue INVOCATIONS_LOYALES;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -98,6 +99,12 @@ public final class Reglages {
         MV_MAX_MEME = b.comment("Au plus N fois la MÊME maison More Villagers par village (0 = pas de limite, comme le mod d'origine).")
                        .defineInRange("max_meme_maison_par_village", 0, 0, 10);
         b.pop();
+        b.pop();
+        b.comment("Invocations de Cataclysm Spellbooks (Koboleton, Koboldiateur, Draugr, Rôdeur, Guetteur, Vestige…) :",
+                  "l'addon n'enlève pas le ciblage d'origine du monstre Cataclysm (« attaquer le joueur le plus proche »),",
+                  "donc elles attaquent les AUTRES joueurs. true = on retire ce ciblage : elles n'attaquent plus que ce",
+                  "que leur invocateur attaque ou ce qui l'attaque, comme les invocations d'Iron's.").push("invocations");
+        INVOCATIONS_LOYALES = b.define("corriger_cataclysm_spellbooks", true);
         b.pop();
         SPEC = b.build();
     }

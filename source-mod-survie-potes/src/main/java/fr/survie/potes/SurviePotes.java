@@ -39,6 +39,7 @@ public final class SurviePotes {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaisonsVillages::injecter);
         NeoForge.EVENT_BUS.addListener(Recensement::tick);
         NeoForge.EVENT_BUS.addListener(SurviePotes::verifierPlafond);
+        NeoForge.EVENT_BUS.addListener(fr.survie.potes.invocations.InvocationsLoyales::arrivee);
         if (ModList.get().isLoaded("lootr")) verifierBranchement();
         else LOG.info("Survie entre potes : butin partagé inactif (Lootr absent)");
     }

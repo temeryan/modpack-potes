@@ -65,3 +65,10 @@
 		# Default: 0
 		# Range: 0 ~ 10
 		max_meme_maison_par_village = 0
+
+#Invocations de Cataclysm Spellbooks (Koboleton, Koboldiateur, Draugr, Rôdeur, Guetteur, Vestige…) :
+#l'addon n'enlève pas le ciblage d'origine du monstre Cataclysm (« attaquer le joueur le plus proche »),
+#donc elles attaquent les AUTRES joueurs. true = on retire ce ciblage : elles n'attaquent plus que ce
+#que leur invocateur attaque ou ce qui l'attaque, comme les invocations d'Iron's.
+[invocations]
+	corriger_cataclysm_spellbooks = true
