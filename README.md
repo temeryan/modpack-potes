@@ -5,7 +5,7 @@ avec de la **magie** (Iron's Spells 'n Spellbooks, Hazen 'n Stuff), du **butin e
 des **boss** (L_Ender's Cataclysm), des villages plus vivants, des machines (Create) et un livre de quêtes
 qui liste les **gros boss** du plus facile au plus dur. On ajoute des mods **petit à petit**, ensemble.
 
-- Minecraft 1.21.1 · NeoForge 21.1.268 · 100 mods + 1 pack de shaders
+- Minecraft 1.21.1 · NeoForge 21.1.268 · 104 mods + 1 pack de shaders
 - Mise à jour **automatique** à chaque lancement (packwiz) : rien à télécharger à la main.
 - Règles du serveur : difficulté Difficile, inventaire gardé à la mort, combat entre joueurs désactivé,
   pas de protection des bases (sauf une petite zone au point d'apparition), sauvegardes toutes les 6 h.
@@ -56,9 +56,12 @@ et/ou **Mods → Falling Leaves Plus → Config** → mettre la chance d'apparit
 | Addons | [Gateways to Eternity](https://modrinth.com/mod/gateways-to-eternity) (Modrinth) | joueurs + serveur | Des portails qu'on ouvre pour affronter des vagues de monstres, avec récompenses à la fin. |
 | Addons | [Ice And Fire Smithing](https://modrinth.com/mod/iceandfire_smithing) (Modrinth) | joueurs + serveur | L'acier draconique devient une amélioration à la table de forgeron, comme la netherite (données seulement). |
 | Addons | [Iron's Apothic Invaders](https://modrinth.com/mod/irons-apothic-invaders) (Modrinth) | joueurs + serveur | Les mages d'Iron's (Nécromancien, Pyromancien, Archévocateur…) peuvent apparaître comme « envahisseurs » d'Apotheosis. |
+| Ajouts | [Amendments](https://modrinth.com/mod/amendments) (Modrinth) | joueurs + serveur | Exigé par Integrated Bosses of Mass Destruction : retouches de blocs vanilla (lanternes murales, chaudrons, panneaux suspendus…). |
 | Ajouts | [Aquamirae](https://modrinth.com/mod/aquamirae) (Modrinth) | joueurs + serveur | Biome glacé du Labyrinthe de glace : pirates, Mère du labyrinthe, Capitaine Cornelia, Briseur de navires. |
+| Ajouts | [Bosses of Mass Destruction Forge](https://modrinth.com/mod/bosses-of-mass-destruction-forge) (Modrinth) | joueurs + serveur | 4 boss dans leurs propres structures : Liche de la nuit (tour sur les rivières gelées), Gantelet du Nether (deltas de basalte), Fleur du vide (grottes de la Surface), Obsidilith (îles de l'End). Réglages d'origine gardés : tant qu'une Liche vit et que sa tour est chargée, il fait nuit sur la Surface. |
 | Ajouts | [Create](https://modrinth.com/mod/create) (Modrinth) | joueurs + serveur | Machines et mécanismes (Flywheel et Ponder sont inclus dans le jar de Create). |
 | Ajouts | [IceAndFire Community Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce) (CurseForge) | joueurs + serveur | Dragons (feu, glace, foudre) à apprivoiser et à monter, et le bestiaire légendaire : cyclopes, gorgone, hydre, sirènes, serpents de mer, trolls… Les dragons ne détruisent pas les constructions. |
+| Ajouts | [Integrated Bosses of Mass Destruction](https://modrinth.com/mod/integrated-bosses-of-mass-destruction) (Modrinth) | serveur | Structures des boss de Bosses of Mass Destruction refaites et bien plus grandes, dans le style d'Integrated Stronghold (données, serveur seulement). |
 | Ajouts | [Integrated Stronghold](https://modrinth.com/mod/integrated-stronghold) (Modrinth) | joueurs + serveur | Forteresse de l'End (stronghold) refaite et bien plus grande. |
 | Ajouts | [Lootr](https://modrinth.com/mod/lootr) (Modrinth) | joueurs + serveur | Butin personnel : chaque joueur trouve son propre butin dans les coffres, tonneaux, wagonnets et boîtes de Shulker des structures (plus de course au premier arrivé). |
 | Ajouts | [Quark](https://modrinth.com/mod/quark) (Modrinth) | joueurs + serveur | Exigé par Integrated Stronghold. RÉDUIT au minimum : on garde surtout ses blocs. |
@@ -120,6 +123,7 @@ et/ou **Mods → Falling Leaves Plus → Config** → mettre la chance d'apparit
 | Bibliothèques | [AzureLib](https://modrinth.com/mod/azurelib) (Modrinth) | joueurs + serveur | Rien de visible (animations, comme GeckoLib). |
 | Bibliothèques | [Balm](https://modrinth.com/mod/balm) (Modrinth) | joueurs + serveur | Rien de visible. |
 | Bibliothèques | [Caelus API](https://modrinth.com/mod/caelus) (Modrinth) | joueurs + serveur | Rien de visible (gère le vol avec des ailes/élytres de mods). |
+| Bibliothèques | [CERBON's API](https://modrinth.com/mod/cerbons-api) (Modrinth) | joueurs + serveur | Bibliothèque de Bosses of Mass Destruction. |
 | Bibliothèques | [Cloth Config API](https://modrinth.com/mod/cloth-config) (Modrinth) | joueurs + serveur | Les écrans de réglages de certains mods. |
 | Bibliothèques | [Create: Dragons Plus](https://modrinth.com/mod/create-dragons-plus) (Modrinth) | joueurs + serveur | Bibliothèque de Create: Central Kitchen (quelques ajouts à Create : teintures liquides, refroidissement en masse). |
 | Bibliothèques | [CreativeCore](https://modrinth.com/mod/creativecore) (Modrinth) | joueurs + serveur | Bibliothèque de Spice of Life: Onion. |

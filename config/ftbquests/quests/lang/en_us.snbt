@@ -229,7 +229,7 @@
 		"Netherite conseillée, groupe complet."
 		""
 		"Tuez : Maledictus (Cataclysm, 420 PV de base)."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.4A424BDB9B1209D0.title": "Ancien Vestige"
 	"quest.4A424BDB9B1209D0.quest_subtitle": "Palier 4 · Cataclysm · 450 PV"
@@ -238,7 +238,7 @@
 		"Netherite conseillée, groupe complet."
 		""
 		"Tuez : Ancien Vestige (Cataclysm, 450 PV de base)."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.637A799852C90E1F.title": "Ignis"
 	"quest.637A799852C90E1F.quest_subtitle": "Palier 4 · Cataclysm · 450 PV"
@@ -247,7 +247,7 @@
 		"Netherite conseillée, groupe complet."
 		""
 		"Tuez : Ignis (Cataclysm, 450 PV de base)."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.DA44A2801EEA8B8D.title": "Monstruosité de netherite"
 	"quest.DA44A2801EEA8B8D.quest_subtitle": "Palier 4 · Cataclysm · 600 PV"
@@ -256,7 +256,7 @@
 		"Netherite conseillée, groupe complet."
 		""
 		"Tuez : Monstruosité de netherite (Cataclysm, 600 PV de base)."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.07630AE2BECB4EA9.title": "Sorcier sans nom"
 	"quest.07630AE2BECB4EA9.quest_subtitle": "Palier 4 · Cataclysm Spellbooks · 600 PV"
@@ -265,7 +265,7 @@
 		"Netherite conseillée, groupe complet."
 		""
 		"Tuez : Sorcier sans nom (Cataclysm Spellbooks, 600 PV de base)."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.5EE838B0AD300639.title": "Golem de l'Ender"
 	"quest.5EE838B0AD300639.quest_subtitle": "Palier 5 · Cataclysm · 150 PV"
@@ -406,7 +406,7 @@
 		""
 		"Tuez : Dragon de feu adulte (Ice and Fire, 500 PV de base)."
 		"Dans un antre souterrain (stade 4–5 : 300 à 500 PV, morsure jusqu'à 17, souffle) ; un dragon de perchoir, plus jeune (stade 3 : 220 à 250 PV), compte aussi."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.B5A725E040A10D3A.title": "Dragon de glace adulte"
 	"quest.B5A725E040A10D3A.quest_subtitle": "Palier 4 · Ice and Fire · 500 PV"
@@ -416,7 +416,7 @@
 		""
 		"Tuez : Dragon de glace adulte (Ice and Fire, 500 PV de base)."
 		"Dans un antre souterrain des terres gelées (stade 4–5 : 300 à 500 PV, morsure jusqu'à 17, souffle) ; un dragon de perchoir, plus jeune (stade 3 : 220 à 250 PV), compte aussi."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
 	]
 	"quest.B2DDDAEC19ECED41.title": "Dragon de foudre adulte"
 	"quest.B2DDDAEC19ECED41.quest_subtitle": "Palier 4 · Ice and Fire · 500 PV"
@@ -426,6 +426,46 @@
 		""
 		"Tuez : Dragon de foudre adulte (Ice and Fire, 500 PV de base)."
 		"Dans un antre souterrain (stade 4–5 : 300 à 500 PV, morsure jusqu'à 17, souffle) ; un dragon de perchoir, plus jeune (stade 3 : 220 à 250 PV), compte aussi."
-		"Débloqué quand au moins 5 boss du palier précédent sont tués."
+		"Débloqué quand au moins 7 boss du palier précédent sont tués."
+	]
+	"quest.67EB077B264C885B.title": "Gantelet du Nether"
+	"quest.67EB077B264C885B.quest_subtitle": "Palier 3 · Bosses of Mass Destruction · 250 PV"
+	"quest.67EB077B264C885B.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Gantelet du Nether (Bosses of Mass Destruction, 250 PV de base)."
+		"Dans une arène enfouie sous les deltas de basalte du Nether. Armure 8, coups de poing explosifs et rayon ; il laisse des débris antiques à sa mort."
+		"Débloqué quand au moins 8 boss du palier précédent sont tués."
+	]
+	"quest.5593B3013ED6BA7C.title": "Liche de la nuit"
+	"quest.5593B3013ED6BA7C.quest_subtitle": "Palier 3 · Bosses of Mass Destruction · 300 PV"
+	"quest.5593B3013ED6BA7C.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Liche de la nuit (Bosses of Mass Destruction, 300 PV de base)."
+		"Dans une tour au bord des rivières gelées. Boules de glace, comètes, fantômes invoqués. Tant qu'elle est en vie et qu'un joueur est près de sa tour, il fait nuit sur toute la Surface."
+		"Débloqué quand au moins 8 boss du palier précédent sont tués."
+	]
+	"quest.6CC1F92A2DF6B1C6.title": "Fleur du vide"
+	"quest.6CC1F92A2DF6B1C6.quest_subtitle": "Palier 3 · Bosses of Mass Destruction · 350 PV"
+	"quest.6CC1F92A2DF6B1C6.quest_desc": [
+		"Palier 3 — Les vrais boss de l'Overworld"
+		"Il faut du diamant, des potions et être à plusieurs."
+		""
+		"Tuez : Fleur du vide (Bosses of Mass Destruction, 350 PV de base)."
+		"Dans une grotte souterraine de la Surface : le pollen des lys du vide montre le chemin. Épines, spores empoisonnées ; elle se soigne si on la laisse."
+		"Débloqué quand au moins 8 boss du palier précédent sont tués."
+	]
+	"quest.18338017813026DE.title": "Obsidilith"
+	"quest.18338017813026DE.quest_subtitle": "Palier 5 · Bosses of Mass Destruction · 300 PV"
+	"quest.18338017813026DE.quest_desc": [
+		"Palier 5 — Fin du jeu (End et abysses)"
+		"Les derniers défis."
+		""
+		"Tuez : Obsidilith (Bosses of Mass Destruction, 300 PV de base)."
+		"Dans une arène des îles extérieures de l'End (après l'Ender Dragon) ; on le réveille en posant des yeux de l'Ender sur son autel. Armure 14 : bien plus solide que ses PV ne le disent."
+		"Débloqué quand au moins 4 boss du palier précédent sont tués."
 	]
 }

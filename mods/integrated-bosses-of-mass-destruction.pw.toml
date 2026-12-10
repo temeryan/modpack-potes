@@ -1,0 +1,13 @@
+name = "Integrated Bosses of Mass Destruction"
+filename = "IBOMD v1.0.0-1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/N5Xy3ON4/versions/AVGpVnI8/IBOMD%20v1.0.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "ce158483a62a6369c5558f7988cd6b8ec11880f17ef1a2b7f3a111556d5ebf124b8fe9ba8e5df1e241322a58c704b498428996686e0eb39b642e1b6fbcb86332"
+
+[update]
+[update.modrinth]
+mod-id = "N5Xy3ON4"
+version = "AVGpVnI8"

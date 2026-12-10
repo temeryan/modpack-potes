@@ -11,7 +11,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gros_boss.snbt"
-hash = "1447247e39751e0157515938f9596abc211f0129d20f0f7d625ad40ab0df6f4a"
+hash = "624a2b1743376f9b8cb4d3fcfa606596c18da8e8e796a22c316e05bd1b6d4d50"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -19,11 +19,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "21057ccf1ce373be70ff85e9080127f7edcd37d500adbb540dd51373768189e0"
+hash = "bdd7dc9576a326acee454feb9b7ed3a86c4e38ec853901d9d492ca456f04de80"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "21057ccf1ce373be70ff85e9080127f7edcd37d500adbb540dd51373768189e0"
+hash = "bdd7dc9576a326acee454feb9b7ed3a86c4e38ec853901d9d492ca456f04de80"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -73,6 +73,11 @@ hash = "85a007eca0020d77b0fe95699bc67b368a8822eb87c5b68c25d8d9d140443c12"
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "ccbb234dc2884ceec2d68f5b376b620fa6a761dba6371f0b64efb073bca9f94b"
 metafile = true
 
 [[files]]
@@ -131,6 +136,11 @@ hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
+file = "mods/bosses-of-mass-destruction-forge.pw.toml"
+hash = "74143850a12b0f9daf3ef2c503e61141319f3715a48a2fde53bc31b3c9719788"
+metafile = true
+
+[[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
@@ -143,6 +153,11 @@ metafile = true
 [[files]]
 file = "mods/cataclysm-spellbooks.pw.toml"
 hash = "f9a374ce592b015a17933e43418539b215fa7c6caa706dfe6ca5495675821648"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "479dab388743fb59d3399d2d87a0a7dc0819a4184b74f734fa9cc1eecdd6f6f6"
 metafile = true
 
 [[files]]
@@ -298,6 +313,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
+metafile = true
+
+[[files]]
+file = "mods/integrated-bosses-of-mass-destruction.pw.toml"
+hash = "070f2052473bafca6ffa33e2ece257f94e27c14d77d472fb2f428bccb2dfa061"
 metafile = true
 
 [[files]]
@@ -1295,6 +1315,10 @@ hash = "3d2d85c9cec17d73e8c7cfcc661bdd919427c2f65eac58bdc45eb0ca99e1df80"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/azurelib/lang/fr_fr.json"
 hash = "d66a49553960397c8df8832114ae3207d917044e6ffde324dfac94aab53fc84e"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/bosses_of_mass_destruction/lang/fr_fr.json"
+hash = "5a55589cb5ec5c4d7f07eadbe32c88bd7ba155443b2f0e34db7cb4a680ac28f9"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/brewinandchewin/lang/fr_fr.json"
