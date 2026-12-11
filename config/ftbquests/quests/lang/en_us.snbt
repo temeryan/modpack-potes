@@ -551,4 +551,20 @@
 		"Le bonus de chance des paliers (×1,3 en Ascension, ×2 en Apogée) multiplie la chance que vous avez déjà : sans aucune source de chance, il ne change rien."
 		"Les coffres de structures ont environ 1 chance sur 3 d'ajouter un objet à affixes, quel que soit le palier : le palier change sa rareté, pas sa fréquence."
 	]
+	"quest.11EBD3E5723415CC.title": "Le Briquet infernal"
+	"quest.11EBD3E5723415CC.quest_subtitle": "La clé du Nether"
+	"quest.11EBD3E5723415CC.quest_desc": [
+		"Le Nether est VERROUILLÉ : aucun feu n'ouvre un portail (briquet d'amadou, boule de feu, lave, foudre…), sauf celui d'un Briquet infernal. Le cadre d'obsidienne reste éteint et un message le dit."
+		""
+		"Recette (sans forme, à la table d'artisanat) : les 3 fragments + 1 briquet d'amadou."
+		"Chaque boss lâche son fragment à CHAQUE mort, au sol, qui que soit le tueur :"
+		"  • Éclat de géode ardente : Crabe d'améthyste, dans son nid d'améthyste sous les grottes luxuriantes (vers Y 0) ; il apparaît aussi parfois dans les grottes luxuriantes."
+		"  • Braise du gladiateur : Kobolédiateur, gardien du temple des sables de Cataclysm (désert)."
+		"  • Givre-cœur du revenant : Aptrgangr, dans la prison gelée et les ruines abandonnées (flèche, temple, village) des plaines enneigées."
+		""
+		"Le briquet a 4 utilisations (chaque feu allumé en coûte 1, comme un briquet d'amadou)."
+		"Un portail ouvert reste ouvert pour TOUT LE MONDE, et le portail de retour créé dans le Nether marche tout seul."
+		"Un portail cassé (explosion de ghast…) doit être rallumé avec un Briquet infernal."
+		"Chaque objet de la quête se coche dès que vous l'avez sur vous (rien n'est pris)."
+	]
 }

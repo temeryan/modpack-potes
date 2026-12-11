@@ -8,7 +8,7 @@ version="${version}"
 displayName="Survie entre potes"
 authors="temeryan"
 displayURL="https://github.com/temeryan/modpack-potes"
-description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Villages : maisons du prêtre (Iron's Spellbooks), du charpentier (Sawmill) et More Villagers aussi dans les villages de Towns and Towers, au plus 1 prêtre et 1 charpentier par village. Quêtes (FTB Quests) : l'infobulle d'une quête dit quels joueurs l'ont déjà validée (la progression reste personnelle). Magie (Iron's Spells) : sort de Sang « Invocation : destrier squelette » (monture morte-vivante, coûte 1 cœur). Apotheosis : le palier du monde suit la dimension (Nether = Ascension, End = Apogée, ailleurs Havre), sans écran de choix. Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
+description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Villages : maisons du prêtre (Iron's Spellbooks), du charpentier (Sawmill) et More Villagers aussi dans les villages de Towns and Towers, au plus 1 prêtre et 1 charpentier par village. Quêtes (FTB Quests) : l'infobulle d'une quête dit quels joueurs l'ont déjà validée (la progression reste personnelle). Magie (Iron's Spells) : sort de Sang « Invocation : destrier squelette » (monture morte-vivante, coûte 1 cœur). Apotheosis : le palier du monde suit la dimension (Nether = Ascension, End = Apogée, ailleurs Havre), sans écran de choix. Briquet infernal : le Nether est verrouillé, seul ce briquet (3 fragments de boss Cataclysm + briquet d'amadou, 4 utilisations) ouvre un portail. JEI : pages d'information (où miner chaque minerai, quel boss lâche quel objet). Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
 # Mixin sur Lootr : chargé seulement si Lootr est installé (sans Lootr, le mod ne fait rien et ne plante pas).
 [[mixins]]
 config="survie_potes.mixins.json"
@@ -58,3 +58,9 @@ type="optional"
 versionRange="*"
 ordering="AFTER"
 side="BOTH"
+[[dependencies.survie_potes]]
+modId="jei"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"

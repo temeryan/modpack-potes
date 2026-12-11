@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "survie_potes:eclat_geode_ardente"
+    },
+    {
+      "item": "survie_potes:braise_gladiateur"
+    },
+    {
+      "item": "survie_potes:givre_coeur_revenant"
+    },
+    {
+      "item": "minecraft:flint_and_steel"
+    }
+  ],
+  "result": {
+    "id": "survie_potes:briquet_infernal",
+    "count": 1
+  }
+}

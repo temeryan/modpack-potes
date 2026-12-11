@@ -26,6 +26,7 @@ public final class Reglages {
     public static final ModConfigSpec.ConfigValue<List<? extends String>> PALIERS_PAR_DIMENSION;
     public static final ModConfigSpec.ConfigValue<String> PALIERS_DEFAUT;
     public static final ModConfigSpec.BooleanValue PALIERS_MESSAGE;
+    public static final ModConfigSpec.BooleanValue VERROU_PORTAIL;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -131,6 +132,14 @@ public final class Reglages {
                           .define("defaut", "haven", o -> o instanceof String s && fr.survie.potes.paliers.Correspondance.PALIERS.contains(s));
         PALIERS_MESSAGE = b.comment("Afficher « Palier du monde : Ascension (3) » au-dessus de la barre d'objets quand le palier change.")
                            .define("message", true);
+        b.pop();
+        b.comment("Briquet infernal (décision du créateur 2026-12-11) : le Nether est verrouillé. Un portail du Nether ne s'ouvre",
+                  "que si le feu est posé par un Briquet infernal (3 fragments de boss Cataclysm + briquet d'amadou, 4 utilisations).",
+                  "Briquet d'amadou, boule de feu, distributeur, propagation du feu, lave, foudre… : le cadre reste éteint.",
+                  "Les portails de retour créés à l'arrivée dans une dimension et les portails déjà ouverts ne sont pas touchés.")
+         .push("briquet_infernal");
+        VERROU_PORTAIL = b.comment("false = portails du Nether comme en vanilla (n'importe quel feu les ouvre).")
+                          .define("verrou_portail", true);
         b.pop();
         SPEC = b.build();
     }

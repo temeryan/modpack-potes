@@ -9,5 +9,16 @@
   "ui.survie_potes.destrier.vie": "%s Health",
   "ui.survie_potes.destrier.vitesse": "%s Blocks/s",
   "ui.survie_potes.destrier.prix_du_sang": "Blood price: 1 heart",
-  "survie_potes.palier.change": "World Tier: %s (%s)"
+  "survie_potes.palier.change": "World Tier: %s (%s)",
+  "item.survie_potes.briquet_infernal": "Infernal Lighter",
+  "item.survie_potes.briquet_infernal.aide": "The only fire that opens a Nether portal",
+  "item.survie_potes.briquet_infernal.usages": "Uses left: %s / %s",
+  "item.survie_potes.eclat_geode_ardente": "Burning Geode Shard",
+  "item.survie_potes.eclat_geode_ardente.origine": "Dropped by the Amethyst Crab (amethyst nest, lush caves)",
+  "item.survie_potes.braise_gladiateur": "Gladiator's Ember",
+  "item.survie_potes.braise_gladiateur.origine": "Dropped by the Kobolediator (Cataclysm desert temple, desert)",
+  "item.survie_potes.givre_coeur_revenant": "Revenant's Frostheart",
+  "item.survie_potes.givre_coeur_revenant.origine": "Dropped by the Aptrgangr (frosted prison, snowy plains)",
+  "item.survie_potes.fragment.usage": "Infernal Lighter fragment",
+  "survie_potes.briquet.refus": "The portal rejects this flame: an Infernal Lighter is needed."
 }

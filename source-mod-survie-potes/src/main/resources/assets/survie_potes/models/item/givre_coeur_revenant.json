@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "survie_potes:item/givre_coeur_revenant"
+  }
+}

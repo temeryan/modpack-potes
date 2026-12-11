@@ -21,6 +21,8 @@ dependencies {
     compileOnly files(project.irons_jar, project.ironslib_jar)
     // Apotheosis (+ Placebo) : seulement pour compiler ; classe des paliers chargée seulement si Apotheosis est là
     compileOnly files(project.apotheosis_jar, project.placebo_jar)
+    // JEI : seulement pour compiler ; notre greffon (pages d'information) n'est chargé que par JEI lui-même
+    compileOnly files(project.jei_jar)
     testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
 }

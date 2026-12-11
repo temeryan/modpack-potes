@@ -9,5 +9,16 @@
   "ui.survie_potes.destrier.vie": "%s PV",
   "ui.survie_potes.destrier.vitesse": "%s blocs/s",
   "ui.survie_potes.destrier.prix_du_sang": "Prix du sang : 1 cœur",
-  "survie_potes.palier.change": "Palier du monde : %s (%s)"
+  "survie_potes.palier.change": "Palier du monde : %s (%s)",
+  "item.survie_potes.briquet_infernal": "Briquet infernal",
+  "item.survie_potes.briquet_infernal.aide": "Le seul feu qui ouvre un portail du Nether",
+  "item.survie_potes.briquet_infernal.usages": "Utilisations restantes : %s / %s",
+  "item.survie_potes.eclat_geode_ardente": "Éclat de géode ardente",
+  "item.survie_potes.eclat_geode_ardente.origine": "Lâché par le Crabe d'améthyste (nid d'améthyste, grottes luxuriantes)",
+  "item.survie_potes.braise_gladiateur": "Braise du gladiateur",
+  "item.survie_potes.braise_gladiateur.origine": "Lâché par le Kobolédiateur (temple des sables de Cataclysm, désert)",
+  "item.survie_potes.givre_coeur_revenant": "Givre-cœur du revenant",
+  "item.survie_potes.givre_coeur_revenant.origine": "Lâché par l'Aptrgangr (prison gelée, plaines enneigées)",
+  "item.survie_potes.fragment.usage": "Fragment du Briquet infernal",
+  "survie_potes.briquet.refus": "Le portail refuse cette flamme : il faut un Briquet infernal."
 }

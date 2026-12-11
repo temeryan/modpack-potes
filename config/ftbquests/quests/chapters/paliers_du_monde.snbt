@@ -53,5 +53,14 @@
 			size: 1.00d
 			tasks: [{ id: "45FE4D4023E5CE2A", type: "checkmark" }]
 		}
+		{
+			icon: { count: 1, id: "survie_potes:briquet_infernal" }
+			id: "11EBD3E5723415CC"
+			x: 0.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{ consume_items: false, id: "75A318A9D9811D35", item: { count: 1, id: "survie_potes:eclat_geode_ardente" }, type: "item" }, { consume_items: false, id: "10DD9703B7F58006", item: { count: 1, id: "survie_potes:braise_gladiateur" }, type: "item" }, { consume_items: false, id: "58A9B62537454701", item: { count: 1, id: "survie_potes:givre_coeur_revenant" }, type: "item" }, { consume_items: false, id: "5CD602DF49EA4EE7", item: { count: 1, id: "survie_potes:briquet_infernal" }, type: "item" }]
+		}
 	]
 }

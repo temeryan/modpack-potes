@@ -1,0 +1,926 @@
+{
+ "fr_fr": {
+  "aquamirae:abyssal_amethyst": [
+   "Lâché par : Mère du labyrinthe (100 %)"
+  ],
+  "aquamirae:frozen_key": [
+   "Lâché par : Fantôme de la capitaine Cornelia (100 %)"
+  ],
+  "aquamirae:music_disc_forsaken_drownage": [
+   "Lâché par : Fantôme de la capitaine Cornelia (10 %)"
+  ],
+  "aquamirae:salvager_helmet": [
+   "Lâché par : Fantôme de la capitaine Cornelia (100 %)"
+  ],
+  "aquamirae:sharp_bones": [
+   "Lâché par : Mère du labyrinthe (100 %)"
+  ],
+  "aquamirae:treasure_pouch": [
+   "Lâché par : Fantôme de la capitaine Cornelia (100 %)"
+  ],
+  "bosses_of_mass_destruction:ancient_anima": [
+   "Lâché par : Liche de la nuit (100 %)"
+  ],
+  "bosses_of_mass_destruction:crystal_fruit": [
+   "Lâché par : Fleur du vide (100 %)"
+  ],
+  "bosses_of_mass_destruction:void_thorn": [
+   "Lâché par : Fleur du vide (100 %)"
+  ],
+  "cataclysm:abyssal_egg": [
+   "Lâché par : Le Léviathan (100 %)"
+  ],
+  "cataclysm:amethyst_crab_meat": [
+   "Lâché par : Crabe d'améthyste (100 %)"
+  ],
+  "cataclysm:amethyst_crab_shell": [
+   "Lâché par : Crabe d'améthyste (100 %)"
+  ],
+  "cataclysm:ancient_metal_block": [
+   "Lâché par :",
+   "• Ancien Vestige (100 %)",
+   "• Très Ancien Vestige (100 %)"
+  ],
+  "cataclysm:ancient_metal_ingot": [
+   "Lâché par :",
+   "• Kobolédiateur (100 %)",
+   "• Wadjet (100 %)"
+  ],
+  "cataclysm:black_steel_ingot": [
+   "Lâché par : Aptrgangr (100 %)"
+  ],
+  "cataclysm:black_steel_nugget": [
+   "Lâché par : Aptrgangr (100 %)"
+  ],
+  "cataclysm:chitin_claw": [
+   "Lâché par : Clawdian (100 %)"
+  ],
+  "cataclysm:coral_chunk": [
+   "Lâché par : Coralssus (100 %)"
+  ],
+  "cataclysm:cursium_ingot": [
+   "Lâché par : Maledictus (100 %)"
+  ],
+  "cataclysm:essence_of_the_storm": [
+   "Lâché par : Scylla (100 %)"
+  ],
+  "cataclysm:gauntlet_of_guard": [
+   "Lâché par : Gardien de l'Ender (100 %)"
+  ],
+  "cataclysm:ignitium_ingot": [
+   "Lâché par : Ignis (100 %)"
+  ],
+  "cataclysm:infernal_forge": [
+   "Lâché par : Monstruosité de netherite (100 %)"
+  ],
+  "cataclysm:kobolediator_skull": [
+   "Lâché par : Kobolédiateur (100 %)"
+  ],
+  "cataclysm:koboleton_bone": [
+   "Lâché par : Kobolédiateur (100 %)"
+  ],
+  "cataclysm:lacrima": [
+   "Lâché par :",
+   "• Clawdian (100 %)",
+   "• Scylla (100 %)"
+  ],
+  "cataclysm:lava_power_cell": [
+   "Lâché par : Monstruosité de netherite (100 %)"
+  ],
+  "cataclysm:monstrous_horn": [
+   "Lâché par : Monstruosité de netherite (100 %)"
+  ],
+  "cataclysm:music_disc_ancient_remnant": [
+   "Lâché par :",
+   "• Très Ancien Vestige (100 %)",
+   "• Ancien Vestige (10 %)"
+  ],
+  "cataclysm:music_disc_ender_guardian": [
+   "Lâché par : Gardien de l'Ender (10 %)"
+  ],
+  "cataclysm:music_disc_ignis": [
+   "Lâché par : Ignis (10 %)"
+  ],
+  "cataclysm:music_disc_maledictus": [
+   "Lâché par : Maledictus (10 %)"
+  ],
+  "cataclysm:music_disc_netherite_monstrosity": [
+   "Lâché par : Monstruosité de netherite (10 %)"
+  ],
+  "cataclysm:music_disc_scylla": [
+   "Lâché par : Scylla (10 %)"
+  ],
+  "cataclysm:music_disc_the_harbinger": [
+   "Lâché par : Le Héraut (10 %)"
+  ],
+  "cataclysm:music_disc_the_leviathan": [
+   "Lâché par : Le Léviathan (10 %)"
+  ],
+  "cataclysm:remnant_skull": [
+   "Lâché par :",
+   "• Ancien Vestige (100 %)",
+   "• Très Ancien Vestige (100 %)"
+  ],
+  "cataclysm:sandstorm_in_a_bottle": [
+   "Lâché par :",
+   "• Ancien Vestige (100 %)",
+   "• Très Ancien Vestige (100 %)"
+  ],
+  "cataclysm:strange_key": [
+   "Lâché par : Aptrgangr (100 %)"
+  ],
+  "cataclysm:tidal_claws": [
+   "Lâché par : Le Léviathan (100 %)"
+  ],
+  "cataclysm:void_core": [
+   "Lâché par : Golem de l'Ender (100 %)"
+  ],
+  "cataclysm:witherite_block": [
+   "Lâché par : Le Héraut (100 %)"
+  ],
+  "cataclysm_spellbooks:desert_spell_book": [
+   "Lâché par : Très Ancien Vestige (100 %)"
+  ],
+  "cataclysm_spellbooks:necklace_of_thoth": [
+   "Lâché par : Très Ancien Vestige (100 %)"
+  ],
+  "create:deepslate_zinc_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −63 à 8, réparti également.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en fer minimum."
+  ],
+  "create:zinc_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 70, réparti également.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en fer minimum."
+  ],
+  "hazennstuff:blade_of_the_legate": [
+   "Lâché par : Aptos : le légat du porte-flamme (50 %)"
+  ],
+  "hazennstuff:chlorophyte_ore": [
+   "Se mine dans :",
+   "• L'Overworld (Jungle, Jungle clairsemée, Jungle de bambous) : Y 0 à 319, réparti également.",
+   "Pioche en netherite minimum. Hazen 'n Stuff : la Pioche spectrale et la Pioche-hache (niveau mithril) marchent aussi."
+  ],
+  "hazennstuff:dreadstone_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −64 à 0, réparti également.",
+   "Pioche en fer minimum."
+  ],
+  "hazennstuff:legionnaire_warlock_axe": [
+   "Lâché par : Aptos : le légat du porte-flamme (25 %)"
+  ],
+  "hazennstuff:solar_core_blackstone_ore": [
+   "Se mine dans :",
+   "• Le Nether : Y 0 à 80, réparti également.",
+   "Pioche en diamant minimum."
+  ],
+  "hazennstuff:solar_core_netherrack_ore": [
+   "Se mine dans :",
+   "• Le Nether : Y 0 à 80, réparti également.",
+   "Pioche en diamant minimum."
+  ],
+  "hazennstuff:stardust": [
+   "Lâché par : Vagabond du vide (100 %)"
+  ],
+  "hazennstuff:starfury": [
+   "Lâché par : Vagabond du vide (2,5 %)"
+  ],
+  "hazennstuff:the_prefects_ring": [
+   "Lâché par : Aegis : le préfet du porte-flamme (50 %)"
+  ],
+  "hazennstuff:the_tribunes_medallion": [
+   "Lâché par : Pyromus : le tribun du porte-flamme (50 %)"
+  ],
+  "hazennstuff:zenalite_end_stone_ore": [
+   "Se mine dans :",
+   "• L'End (4 biomes : Hautes terres de l'End, Petites îles de l'End, Terres moyennes de l'End…) : Y 0 à 80, réparti également.",
+   "Pioches qui marchent : pierre, netherite (réglage bizarre du mod). Hazen 'n Stuff : la Pioche spectrale et la Pioche-hache (niveau mithril) marchent aussi."
+  ],
+  "hazentouvelib:cosmic_rune": [
+   "Lâché par : Vagabond du vide (2,5 %)"
+  ],
+  "iceandfire:deepslate_silver_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −16 à 8, le plus souvent vers 8.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en fer minimum."
+  ],
+  "iceandfire:sapphire_ore": [
+   "Se mine dans :",
+   "• L'Overworld (10 biomes : Bosquet, Océan gelé, Pentes enneigées…) : Y −16 à 112, le plus souvent vers 48.",
+   "Pioche en fer minimum."
+  ],
+  "iceandfire:silver_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 112, le plus souvent vers 48.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en fer minimum."
+  ],
+  "irons_spellbooks:arcane_essence": [
+   "Lâché par :",
+   "• Très Ancien Vestige (100 %)",
+   "• La Recluse (100 %)",
+   "• Apothicaire (100 %)",
+   "• Archévocateur (100 %)",
+   "… et 5 autre(s) boss."
+  ],
+  "irons_spellbooks:betrayer_signet": [
+   "Lâché par : Écho de Tyros, premier porte-flamme (25 %)"
+  ],
+  "irons_spellbooks:blank_rune": [
+   "Lâché par : Très Ancien Vestige (100 %)"
+  ],
+  "irons_spellbooks:blood_staff": [
+   "Lâché par : Le Roi mort (25 %)"
+  ],
+  "irons_spellbooks:cinder_essence": [
+   "Lâché par :",
+   "• Chevalier ancien (100 %)",
+   "• Écho de Tyros, premier porte-flamme (100 %)"
+  ],
+  "irons_spellbooks:common_ink": [
+   "Lâché par :",
+   "• La Recluse (50 %)",
+   "• Apothicaire (50 %)",
+   "• Archévocateur (50 %)",
+   "• Cryomancien (50 %)",
+   "… et 1 autre(s) boss."
+  ],
+  "irons_spellbooks:decrepit_scythe": [
+   "Lâché par : Écho de Tyros, premier porte-flamme (25 %)"
+  ],
+  "irons_spellbooks:deepslate_mithril_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −63 à −38, réparti également.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en netherite minimum."
+  ],
+  "irons_spellbooks:divine_soulshard": [
+   "Lâché par :",
+   "• Très Ancien Vestige (100 %)",
+   "• Écho de Tyros, premier porte-flamme (100 %)"
+  ],
+  "irons_spellbooks:epic_ink": [
+   "Lâché par :",
+   "• La Recluse (14 %)",
+   "• Apothicaire (14 %)",
+   "• Archévocateur (14 %)",
+   "• Cryomancien (14 %)",
+   "… et 1 autre(s) boss."
+  ],
+  "irons_spellbooks:evocation_rune": [
+   "Lâché par : Archévocateur (50 %)"
+  ],
+  "irons_spellbooks:evoker_spell_book": [
+   "Lâché par : Archévocateur (1 %)"
+  ],
+  "irons_spellbooks:icy_fang": [
+   "Lâché par : Araignée de glace (40 %)"
+  ],
+  "irons_spellbooks:mithril_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −63 à −38, réparti également.",
+   "À ces hauteurs, on le trouve presque toujours en version des abîmes.",
+   "Pioche en netherite minimum."
+  ],
+  "irons_spellbooks:necronomicon_spell_book": [
+   "Lâché par : Le Roi mort (25 %)"
+  ],
+  "irons_spellbooks:pyrium_ingot": [
+   "Lâché par :",
+   "• Aegis : le préfet du porte-flamme (100 %)",
+   "• Aptos : le légat du porte-flamme (100 %)",
+   "• Pyromus : le tribun du porte-flamme (100 %)"
+  ],
+  "irons_spellbooks:rare_ink": [
+   "Lâché par :",
+   "• La Recluse (27 %)",
+   "• Apothicaire (27 %)",
+   "• Archévocateur (27 %)",
+   "• Cryomancien (27 %)",
+   "… et 1 autre(s) boss."
+  ],
+  "irons_spellbooks:scroll": [
+   "Lâché par :",
+   "• La Recluse (100 %)",
+   "• Apothicaire (100 %)",
+   "• Archévocateur (100 %)",
+   "• Cryomancien (100 %)",
+   "… et 1 autre(s) boss."
+  ],
+  "irons_spellbooks:uncommon_ink": [
+   "Lâché par :",
+   "• La Recluse (74 %)",
+   "• Apothicaire (74 %)",
+   "• Archévocateur (74 %)",
+   "• Cryomancien (74 %)",
+   "… et 1 autre(s) boss."
+  ],
+  "minecraft:ancient_debris": [
+   "Se mine dans :",
+   "• Le Nether : Y 8 à 247, réparti également.",
+   "• Le Nether : Y 8 à 24, le plus souvent vers 16.",
+   "Pioche en diamant minimum."
+  ],
+  "minecraft:coal_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 136 à 319, réparti également.",
+   "• L'Overworld : Y 0 à 192, le plus souvent vers 96.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "N'importe quelle pioche."
+  ],
+  "minecraft:copper_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 112, le plus souvent vers 48.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en pierre minimum."
+  ],
+  "minecraft:deepslate_coal_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 8, le plus souvent vers 8.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "N'importe quelle pioche."
+  ],
+  "minecraft:deepslate_copper_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −16 à 8, le plus souvent vers 8.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en pierre minimum."
+  ],
+  "minecraft:deepslate_diamond_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −64 à 8, le plus souvent vers −64.",
+   "• L'Overworld : Y −64 à −4, réparti également.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:deepslate_emerald_ore": [
+   "Se mine dans :",
+   "• L'Overworld (10 biomes : Bosquet, Bosquet de cerisiers, Collines graveleuses venteuses…) : Y −16 à 8, le plus souvent vers 8.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:deepslate_gold_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −64 à 8, le plus souvent vers −16.",
+   "• L'Overworld : Y −64 à −48, réparti également ; rare (1 filon tous les ≈ 2 tronçons).",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:deepslate_iron_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −24 à 8, le plus souvent vers 8.",
+   "• L'Overworld : Y −64 à 8, réparti également.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en pierre minimum."
+  ],
+  "minecraft:deepslate_lapis_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −32 à 8, le plus souvent vers 0.",
+   "• L'Overworld : Y −64 à 8, réparti également.",
+   "• L'Overworld (Forêt lumineuse) : Y −64 à 0, réparti également.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en pierre minimum."
+  ],
+  "minecraft:deepslate_redstone_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −64 à 8, réparti également.",
+   "• L'Overworld : Y −64 à −32, le plus souvent vers −64.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:diamond_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 16, le plus souvent vers 0.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:emerald_ore": [
+   "Se mine dans :",
+   "• L'Overworld (10 biomes : Bosquet, Bosquet de cerisiers, Collines graveleuses venteuses…) : Y 0 à 319, le plus souvent vers 232.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:gold_ore": [
+   "Se mine dans :",
+   "• L'Overworld (Badlands, Badlands boisées, Badlands érodées) : Y 32 à 256, réparti également.",
+   "• L'Overworld : Y 0 à 32, le plus souvent vers 0.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:iron_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 80 à 319, le plus souvent vers 232.",
+   "• L'Overworld : Y 0 à 72, réparti également.",
+   "• L'Overworld : Y 0 à 56, le plus souvent vers 16.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en pierre minimum."
+  ],
+  "minecraft:lapis_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 64, réparti également.",
+   "• L'Overworld : Y 0 à 32, le plus souvent vers 0.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en pierre minimum."
+  ],
+  "minecraft:nether_gold_ore": [
+   "Se mine dans :",
+   "• Le Nether : Y 10 à 245, réparti également.",
+   "N'importe quelle pioche."
+  ],
+  "minecraft:nether_quartz_ore": [
+   "Se mine dans :",
+   "• Le Nether : Y 10 à 245, réparti également.",
+   "N'importe quelle pioche."
+  ],
+  "minecraft:netherite_scrap": [
+   "Lâché par : Chevalier ancien (12 %)"
+  ],
+  "minecraft:redstone_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y 0 à 15, réparti également.",
+   "Dans la pierre ; plus bas, dans l'ardoise des abîmes, c'est sa version des abîmes.",
+   "Pioche en fer minimum."
+  ],
+  "minecraft:sculk_catalyst": [
+   "Lâché par : Warden (100 %)"
+  ],
+  "minecraft:wet_sponge": [
+   "Lâché par : Grand gardien (100 %)"
+  ],
+  "survie_potes:braise_gladiateur": [
+   "Lâché par : Kobolédiateur (100 %)"
+  ],
+  "survie_potes:eclat_geode_ardente": [
+   "Lâché par : Crabe d'améthyste (100 %)"
+  ],
+  "survie_potes:givre_coeur_revenant": [
+   "Lâché par : Aptrgangr (100 %)"
+  ]
+ },
+ "en_us": {
+  "aquamirae:abyssal_amethyst": [
+   "Dropped by: Maze Mother (100 %)"
+  ],
+  "aquamirae:frozen_key": [
+   "Dropped by: Ghost of Captain Cornelia (100 %)"
+  ],
+  "aquamirae:music_disc_forsaken_drownage": [
+   "Dropped by: Ghost of Captain Cornelia (10 %)"
+  ],
+  "aquamirae:salvager_helmet": [
+   "Dropped by: Ghost of Captain Cornelia (100 %)"
+  ],
+  "aquamirae:sharp_bones": [
+   "Dropped by: Maze Mother (100 %)"
+  ],
+  "aquamirae:treasure_pouch": [
+   "Dropped by: Ghost of Captain Cornelia (100 %)"
+  ],
+  "bosses_of_mass_destruction:ancient_anima": [
+   "Dropped by: Night Lich (100 %)"
+  ],
+  "bosses_of_mass_destruction:crystal_fruit": [
+   "Dropped by: Void Blossom (100 %)"
+  ],
+  "bosses_of_mass_destruction:void_thorn": [
+   "Dropped by: Void Blossom (100 %)"
+  ],
+  "cataclysm:abyssal_egg": [
+   "Dropped by: The Leviathan (100 %)"
+  ],
+  "cataclysm:amethyst_crab_meat": [
+   "Dropped by: Amethyst Crab (100 %)"
+  ],
+  "cataclysm:amethyst_crab_shell": [
+   "Dropped by: Amethyst Crab (100 %)"
+  ],
+  "cataclysm:ancient_metal_block": [
+   "Dropped by:",
+   "• Ancient Remnant (100 %)",
+   "• Ancient Ancient Remnant (100 %)"
+  ],
+  "cataclysm:ancient_metal_ingot": [
+   "Dropped by:",
+   "• Kobolediator (100 %)",
+   "• Wadjet (100 %)"
+  ],
+  "cataclysm:black_steel_ingot": [
+   "Dropped by: Aptrgangr (100 %)"
+  ],
+  "cataclysm:black_steel_nugget": [
+   "Dropped by: Aptrgangr (100 %)"
+  ],
+  "cataclysm:chitin_claw": [
+   "Dropped by: Clawdian (100 %)"
+  ],
+  "cataclysm:coral_chunk": [
+   "Dropped by: Coralssus (100 %)"
+  ],
+  "cataclysm:cursium_ingot": [
+   "Dropped by: Maledictus (100 %)"
+  ],
+  "cataclysm:essence_of_the_storm": [
+   "Dropped by: Scylla (100 %)"
+  ],
+  "cataclysm:gauntlet_of_guard": [
+   "Dropped by: Ender Guardian (100 %)"
+  ],
+  "cataclysm:ignitium_ingot": [
+   "Dropped by: Ignis (100 %)"
+  ],
+  "cataclysm:infernal_forge": [
+   "Dropped by: Netherite Monstrosity (100 %)"
+  ],
+  "cataclysm:kobolediator_skull": [
+   "Dropped by: Kobolediator (100 %)"
+  ],
+  "cataclysm:koboleton_bone": [
+   "Dropped by: Kobolediator (100 %)"
+  ],
+  "cataclysm:lacrima": [
+   "Dropped by:",
+   "• Clawdian (100 %)",
+   "• Scylla (100 %)"
+  ],
+  "cataclysm:lava_power_cell": [
+   "Dropped by: Netherite Monstrosity (100 %)"
+  ],
+  "cataclysm:monstrous_horn": [
+   "Dropped by: Netherite Monstrosity (100 %)"
+  ],
+  "cataclysm:music_disc_ancient_remnant": [
+   "Dropped by:",
+   "• Ancient Ancient Remnant (100 %)",
+   "• Ancient Remnant (10 %)"
+  ],
+  "cataclysm:music_disc_ender_guardian": [
+   "Dropped by: Ender Guardian (10 %)"
+  ],
+  "cataclysm:music_disc_ignis": [
+   "Dropped by: Ignis (10 %)"
+  ],
+  "cataclysm:music_disc_maledictus": [
+   "Dropped by: Maledictus (10 %)"
+  ],
+  "cataclysm:music_disc_netherite_monstrosity": [
+   "Dropped by: Netherite Monstrosity (10 %)"
+  ],
+  "cataclysm:music_disc_scylla": [
+   "Dropped by: Scylla (10 %)"
+  ],
+  "cataclysm:music_disc_the_harbinger": [
+   "Dropped by: The Harbinger (10 %)"
+  ],
+  "cataclysm:music_disc_the_leviathan": [
+   "Dropped by: The Leviathan (10 %)"
+  ],
+  "cataclysm:remnant_skull": [
+   "Dropped by:",
+   "• Ancient Remnant (100 %)",
+   "• Ancient Ancient Remnant (100 %)"
+  ],
+  "cataclysm:sandstorm_in_a_bottle": [
+   "Dropped by:",
+   "• Ancient Remnant (100 %)",
+   "• Ancient Ancient Remnant (100 %)"
+  ],
+  "cataclysm:strange_key": [
+   "Dropped by: Aptrgangr (100 %)"
+  ],
+  "cataclysm:tidal_claws": [
+   "Dropped by: The Leviathan (100 %)"
+  ],
+  "cataclysm:void_core": [
+   "Dropped by: Ender Golem (100 %)"
+  ],
+  "cataclysm:witherite_block": [
+   "Dropped by: The Harbinger (100 %)"
+  ],
+  "cataclysm_spellbooks:desert_spell_book": [
+   "Dropped by: Ancient Ancient Remnant (100 %)"
+  ],
+  "cataclysm_spellbooks:necklace_of_thoth": [
+   "Dropped by: Ancient Ancient Remnant (100 %)"
+  ],
+  "create:deepslate_zinc_ore": [
+   "Mined in:",
+   "• The Overworld: Y −63 to 8, evenly spread.",
+   "Only inside deepslate (below about Y 8).",
+   "Iron pickaxe or better."
+  ],
+  "create:zinc_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 70, evenly spread.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Iron pickaxe or better."
+  ],
+  "hazennstuff:blade_of_the_legate": [
+   "Dropped by: Aptos: The Legate of the Flamebearer (50 %)"
+  ],
+  "hazennstuff:chlorophyte_ore": [
+   "Mined in:",
+   "• The Overworld (Bamboo Jungle, Jungle, Sparse Jungle): Y 0 to 319, evenly spread.",
+   "Netherite pickaxe or better. Hazen 'n Stuff: the Spectral Pickaxe and Pickaxe Axe (mithril tier) work too."
+  ],
+  "hazennstuff:dreadstone_ore": [
+   "Mined in:",
+   "• The Overworld: Y −64 to 0, evenly spread.",
+   "Iron pickaxe or better."
+  ],
+  "hazennstuff:legionnaire_warlock_axe": [
+   "Dropped by: Aptos: The Legate of the Flamebearer (25 %)"
+  ],
+  "hazennstuff:solar_core_blackstone_ore": [
+   "Mined in:",
+   "• The Nether: Y 0 to 80, evenly spread.",
+   "Diamond pickaxe or better."
+  ],
+  "hazennstuff:solar_core_netherrack_ore": [
+   "Mined in:",
+   "• The Nether: Y 0 to 80, evenly spread.",
+   "Diamond pickaxe or better."
+  ],
+  "hazennstuff:stardust": [
+   "Dropped by: Void Wanderer (100 %)"
+  ],
+  "hazennstuff:starfury": [
+   "Dropped by: Void Wanderer (2.5 %)"
+  ],
+  "hazennstuff:the_prefects_ring": [
+   "Dropped by: Aegis: The Prefect of the Flamebearer (50 %)"
+  ],
+  "hazennstuff:the_tribunes_medallion": [
+   "Dropped by: Pyromus: The Tribune of the Flamebearer (50 %)"
+  ],
+  "hazennstuff:zenalite_end_stone_ore": [
+   "Mined in:",
+   "• The End (4 biomes: End Barrens, End Highlands, End Midlands…): Y 0 to 80, evenly spread.",
+   "Working pickaxes: stone, netherite (odd mod setting). Hazen 'n Stuff: the Spectral Pickaxe and Pickaxe Axe (mithril tier) work too."
+  ],
+  "hazentouvelib:cosmic_rune": [
+   "Dropped by: Void Wanderer (2.5 %)"
+  ],
+  "iceandfire:deepslate_silver_ore": [
+   "Mined in:",
+   "• The Overworld: Y −16 to 8, most often around 8.",
+   "Only inside deepslate (below about Y 8).",
+   "Iron pickaxe or better."
+  ],
+  "iceandfire:sapphire_ore": [
+   "Mined in:",
+   "• The Overworld (10 biomes: Frozen Ocean, Frozen Peaks, Frozen River…): Y −16 to 112, most often around 48.",
+   "Iron pickaxe or better."
+  ],
+  "iceandfire:silver_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 112, most often around 48.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Iron pickaxe or better."
+  ],
+  "irons_spellbooks:arcane_essence": [
+   "Dropped by:",
+   "• Ancient Ancient Remnant (100 %)",
+   "• The Recluse (100 %)",
+   "• Apothecarist (100 %)",
+   "• Archevoker (100 %)",
+   "… and 5 other boss(es)."
+  ],
+  "irons_spellbooks:betrayer_signet": [
+   "Dropped by: Echo of Tyros, First Flamebearer (25 %)"
+  ],
+  "irons_spellbooks:blank_rune": [
+   "Dropped by: Ancient Ancient Remnant (100 %)"
+  ],
+  "irons_spellbooks:blood_staff": [
+   "Dropped by: The Dead King (25 %)"
+  ],
+  "irons_spellbooks:cinder_essence": [
+   "Dropped by:",
+   "• Ancient Knight (100 %)",
+   "• Echo of Tyros, First Flamebearer (100 %)"
+  ],
+  "irons_spellbooks:common_ink": [
+   "Dropped by:",
+   "• The Recluse (50 %)",
+   "• Apothecarist (50 %)",
+   "• Archevoker (50 %)",
+   "• Cryomancer (50 %)",
+   "… and 1 other boss(es)."
+  ],
+  "irons_spellbooks:decrepit_scythe": [
+   "Dropped by: Echo of Tyros, First Flamebearer (25 %)"
+  ],
+  "irons_spellbooks:deepslate_mithril_ore": [
+   "Mined in:",
+   "• The Overworld: Y −63 to −38, evenly spread.",
+   "Only inside deepslate (below about Y 8).",
+   "Netherite pickaxe or better."
+  ],
+  "irons_spellbooks:divine_soulshard": [
+   "Dropped by:",
+   "• Ancient Ancient Remnant (100 %)",
+   "• Echo of Tyros, First Flamebearer (100 %)"
+  ],
+  "irons_spellbooks:epic_ink": [
+   "Dropped by:",
+   "• The Recluse (14 %)",
+   "• Apothecarist (14 %)",
+   "• Archevoker (14 %)",
+   "• Cryomancer (14 %)",
+   "… and 1 other boss(es)."
+  ],
+  "irons_spellbooks:evocation_rune": [
+   "Dropped by: Archevoker (50 %)"
+  ],
+  "irons_spellbooks:evoker_spell_book": [
+   "Dropped by: Archevoker (1 %)"
+  ],
+  "irons_spellbooks:icy_fang": [
+   "Dropped by: Ice Spider (40 %)"
+  ],
+  "irons_spellbooks:mithril_ore": [
+   "Mined in:",
+   "• The Overworld: Y −63 to −38, evenly spread.",
+   "At these heights it is almost always the deepslate variant.",
+   "Netherite pickaxe or better."
+  ],
+  "irons_spellbooks:necronomicon_spell_book": [
+   "Dropped by: The Dead King (25 %)"
+  ],
+  "irons_spellbooks:pyrium_ingot": [
+   "Dropped by:",
+   "• Aegis: The Prefect of the Flamebearer (100 %)",
+   "• Aptos: The Legate of the Flamebearer (100 %)",
+   "• Pyromus: The Tribune of the Flamebearer (100 %)"
+  ],
+  "irons_spellbooks:rare_ink": [
+   "Dropped by:",
+   "• The Recluse (27 %)",
+   "• Apothecarist (27 %)",
+   "• Archevoker (27 %)",
+   "• Cryomancer (27 %)",
+   "… and 1 other boss(es)."
+  ],
+  "irons_spellbooks:scroll": [
+   "Dropped by:",
+   "• The Recluse (100 %)",
+   "• Apothecarist (100 %)",
+   "• Archevoker (100 %)",
+   "• Cryomancer (100 %)",
+   "… and 1 other boss(es)."
+  ],
+  "irons_spellbooks:uncommon_ink": [
+   "Dropped by:",
+   "• The Recluse (74 %)",
+   "• Apothecarist (74 %)",
+   "• Archevoker (74 %)",
+   "• Cryomancer (74 %)",
+   "… and 1 other boss(es)."
+  ],
+  "minecraft:ancient_debris": [
+   "Mined in:",
+   "• The Nether: Y 8 to 247, evenly spread.",
+   "• The Nether: Y 8 to 24, most often around 16.",
+   "Diamond pickaxe or better."
+  ],
+  "minecraft:coal_ore": [
+   "Mined in:",
+   "• The Overworld: Y 136 to 319, evenly spread.",
+   "• The Overworld: Y 0 to 192, most often around 96.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Any pickaxe."
+  ],
+  "minecraft:copper_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 112, most often around 48.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Stone pickaxe or better."
+  ],
+  "minecraft:deepslate_coal_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 8, most often around 8.",
+   "Only inside deepslate (below about Y 8).",
+   "Any pickaxe."
+  ],
+  "minecraft:deepslate_copper_ore": [
+   "Mined in:",
+   "• The Overworld: Y −16 to 8, most often around 8.",
+   "Only inside deepslate (below about Y 8).",
+   "Stone pickaxe or better."
+  ],
+  "minecraft:deepslate_diamond_ore": [
+   "Mined in:",
+   "• The Overworld: Y −64 to 8, most often around −64.",
+   "• The Overworld: Y −64 to −4, evenly spread.",
+   "Only inside deepslate (below about Y 8).",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:deepslate_emerald_ore": [
+   "Mined in:",
+   "• The Overworld (10 biomes: Cherry Grove, Frozen Peaks, Grove…): Y −16 to 8, most often around 8.",
+   "Only inside deepslate (below about Y 8).",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:deepslate_gold_ore": [
+   "Mined in:",
+   "• The Overworld: Y −64 to 8, most often around −16.",
+   "• The Overworld: Y −64 to −48, evenly spread; rare (1 vein every ≈ 2 chunks).",
+   "Only inside deepslate (below about Y 8).",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:deepslate_iron_ore": [
+   "Mined in:",
+   "• The Overworld: Y −24 to 8, most often around 8.",
+   "• The Overworld: Y −64 to 8, evenly spread.",
+   "Only inside deepslate (below about Y 8).",
+   "Stone pickaxe or better."
+  ],
+  "minecraft:deepslate_lapis_ore": [
+   "Mined in:",
+   "• The Overworld: Y −32 to 8, most often around 0.",
+   "• The Overworld: Y −64 to 8, evenly spread.",
+   "• The Overworld (Glimmering Weald): Y −64 to 0, evenly spread.",
+   "Only inside deepslate (below about Y 8).",
+   "Stone pickaxe or better."
+  ],
+  "minecraft:deepslate_redstone_ore": [
+   "Mined in:",
+   "• The Overworld: Y −64 to 8, evenly spread.",
+   "• The Overworld: Y −64 to −32, most often around −64.",
+   "Only inside deepslate (below about Y 8).",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:diamond_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 16, most often around 0.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:emerald_ore": [
+   "Mined in:",
+   "• The Overworld (10 biomes: Cherry Grove, Frozen Peaks, Grove…): Y 0 to 319, most often around 232.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:gold_ore": [
+   "Mined in:",
+   "• The Overworld (Badlands, Eroded Badlands, Wooded Badlands): Y 32 to 256, evenly spread.",
+   "• The Overworld: Y 0 to 32, most often around 0.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:iron_ore": [
+   "Mined in:",
+   "• The Overworld: Y 80 to 319, most often around 232.",
+   "• The Overworld: Y 0 to 72, evenly spread.",
+   "• The Overworld: Y 0 to 56, most often around 16.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Stone pickaxe or better."
+  ],
+  "minecraft:lapis_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 64, evenly spread.",
+   "• The Overworld: Y 0 to 32, most often around 0.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Stone pickaxe or better."
+  ],
+  "minecraft:nether_gold_ore": [
+   "Mined in:",
+   "• The Nether: Y 10 to 245, evenly spread.",
+   "Any pickaxe."
+  ],
+  "minecraft:nether_quartz_ore": [
+   "Mined in:",
+   "• The Nether: Y 10 to 245, evenly spread.",
+   "Any pickaxe."
+  ],
+  "minecraft:netherite_scrap": [
+   "Dropped by: Ancient Knight (12 %)"
+  ],
+  "minecraft:redstone_ore": [
+   "Mined in:",
+   "• The Overworld: Y 0 to 15, evenly spread.",
+   "In stone; lower down, inside deepslate, you find its deepslate variant.",
+   "Iron pickaxe or better."
+  ],
+  "minecraft:sculk_catalyst": [
+   "Dropped by: Warden (100 %)"
+  ],
+  "minecraft:wet_sponge": [
+   "Dropped by: Elder Guardian (100 %)"
+  ],
+  "survie_potes:braise_gladiateur": [
+   "Dropped by: Kobolediator (100 %)"
+  ],
+  "survie_potes:eclat_geode_ardente": [
+   "Dropped by: Amethyst Crab (100 %)"
+  ],
+  "survie_potes:givre_coeur_revenant": [
+   "Dropped by: Aptrgangr (100 %)"
+  ]
+ }
+}
