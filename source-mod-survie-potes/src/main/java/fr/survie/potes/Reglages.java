@@ -22,6 +22,10 @@ public final class Reglages {
     public static final ModConfigSpec.IntValue MV_MAX_MEME;
     public static final ModConfigSpec.BooleanValue INVOCATIONS_LOYALES;
     public static final ModConfigSpec.BooleanValue QUETES_QUI_A_VALIDE;
+    public static final ModConfigSpec.BooleanValue PALIERS_ACTIVER;
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> PALIERS_PAR_DIMENSION;
+    public static final ModConfigSpec.ConfigValue<String> PALIERS_DEFAUT;
+    public static final ModConfigSpec.BooleanValue PALIERS_MESSAGE;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -111,6 +115,22 @@ public final class Reglages {
                   "mais en survolant une quête on voit qui l'a déjà validée (« Validée par : … », tous les joueurs du serveur).").push("quetes");
         QUETES_QUI_A_VALIDE = b.comment("false = ne rien afficher (pris en compte en jeu en moins de 5 s).")
                                .define("afficher_qui_a_valide", true);
+        b.pop();
+        b.comment("Palier du monde d'Apotheosis selon la DIMENSION où se trouve le joueur (décision du créateur 2026-12-11).",
+                  "Le palier est remis automatiquement à l'arrivée, à la connexion, à la réapparition, et vérifié toutes les 2 s",
+                  "(un joueur ne peut pas le changer lui-même : l'écran de choix d'Apotheosis est retiré côté joueur).",
+                  "Paliers : haven (Havre, 1), frontier (Frontière, 2), ascent (Ascension, 3), summit (Sommet, 4), pinnacle (Apogée, 5).")
+         .push("paliers_apotheosis");
+        PALIERS_ACTIVER = b.comment("false = ne plus toucher au palier (il reste celui que le joueur a à ce moment-là).")
+                           .define("activer", true);
+        PALIERS_PAR_DIMENSION = b.comment("\"dimension=palier\", ex. \"minecraft:the_nether=ascent\". Une dimension absente de la liste = palier par défaut.")
+                                 .defineListAllowEmpty("par_dimension", List.of("minecraft:the_nether=ascent", "minecraft:the_end=pinnacle"),
+                                                       () -> "minecraft:the_nether=ascent",
+                                                       o -> o instanceof String s && fr.survie.potes.paliers.Correspondance.entreeValide(s));
+        PALIERS_DEFAUT = b.comment("Palier de toutes les autres dimensions (Surface, Aether, Twilight…).")
+                          .define("defaut", "haven", o -> o instanceof String s && fr.survie.potes.paliers.Correspondance.PALIERS.contains(s));
+        PALIERS_MESSAGE = b.comment("Afficher « Palier du monde : Ascension (3) » au-dessus de la barre d'objets quand le palier change.")
+                           .define("message", true);
         b.pop();
         SPEC = b.build();
     }

@@ -23,7 +23,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette ». */
+/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette », palier du monde Apotheosis selon la dimension. */
 @Mod(SurviePotes.MODID)
 public final class SurviePotes {
     public static final String MODID = "survie_potes";
@@ -37,6 +37,11 @@ public final class SurviePotes {
             NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.FeuillagesUneFois::tick);
             NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.QuetesClient::deconnexion);
             if (ModList.get().isLoaded("ftbquests")) bus.addListener(SurviePotes::verifierInfobulleQuetes);
+            if (ModList.get().isLoaded("apotheosis")) {
+                // palier imposé par le serveur : pas d'écran de choix du palier (Ctrl+T) ni de tutoriel
+                NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.PaliersClient::ouverture);
+                NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.PaliersClient::tick);
+            }
         }
         NeoForge.EVENT_BUS.addListener(SurviePotes::commandes);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaisonsVillages::injecter);
@@ -48,6 +53,8 @@ public final class SurviePotes {
         else LOG.info("Survie entre potes : « qui a validé » inactif (FTB Quests absent)");
         if (ModList.get().isLoaded("irons_spellbooks")) fr.survie.potes.magie.MagieIrons.brancher(bus);
         else LOG.info("Survie entre potes : sort « destrier squelette » inactif (Iron's Spells absent)");
+        if (ModList.get().isLoaded("apotheosis")) fr.survie.potes.paliers.PaliersApotheosis.brancher();
+        else LOG.info("Survie entre potes : palier du monde selon la dimension inactif (Apotheosis absent)");
         if (ModList.get().isLoaded("lootr")) verifierBranchement();
         else LOG.info("Survie entre potes : butin partagé inactif (Lootr absent)");
     }
@@ -111,6 +118,7 @@ public final class SurviePotes {
         LiteralArgumentBuilder<CommandSourceStack> racine = Commands.literal(MODID).requires(s -> s.hasPermission(2))
                 .then(butin).then(Recensement.commande());
         if (ModList.get().isLoaded("ftbquests")) racine.then(fr.survie.potes.quetes.ftb.QuetesFtb.commande());
+        if (ModList.get().isLoaded("apotheosis")) racine.then(fr.survie.potes.paliers.PaliersApotheosis.commande());
         e.getDispatcher().register(racine);
     }
 

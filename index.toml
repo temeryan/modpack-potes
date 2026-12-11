@@ -14,16 +14,20 @@ file = "config/ftbquests/quests/chapters/gros_boss.snbt"
 hash = "7eb9d603edad0fb387ca2f36086cf2c16a6778d5ad3923e31ac6d3fff9ad193f"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/paliers_du_monde.snbt"
+hash = "981b54e4d92a319d30c25c4a0504a705d7a43c7be0c53adecd6ed08d5f497c6c"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d327459a61a8399b1684220a4a45a5e1648ba9057a41ce8cf5cf4056415f2e5e"
+hash = "87ae2168d52782c84d3a804417ee205e25efc706b64aa2c50d2dcc646193b20c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "d327459a61a8399b1684220a4a45a5e1648ba9057a41ce8cf5cf4056415f2e5e"
+hash = "87ae2168d52782c84d3a804417ee205e25efc706b64aa2c50d2dcc646193b20c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -562,7 +566,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "877244f5f010c42beb9ff9afa5ae7e22e3869f86f4776da9718b57e7548fd3b8"
+hash = "db3e5905084ae821ca99d494791380169c1aef76f66c92f6db71813dc1f87184"
 metafile = true
 
 [[files]]
@@ -692,6 +696,22 @@ hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/recipe/gateways/tiered/summit.json"
 hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/tier_augments/ascent/max_eterna.json"
+hash = "5feb2b3af1f4472de71cd9aacc41532f5b1b2d664481ba3d9089a53e9175dee2"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/tier_augments/frontier/max_eterna.json"
+hash = "4b4236f270c139050a5c0b522ad7ee66b0e804e9acb2cbcc61dd3abe0ae247ab"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/tier_augments/haven/max_eterna.json"
+hash = "380618953005ed2d8c0c38f64db89aaa12ecf1830effef2ad526f8dafaf2fbd7"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/tier_augments/summit/max_eterna.json"
+hash = "38e03245e8b8f67b318e245238ad8bd06ccfd2734440cfae66577fe09c77b3d4"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/botanypots/recipe/farmers_spell/crop/amethyst_beetroot_seeds.json"

@@ -8,5 +8,6 @@
   "entity.survie_potes.summoned_skeleton_horse": "Skeleton Steed",
   "ui.survie_potes.destrier.vie": "%s Health",
   "ui.survie_potes.destrier.vitesse": "%s Blocks/s",
-  "ui.survie_potes.destrier.prix_du_sang": "Blood price: 1 heart"
+  "ui.survie_potes.destrier.prix_du_sang": "Blood price: 1 heart",
+  "survie_potes.palier.change": "World Tier: %s (%s)"
 }

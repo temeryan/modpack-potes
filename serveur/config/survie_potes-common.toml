@@ -78,3 +78,17 @@
 [quetes]
 	#false = ne rien afficher (pris en compte en jeu en moins de 5 s).
 	afficher_qui_a_valide = true
+
+#Palier du monde d'Apotheosis selon la DIMENSION où se trouve le joueur (décision du créateur 2026-12-11).
+#Le palier est remis automatiquement à l'arrivée, à la connexion, à la réapparition, et vérifié toutes les 2 s
+#(un joueur ne peut pas le changer lui-même : l'écran de choix d'Apotheosis est retiré côté joueur).
+#Paliers : haven (Havre, 1), frontier (Frontière, 2), ascent (Ascension, 3), summit (Sommet, 4), pinnacle (Apogée, 5).
+[paliers_apotheosis]
+	#false = ne plus toucher au palier (il reste celui que le joueur a à ce moment-là).
+	activer = true
+	#"dimension=palier", ex. "minecraft:the_nether=ascent". Une dimension absente de la liste = palier par défaut.
+	par_dimension = ["minecraft:the_nether=ascent", "minecraft:the_end=pinnacle"]
+	#Palier de toutes les autres dimensions (Surface, Aether, Twilight…).
+	defaut = "haven"
+	#Afficher « Palier du monde : Ascension (3) » au-dessus de la barre d'objets quand le palier change.
+	message = true

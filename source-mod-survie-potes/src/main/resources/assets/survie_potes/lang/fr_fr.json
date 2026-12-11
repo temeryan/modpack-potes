@@ -8,5 +8,6 @@
   "entity.survie_potes.summoned_skeleton_horse": "Destrier squelette",
   "ui.survie_potes.destrier.vie": "%s PV",
   "ui.survie_potes.destrier.vitesse": "%s blocs/s",
-  "ui.survie_potes.destrier.prix_du_sang": "Prix du sang : 1 cœur"
+  "ui.survie_potes.destrier.prix_du_sang": "Prix du sang : 1 cœur",
+  "survie_potes.palier.change": "Palier du monde : %s (%s)"
 }

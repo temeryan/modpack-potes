@@ -1,0 +1,57 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "paliers_du_monde"
+	group: ""
+	icon: { count: 1, id: "apotheosis:sigil_of_supremacy" }
+	id: "3308B856C873AE96"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { count: 1, id: "minecraft:enchanting_table" }
+			id: "1B7B2682E6467F93"
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.25d
+			tasks: [{ id: "1BC19B79FD3478E7", type: "checkmark" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:grass_block" }
+			id: "4DA09E388F8F0816"
+			x: -2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.00d
+			tasks: [{ id: "1BA88445ADE35D11", type: "checkmark" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:netherrack" }
+			id: "1C241538C1FE3A8A"
+			x: 0.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.20d
+			tasks: [{ id: "0E221B6E2BEFBCA7", type: "checkmark" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:end_stone" }
+			id: "65D3AD8BEDB4262F"
+			x: 2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.40d
+			tasks: [{ id: "20784C4C263B3295", type: "checkmark" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:rabbit_foot" }
+			id: "5A854EDCBE3BAF80"
+			x: 0.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.00d
+			tasks: [{ id: "45FE4D4023E5CE2A", type: "checkmark" }]
+		}
+	]
+}
