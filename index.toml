@@ -31,7 +31,7 @@ hash = "0f338c822ebc6cad040079c0959987c141e8847b73cb6f75b4c2e8044c8e7be0"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "37eb06d1bf9395dc691505ecef76287454b218bf94b7938f3ee2a1a3f949c1aa"
+hash = "5184a487f79ebda4802b8fba93135ced9166b742dec709e9f4166c2eb3860cd7"
 
 [[files]]
 file = "config/iris.properties"
