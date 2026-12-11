@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "survie_potes:summoned_skeleton_horse", "required": false }
+  ]
+}

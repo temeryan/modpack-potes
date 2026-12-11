@@ -1,0 +1,48 @@
+package fr.survie.potes.magie;
+
+import fr.survie.potes.SurviePotes;
+import io.redspace.ironsspellbooks.api.registry.SpellRegistry;
+import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.loading.FMLEnvironment;
+import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+import java.util.function.Supplier;
+
+/**
+ * Nos sorts pour Iron's Spells 'n Spellbooks. Classe touchée SEULEMENT si Iron's est installé (ModList.isLoaded) :
+ * sans Iron's, rien n'est enregistré (ni sort, ni créature) et aucune classe d'Iron's n'est chargée.
+ */
+public final class MagieIrons {
+    private static final DeferredRegister<AbstractSpell> SORTS = DeferredRegister.create(SpellRegistry.SPELL_REGISTRY_KEY, SurviePotes.MODID);
+    private static final DeferredRegister<EntityType<?>> CREATURES = DeferredRegister.create(Registries.ENTITY_TYPE, SurviePotes.MODID);
+
+    public static final Supplier<AbstractSpell> SORT_DESTRIER_SQUELETTE = SORTS.register("summon_skeleton_horse", SortDestrierSquelette::new);
+    public static final DeferredHolder<EntityType<?>, EntityType<DestrierSquelette>> DESTRIER_SQUELETTE = CREATURES.register(
+            "summoned_skeleton_horse",
+            () -> EntityType.Builder.<DestrierSquelette>of(DestrierSquelette::new, MobCategory.CREATURE)
+                    .sized(1.3964844F, 1.6F)   // taille du cheval squelette vanilla
+                    .eyeHeight(1.52F)
+                    .passengerAttachments(1.31875F)
+                    .clientTrackingRange(10)
+                    .build("survie_potes:summoned_skeleton_horse"));
+
+    private MagieIrons() {}
+
+    public static void brancher(IEventBus bus) {
+        SORTS.register(bus);
+        CREATURES.register(bus);
+        bus.addListener(MagieIrons::attributs);
+        if (FMLEnvironment.dist.isClient()) bus.addListener(fr.survie.potes.magie.client.RenduDestrier::enregistrer);
+        SurviePotes.LOG.info("Survie entre potes : sort « Invocation : destrier squelette » ajouté à Iron's Spells");
+    }
+
+    private static void attributs(EntityAttributeCreationEvent e) {
+        e.put(DESTRIER_SQUELETTE.get(), DestrierSquelette.attributs().build());
+    }
+}

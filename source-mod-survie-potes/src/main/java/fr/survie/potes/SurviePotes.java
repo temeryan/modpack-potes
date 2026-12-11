@@ -23,7 +23,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes. */
+/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette ». */
 @Mod(SurviePotes.MODID)
 public final class SurviePotes {
     public static final String MODID = "survie_potes";
@@ -46,6 +46,8 @@ public final class SurviePotes {
         bus.addListener(QuiAValide::enregistrer);
         if (ModList.get().isLoaded("ftbquests")) fr.survie.potes.quetes.ftb.QuetesFtb.brancher();
         else LOG.info("Survie entre potes : « qui a validé » inactif (FTB Quests absent)");
+        if (ModList.get().isLoaded("irons_spellbooks")) fr.survie.potes.magie.MagieIrons.brancher(bus);
+        else LOG.info("Survie entre potes : sort « destrier squelette » inactif (Iron's Spells absent)");
         if (ModList.get().isLoaded("lootr")) verifierBranchement();
         else LOG.info("Survie entre potes : butin partagé inactif (Lootr absent)");
     }

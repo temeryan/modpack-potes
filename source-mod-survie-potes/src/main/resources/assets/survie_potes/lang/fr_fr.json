@@ -2,5 +2,11 @@
   "survie_potes.butin_partage.message.un": "Butin partagé : ce coffre a déjà été pillé par %s joueur ; vous recevez %s %% des objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes).",
   "survie_potes.butin_partage.message.plusieurs": "Butin partagé : ce coffre a déjà été pillé par %s joueurs ; vous recevez %s %% des objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes).",
   "survie_potes.quetes.validee_par": "Validée par : %s",
-  "survie_potes.quetes.personne": "Personne ne l'a encore validée"
+  "survie_potes.quetes.personne": "Personne ne l'a encore validée",
+  "spell.survie_potes.summon_skeleton_horse": "Invocation : destrier squelette",
+  "spell.survie_potes.summon_skeleton_horse.guide": "Payez un prix du sang d'un cœur pour relever un destrier squelette qui vous suit et ne se laisse monter que par vous. Mort-vivant, il respire sous l'eau ; les soins le blessent et les dégâts instantanés le soignent. Sa vitesse, sa vie et sa hauteur de saut augmentent avec la puissance des sorts. Relancez le sort pour le renvoyer.",
+  "entity.survie_potes.summoned_skeleton_horse": "Destrier squelette",
+  "ui.survie_potes.destrier.vie": "%s PV",
+  "ui.survie_potes.destrier.vitesse": "%s blocs/s",
+  "ui.survie_potes.destrier.prix_du_sang": "Prix du sang : 1 cœur"
 }

@@ -2,5 +2,11 @@
   "survie_potes.butin_partage.message.un": "Shared loot: this container was already looted by %s player, you get %s%% of the valuables (ores, ingots, gems, arcane essence, affixed items).",
   "survie_potes.butin_partage.message.plusieurs": "Shared loot: this container was already looted by %s players, you get %s%% of the valuables (ores, ingots, gems, arcane essence, affixed items).",
   "survie_potes.quetes.validee_par": "Completed by: %s",
-  "survie_potes.quetes.personne": "Nobody has completed it yet"
+  "survie_potes.quetes.personne": "Nobody has completed it yet",
+  "spell.survie_potes.summon_skeleton_horse": "Summon Skeleton Steed",
+  "spell.survie_potes.summon_skeleton_horse.guide": "Pay a blood price of one heart to raise a skeleton steed that follows you and lets only you ride it. Undead, it breathes underwater; healing hurts it and harming heals it. Its speed, health and jump height scale with spell power. Cast again to dismiss it.",
+  "entity.survie_potes.summoned_skeleton_horse": "Skeleton Steed",
+  "ui.survie_potes.destrier.vie": "%s Health",
+  "ui.survie_potes.destrier.vitesse": "%s Blocks/s",
+  "ui.survie_potes.destrier.prix_du_sang": "Blood price: 1 heart"
 }
