@@ -326,6 +326,11 @@ hash = "5e5cabf260fff97d47049a3d4c16900d69b36955c7d0ee126392385f667e14a5"
 metafile = true
 
 [[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
@@ -361,6 +366,11 @@ hash = "a3d803079f7cba47f9d6bf728198f2c335a13938ef50bbdaa3f7ae2457bef58d"
 metafile = true
 
 [[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "0a14dcab50469a24c6447da0c5aa518615de043590be6fd213e9cb33d5dd95e9"
+metafile = true
+
+[[files]]
 file = "mods/l_enders-cataclysm-delight.pw.toml"
 hash = "cbeeca4c51745ea29bc906e6ced2077ab4600fcd9febe041987d284a3cc64589"
 metafile = true
@@ -368,6 +378,11 @@ metafile = true
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
 hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
 metafile = true
 
 [[files]]
@@ -1729,6 +1744,10 @@ file = "resourcepacks/survie_potes_traductions/assets/integrated_stronghold/lang
 hash = "69830ad906f557daad4df10bdae7de259fab618ac0a8c6e4a02509d9760f22e5"
 
 [[files]]
+file = "resourcepacks/survie_potes_traductions/assets/inventoryprofilesnext/lang/fr_fr.json"
+hash = "b160f43ae65b6f6bf8ce37f37954e7fcb83a75594ad2fbec29d558feba4320d3"
+
+[[files]]
 file = "resourcepacks/survie_potes_traductions/assets/iris/lang/fr_fr.json"
 hash = "dce5f956b483a47eb52c18645339c5593e334a021c6e7df2c0ed10784b6dfcc9"
 
@@ -1799,6 +1818,10 @@ hash = "8a4bd0e7ab651f2b285ee48565e9ba9ff2e164a9f72ddfa40073280b64d6c20a"
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/lendersdelight/lang/fr_fr.json"
 hash = "30eb08dbbbd1f988e0bb415e574c6b1e57a870035c30ed517ee28963a276a6cf"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/libipn/lang/fr_fr.json"
+hash = "f44e233ffbc3b1472db34437917519798b3d9d688abeaa4a23edb702b9712923"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/lootr/lang/fr_fr.json"
