@@ -23,7 +23,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette », palier du monde Apotheosis selon la dimension, Briquet infernal (verrou du Nether), pages d'information JEI. */
+/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette », palier du monde Apotheosis selon la dimension, Briquet infernal (verrou du Nether), pages d'information JEI, zénalite minable seulement avec les Forges de Cataclysm. */
 @Mod(SurviePotes.MODID)
 public final class SurviePotes {
     public static final String MODID = "survie_potes";
@@ -51,6 +51,8 @@ public final class SurviePotes {
         bus.addListener(QuiAValide::enregistrer);
         fr.survie.potes.briquet.ObjetsBriquet.brancher(bus);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.briquet.VerrouPortail::portail);
+        NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::recolte);
+        NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::vitesse);
         if (ModList.get().isLoaded("ftbquests")) fr.survie.potes.quetes.ftb.QuetesFtb.brancher();
         else LOG.info("Survie entre potes : « qui a validé » inactif (FTB Quests absent)");
         if (ModList.get().isLoaded("irons_spellbooks")) fr.survie.potes.magie.MagieIrons.brancher(bus);
@@ -118,7 +120,8 @@ public final class SurviePotes {
                 .then(Commands.literal("cibles").executes(c -> cibles(c.getSource())));
         if (ModList.get().isLoaded("lootr")) butin.then(fr.survie.potes.butin.lootr.LootrEssai.commande());
         LiteralArgumentBuilder<CommandSourceStack> racine = Commands.literal(MODID).requires(s -> s.hasPermission(2))
-                .then(butin).then(Recensement.commande()).then(fr.survie.potes.briquet.VerrouPortail.commande());
+                .then(butin).then(Recensement.commande()).then(fr.survie.potes.briquet.VerrouPortail.commande())
+                .then(fr.survie.potes.zenalite.PiochesZenalite.commande());
         if (ModList.get().isLoaded("ftbquests")) racine.then(fr.survie.potes.quetes.ftb.QuetesFtb.commande());
         if (ModList.get().isLoaded("apotheosis")) racine.then(fr.survie.potes.paliers.PaliersApotheosis.commande());
         e.getDispatcher().register(racine);

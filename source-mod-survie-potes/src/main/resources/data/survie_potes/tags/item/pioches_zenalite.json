@@ -1,0 +1,6 @@
+{
+  "values": [
+    {"id": "cataclysm:infernal_forge", "required": false},
+    {"id": "cataclysm:void_forge", "required": false}
+  ]
+}

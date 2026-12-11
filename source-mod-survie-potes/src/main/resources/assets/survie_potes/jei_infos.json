@@ -71,7 +71,8 @@
    "Lâché par : Ignis (100 %)"
   ],
   "cataclysm:infernal_forge": [
-   "Lâché par : Monstruosité de netherite (100 %)"
+   "Lâché par : Monstruosité de netherite (100 %)",
+   "Seules pioches capables de miner la zénalite."
   ],
   "cataclysm:kobolediator_skull": [
    "Lâché par : Kobolédiateur (100 %)"
@@ -135,6 +136,9 @@
   "cataclysm:void_core": [
    "Lâché par : Golem de l'Ender (100 %)"
   ],
+  "cataclysm:void_forge": [
+   "Seules pioches capables de miner la zénalite."
+  ],
   "cataclysm:witherite_block": [
    "Lâché par : Le Héraut (100 %)"
   ],
@@ -194,10 +198,29 @@
   "hazennstuff:the_tribunes_medallion": [
    "Lâché par : Pyromus : le tribun du porte-flamme (50 %)"
   ],
+  "hazennstuff:zenalite_abysslate_ore": [
+   "Se mine dans :",
+   "• L'Overworld (Minerai de zénalite des abîmes, Minerai de zénalite) : Y −64 à −32, réparti également.",
+   "Cette version ne se génère pas dans les nouveaux tronçons.",
+   "Seulement avec la Forge infernale ou la Forge du Néant."
+  ],
+  "hazennstuff:zenalite_deepslate_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −64 à −32, réparti également.",
+   "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
+   "Seulement avec la Forge infernale ou la Forge du Néant."
+  ],
   "hazennstuff:zenalite_end_stone_ore": [
    "Se mine dans :",
-   "• L'End (4 biomes : Hautes terres de l'End, Petites îles de l'End, Terres moyennes de l'End…) : Y 0 à 80, réparti également.",
-   "Pioche en diamant minimum. Hazen 'n Stuff : la Pioche spectrale et la Pioche-hache (niveau mithril) marchent aussi."
+   "• L'Overworld (Minerai de zénalite des abîmes, Minerai de zénalite) : Y −64 à −32, réparti également.",
+   "Cette version ne se génère pas dans les nouveaux tronçons.",
+   "Seulement avec la Forge infernale ou la Forge du Néant."
+  ],
+  "hazennstuff:zenalite_stone_ore": [
+   "Se mine dans :",
+   "• L'Overworld : Y −64 à −32, réparti également.",
+   "À ces hauteurs, on le trouve presque toujours en version des abîmes.",
+   "Seulement avec la Forge infernale ou la Forge du Néant."
   ],
   "hazentouvelib:cosmic_rune": [
    "Lâché par : Vagabond du vide (2,5 %)"
@@ -533,7 +556,8 @@
    "Dropped by: Ignis (100 %)"
   ],
   "cataclysm:infernal_forge": [
-   "Dropped by: Netherite Monstrosity (100 %)"
+   "Dropped by: Netherite Monstrosity (100 %)",
+   "The only pickaxes able to mine zenalite."
   ],
   "cataclysm:kobolediator_skull": [
    "Dropped by: Kobolediator (100 %)"
@@ -597,6 +621,9 @@
   "cataclysm:void_core": [
    "Dropped by: Ender Golem (100 %)"
   ],
+  "cataclysm:void_forge": [
+   "The only pickaxes able to mine zenalite."
+  ],
   "cataclysm:witherite_block": [
    "Dropped by: The Harbinger (100 %)"
   ],
@@ -656,10 +683,29 @@
   "hazennstuff:the_tribunes_medallion": [
    "Dropped by: Pyromus: The Tribune of the Flamebearer (50 %)"
   ],
+  "hazennstuff:zenalite_abysslate_ore": [
+   "Mined in:",
+   "• The Overworld (Deepslate Zenalite Ore, Stone Zenalite Ore): Y −64 to −32, evenly spread.",
+   "This variant does not generate in new chunks.",
+   "Only with the Infernal Forge or the Void Forge."
+  ],
+  "hazennstuff:zenalite_deepslate_ore": [
+   "Mined in:",
+   "• The Overworld: Y −64 to −32, evenly spread.",
+   "Only inside deepslate (below about Y 8).",
+   "Only with the Infernal Forge or the Void Forge."
+  ],
   "hazennstuff:zenalite_end_stone_ore": [
    "Mined in:",
-   "• The End (4 biomes: End Barrens, End Highlands, End Midlands…): Y 0 to 80, evenly spread.",
-   "Diamond pickaxe or better. Hazen 'n Stuff: the Spectral Pickaxe and Pickaxe Axe (mithril tier) work too."
+   "• The Overworld (Deepslate Zenalite Ore, Stone Zenalite Ore): Y −64 to −32, evenly spread.",
+   "This variant does not generate in new chunks.",
+   "Only with the Infernal Forge or the Void Forge."
+  ],
+  "hazennstuff:zenalite_stone_ore": [
+   "Mined in:",
+   "• The Overworld: Y −64 to −32, evenly spread.",
+   "At these heights it is almost always the deepslate variant.",
+   "Only with the Infernal Forge or the Void Forge."
   ],
   "hazentouvelib:cosmic_rune": [
    "Dropped by: Void Wanderer (2.5 %)"

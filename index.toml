@@ -566,7 +566,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "5d106e65f209675cbb354eb9c05ed75472d87bc350e05e5086094bd823ce964a"
+hash = "af58bdef317949dbf340f0a4e72b6eb02fa0227cd7df4ae004e5e82ecf5bc2b2"
 metafile = true
 
 [[files]]
@@ -778,6 +778,10 @@ file = "moonlight-global-datapacks/survie_potes_regles/data/gateways/recipe/over
 hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 
 [[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/hazennstuff/neoforge/biome_modifier/add_zenalite_ore.json"
+hash = "3367bf330abe76375c6367e37b144e1990154206688af56bdd8ca17005f5c9f7"
+
+[[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/minecraft/tags/block/incorrect_for_diamond_tool.json"
 hash = "b86e4088ae555179f83d4abe5c7ee1a421c15e42925a6ce8d38ba935401596cd"
 
@@ -800,6 +804,18 @@ hash = "1739b6bf0fadca881c0a91e5b887db8477c112a24e75c481787b3a07a1ff1ba6"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/function/regles.mcfunction"
 hash = "b921df34af7b6db3fb6ae1afe1311bb65b62a278bfbcaaeeae592af5309db4aa"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/neoforge/biome_modifier/zenalite_overworld.json"
+hash = "fecc0f2509dddf49403368df2864e9b0add00cf17febca57bb568b80eead7f84"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/worldgen/configured_feature/zenalite_overworld.json"
+hash = "b5d70b9a528d489b2b30500ebc793bc60bbef6e5110d04cd23e336bf373e1e95"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/worldgen/placed_feature/zenalite_overworld.json"
+hash = "53baa8918cd4bf81da108ccf69d2280bbc9470356915b0c5accd2f1c2b982107"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/pack.mcmeta"
