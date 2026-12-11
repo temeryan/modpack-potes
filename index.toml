@@ -566,7 +566,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "0fe5041046a0cea3e0d3144d67b3396a0675238570dc6040c3e4eb2b00cba536"
+hash = "5d106e65f209675cbb354eb9c05ed75472d87bc350e05e5086094bd823ce964a"
 metafile = true
 
 [[files]]
@@ -776,6 +776,14 @@ hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/gateways/recipe/overworldian_nights.json"
 hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/minecraft/tags/block/incorrect_for_diamond_tool.json"
+hash = "b86e4088ae555179f83d4abe5c7ee1a421c15e42925a6ce8d38ba935401596cd"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/minecraft/tags/block/needs_diamond_tool.json"
+hash = "42df84fd16f5eda78dcbcf4f30ad2518fb9c2a12df4010d83c26e52b37dd9057"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/minecraft/tags/function/load.json"

@@ -197,7 +197,7 @@
   "hazennstuff:zenalite_end_stone_ore": [
    "Se mine dans :",
    "• L'End (4 biomes : Hautes terres de l'End, Petites îles de l'End, Terres moyennes de l'End…) : Y 0 à 80, réparti également.",
-   "Pioches qui marchent : pierre, netherite (réglage bizarre du mod). Hazen 'n Stuff : la Pioche spectrale et la Pioche-hache (niveau mithril) marchent aussi."
+   "Pioche en diamant minimum. Hazen 'n Stuff : la Pioche spectrale et la Pioche-hache (niveau mithril) marchent aussi."
   ],
   "hazentouvelib:cosmic_rune": [
    "Lâché par : Vagabond du vide (2,5 %)"
@@ -659,7 +659,7 @@
   "hazennstuff:zenalite_end_stone_ore": [
    "Mined in:",
    "• The End (4 biomes: End Barrens, End Highlands, End Midlands…): Y 0 to 80, evenly spread.",
-   "Working pickaxes: stone, netherite (odd mod setting). Hazen 'n Stuff: the Spectral Pickaxe and Pickaxe Axe (mithril tier) work too."
+   "Diamond pickaxe or better. Hazen 'n Stuff: the Spectral Pickaxe and Pickaxe Axe (mithril tier) work too."
   ],
   "hazentouvelib:cosmic_rune": [
    "Dropped by: Void Wanderer (2.5 %)"

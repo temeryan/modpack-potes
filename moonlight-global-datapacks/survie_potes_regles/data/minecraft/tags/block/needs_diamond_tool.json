@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hazennstuff:zenalite_stone_ore",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:zenalite_deepslate_ore",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:zenalite_end_stone_ore",
+      "required": false
+    },
+    {
+      "id": "hazennstuff:zenalite_abysslate_ore",
+      "required": false
+    }
+  ]
+}
