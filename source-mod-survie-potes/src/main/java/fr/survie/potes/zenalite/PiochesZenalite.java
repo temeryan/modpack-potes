@@ -26,6 +26,11 @@ import net.minecraft.world.phys.AABB;
 import net.neoforged.neoforge.common.util.FakePlayer;
 import net.neoforged.neoforge.common.util.FakePlayerFactory;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
+import net.neoforged.neoforge.event.level.BlockDropsEvent;
+import net.neoforged.neoforge.event.level.ExplosionEvent;
+import net.minecraft.world.level.Explosion;
+import net.minecraft.world.level.Level;
+import java.util.Iterator;
 
 /**
  * Zénalite (créateur 2026-12-11) : les minerais du tag survie_potes:zenalite_ores ne se récoltent QU'AVEC une pioche du tag
@@ -36,6 +41,7 @@ import net.neoforged.neoforge.event.entity.player.PlayerEvent;
  * - PlayerEvent.BreakSpeed → la vitesse de l'outil est retirée (comme à mains nues : bonus/malus du joueur gardés : Célérité,
  *   Fatigue, eau, en l'air). Sans ça une pioche en netherite irait 9× plus vite que la main sur un bloc qu'elle ne récolte pas.
  * Les deux événements tournent côté serveur ET côté client (prédiction du cassage) : même résultat des deux côtés.
+ * Machines, autres casseurs (1.7.1) : objets() (expérience) + ButinZenalite (objets) ; explosions : explosion().
  */
 public final class PiochesZenalite {
     public static final TagKey<Block> MINERAIS = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(SurviePotes.MODID, "zenalite_ores"));
@@ -59,6 +65,39 @@ public final class PiochesZenalite {
         if (outil > 1.0F) e.setNewSpeed(e.getNewSpeed() / outil);
     }
 
+    /** Tout cassage qui passe par les objets lâchés de NeoForge (Block.dropResources : level.destroyBlock, foreuses/scies/
+     *  déployeurs de Create — BlockHelper.destroyBlockAs lance aussi cet événement —, autres casseurs de blocs des mods) :
+     *  annulé si l'outil n'est pas une des pioches → ni objet, ni expérience (CommonHooks.handleBlockDrops et Create ne posent
+     *  rien quand l'événement est annulé). Create lâche quand même sa propre liste même annulé (seule l'expérience est coupée) :
+     *  les objets sont coupés par le modificateur de butin ButinZenalite. */
+    public static void objets(BlockDropsEvent e) {
+        if (refuse(e.getState(), e.getTool())) {
+            e.setCanceled(true);
+            SurviePotes.LOG.debug("[zenalite] rien lâché en {} (outil {}, casseur {})", e.getPos().toShortString(),
+                    BuiltInRegistries.ITEM.getKey(e.getTool().getItem()), e.getBreaker());
+        }
+    }
+
+    /** Explosions (TNT, creepers, boules de feu, mods…) : les minerais de zénalite sont retirés de la liste des blocs touchés.
+     *  resiste_aux_explosions = true (créateur 2026-12-11) → le bloc RESTE, comme les débris antiques. Sinon, si la règle des
+     *  pioches est active, il est détruit ici sans rien lâcher (onBlockExploded = ce que fait le jeu après les objets ; les
+     *  explosions ne passent pas par BlockDropsEvent : BlockBehaviour.onExplosionHit appelle getDrops directement). */
+    public static void explosion(ExplosionEvent.Detonate e) {
+        boolean resiste = Reglages.ZENALITE_EXPLOSIONS.get();
+        if (!resiste && !Reglages.ZENALITE_PIOCHES.get()) return;
+        Level level = e.getLevel();
+        Explosion ex = e.getExplosion();
+        if (ex.getBlockInteraction() == Explosion.BlockInteraction.TRIGGER_BLOCK || ex.getBlockInteraction() == Explosion.BlockInteraction.KEEP) return;
+        for (Iterator<BlockPos> it = e.getAffectedBlocks().iterator(); it.hasNext(); ) {
+            BlockPos pos = it.next();
+            BlockState state = level.getBlockState(pos);
+            if (state.is(MINERAIS)) {
+                it.remove();
+                if (!resiste) state.onBlockExploded(level, pos, ex);
+            }
+        }
+    }
+
     /** /survie_potes zenalite essai <pos> <objet> : pose un minerai de zénalite des abîmes en <pos>, puis un faux joueur
      *  (au sol, objet en main) : récolte autorisée ? temps de cassage (même code que le jeu), puis le casse VRAIMENT
      *  (ServerPlayerGameMode.destroyBlock) et compte les objets lâchés. Comparé à la main nue. */
@@ -67,7 +106,41 @@ public final class PiochesZenalite {
                 .then(Commands.literal("essai").then(Commands.argument("pos", BlockPosArgument.blockPos())
                         .then(Commands.argument("objet", ResourceLocationArgument.id())
                                 .executes(c -> essai(c.getSource(), BlockPosArgument.getLoadedBlockPos(c, "pos"),
+                                        ResourceLocationArgument.getId(c, "objet"))))))
+                .then(Commands.literal("machine").then(Commands.argument("pos", BlockPosArgument.blockPos())
+                        .then(Commands.argument("objet", ResourceLocationArgument.id())
+                                .executes(c -> machine(c.getSource(), BlockPosArgument.getLoadedBlockPos(c, "pos"),
                                         ResourceLocationArgument.getId(c, "objet"))))));
+    }
+
+    /** /survie_potes zenalite machine <pos> <objet> : pose un minerai de zénalite des abîmes et le casse comme une machine
+     *  (Block.dropResources(état, niveau, pos, null, casseur null, outil) puis retrait du bloc : chemin de level.destroyBlock et
+     *  des casseurs de blocs des mods) ; compte les objets et orbes d'expérience lâchés. objet = minecraft:air → sans outil. */
+    private static int machine(CommandSourceStack src, BlockPos pos, ResourceLocation id) {
+        ServerLevel level = src.getLevel();
+        Item item = BuiltInRegistries.ITEM.getOptional(id).orElse(null);
+        Block bloc = BuiltInRegistries.BLOCK.getOptional(ResourceLocation.fromNamespaceAndPath("hazennstuff", "zenalite_deepslate_ore")).orElse(null);
+        if (item == null || bloc == null) {
+            src.sendFailure(Component.literal("objet inconnu ou Hazen 'n Stuff absent : " + id));
+            return 0;
+        }
+        BlockState state = bloc.defaultBlockState();
+        level.setBlock(pos, state, 3);
+        AABB zone = new AABB(pos).inflate(2);
+        int avant = compter(level, zone), xpAvant = xp(level, zone);
+        Block.dropResources(state, level, pos, null, null, new ItemStack(item));
+        level.removeBlock(pos, false);
+        int lache = compter(level, zone) - avant, orbes = xp(level, zone) - xpAvant;
+        String txt = "machine avec " + id + " : objets lâchés " + lache + ", expérience " + orbes;
+        SurviePotes.LOG.info("[zenalite machine] {}", txt);
+        src.sendSuccess(() -> Component.literal(txt), false);
+        return lache;
+    }
+
+    private static int xp(ServerLevel level, AABB zone) {
+        int n = 0;
+        for (net.minecraft.world.entity.ExperienceOrb o : level.getEntitiesOfClass(net.minecraft.world.entity.ExperienceOrb.class, zone)) n += o.getValue();
+        return n;
     }
 
     private static int essai(CommandSourceStack src, BlockPos pos, ResourceLocation id) {

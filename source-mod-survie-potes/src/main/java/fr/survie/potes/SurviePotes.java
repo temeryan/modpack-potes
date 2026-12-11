@@ -50,9 +50,12 @@ public final class SurviePotes {
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.invocations.InvocationsLoyales::arrivee);
         bus.addListener(QuiAValide::enregistrer);
         fr.survie.potes.briquet.ObjetsBriquet.brancher(bus);
+        fr.survie.potes.zenalite.ButinZenalite.brancher(bus);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.briquet.VerrouPortail::portail);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::recolte);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::vitesse);
+        NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::objets);
+        NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::explosion);
         if (ModList.get().isLoaded("ftbquests")) fr.survie.potes.quetes.ftb.QuetesFtb.brancher();
         else LOG.info("Survie entre potes : « qui a validé » inactif (FTB Quests absent)");
         if (ModList.get().isLoaded("irons_spellbooks")) fr.survie.potes.magie.MagieIrons.brancher(bus);

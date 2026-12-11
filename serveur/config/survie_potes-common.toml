@@ -104,6 +104,9 @@
 #Zénalite (décision du créateur 2026-12-11) : ses minerais (tag de bloc survie_potes:zenalite_ores) ne se récoltent
 #qu'avec une pioche du tag d'objet survie_potes:pioches_zenalite (Forge infernale et Forge du Néant de Cataclysm).
 #Toute autre pioche (et la main) : rien n'est lâché et le bloc se casse aussi lentement qu'à mains nues avec le mauvais outil.
+#Machines (foreuses de Create…) et autres casseurs de blocs : rien n'est lâché non plus (ni expérience).
 [zenalite]
 	#false = règles normales des tags (pioche en diamant minimum, voir le pack de données survie_potes_regles).
 	pioches_autorisees_seulement = true
+	#true = les minerais de zénalite résistent aux explosions (TNT, creepers…) : le bloc reste, comme les débris antiques.
+	resiste_aux_explosions = true

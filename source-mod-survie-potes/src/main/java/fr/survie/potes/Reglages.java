@@ -28,6 +28,7 @@ public final class Reglages {
     public static final ModConfigSpec.BooleanValue PALIERS_MESSAGE;
     public static final ModConfigSpec.BooleanValue VERROU_PORTAIL;
     public static final ModConfigSpec.BooleanValue ZENALITE_PIOCHES;
+    public static final ModConfigSpec.BooleanValue ZENALITE_EXPLOSIONS;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -144,10 +145,13 @@ public final class Reglages {
         b.pop();
         b.comment("Zénalite (décision du créateur 2026-12-11) : ses minerais (tag de bloc survie_potes:zenalite_ores) ne se récoltent",
                   "qu'avec une pioche du tag d'objet survie_potes:pioches_zenalite (Forge infernale et Forge du Néant de Cataclysm).",
-                  "Toute autre pioche (et la main) : rien n'est lâché et le bloc se casse aussi lentement qu'à mains nues avec le mauvais outil.")
+                  "Toute autre pioche (et la main) : rien n'est lâché et le bloc se casse aussi lentement qu'à mains nues avec le mauvais outil.",
+                  "Machines (foreuses de Create…) et autres casseurs de blocs : rien n'est lâché non plus (ni expérience).")
          .push("zenalite");
         ZENALITE_PIOCHES = b.comment("false = règles normales des tags (pioche en diamant minimum, voir le pack de données survie_potes_regles).")
                             .define("pioches_autorisees_seulement", true);
+        ZENALITE_EXPLOSIONS = b.comment("true = les minerais de zénalite résistent aux explosions (TNT, creepers…) : le bloc reste, comme les débris antiques.")
+                               .define("resiste_aux_explosions", true);
         b.pop();
         SPEC = b.build();
     }

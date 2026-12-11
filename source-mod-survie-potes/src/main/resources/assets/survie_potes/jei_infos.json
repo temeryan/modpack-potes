@@ -202,25 +202,29 @@
    "Se mine dans :",
    "• L'Overworld (Minerai de zénalite des abîmes, Minerai de zénalite) : Y −64 à −32, réparti également.",
    "Cette version ne se génère pas dans les nouveaux tronçons.",
-   "Seulement avec la Forge infernale ou la Forge du Néant."
+   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Résiste aux explosions."
   ],
   "hazennstuff:zenalite_deepslate_ore": [
    "Se mine dans :",
    "• L'Overworld : Y −64 à −32, réparti également.",
    "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
-   "Seulement avec la Forge infernale ou la Forge du Néant."
+   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Résiste aux explosions."
   ],
   "hazennstuff:zenalite_end_stone_ore": [
    "Se mine dans :",
    "• L'Overworld (Minerai de zénalite des abîmes, Minerai de zénalite) : Y −64 à −32, réparti également.",
    "Cette version ne se génère pas dans les nouveaux tronçons.",
-   "Seulement avec la Forge infernale ou la Forge du Néant."
+   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Résiste aux explosions."
   ],
   "hazennstuff:zenalite_stone_ore": [
    "Se mine dans :",
    "• L'Overworld : Y −64 à −32, réparti également.",
    "À ces hauteurs, on le trouve presque toujours en version des abîmes.",
-   "Seulement avec la Forge infernale ou la Forge du Néant."
+   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Résiste aux explosions."
   ],
   "hazentouvelib:cosmic_rune": [
    "Lâché par : Vagabond du vide (2,5 %)"
@@ -687,25 +691,29 @@
    "Mined in:",
    "• The Overworld (Deepslate Zenalite Ore, Stone Zenalite Ore): Y −64 to −32, evenly spread.",
    "This variant does not generate in new chunks.",
-   "Only with the Infernal Forge or the Void Forge."
+   "Only with the Infernal Forge or the Void Forge.",
+   "Resists explosions."
   ],
   "hazennstuff:zenalite_deepslate_ore": [
    "Mined in:",
    "• The Overworld: Y −64 to −32, evenly spread.",
    "Only inside deepslate (below about Y 8).",
-   "Only with the Infernal Forge or the Void Forge."
+   "Only with the Infernal Forge or the Void Forge.",
+   "Resists explosions."
   ],
   "hazennstuff:zenalite_end_stone_ore": [
    "Mined in:",
    "• The Overworld (Deepslate Zenalite Ore, Stone Zenalite Ore): Y −64 to −32, evenly spread.",
    "This variant does not generate in new chunks.",
-   "Only with the Infernal Forge or the Void Forge."
+   "Only with the Infernal Forge or the Void Forge.",
+   "Resists explosions."
   ],
   "hazennstuff:zenalite_stone_ore": [
    "Mined in:",
    "• The Overworld: Y −64 to −32, evenly spread.",
    "At these heights it is almost always the deepslate variant.",
-   "Only with the Infernal Forge or the Void Forge."
+   "Only with the Infernal Forge or the Void Forge.",
+   "Resists explosions."
   ],
   "hazentouvelib:cosmic_rune": [
    "Dropped by: Void Wanderer (2.5 %)"
