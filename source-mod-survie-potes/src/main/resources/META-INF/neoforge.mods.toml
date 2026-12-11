@@ -8,7 +8,7 @@ version="${version}"
 displayName="Survie entre potes"
 authors="temeryan"
 displayURL="https://github.com/temeryan/modpack-potes"
-description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Villages : maisons du prêtre (Iron's Spellbooks), du charpentier (Sawmill) et More Villagers aussi dans les villages de Towns and Towers, au plus 1 prêtre et 1 charpentier par village. Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
+description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Villages : maisons du prêtre (Iron's Spellbooks), du charpentier (Sawmill) et More Villagers aussi dans les villages de Towns and Towers, au plus 1 prêtre et 1 charpentier par village. Quêtes (FTB Quests) : l'infobulle d'une quête dit quels joueurs l'ont déjà validée (la progression reste personnelle). Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
 # Mixin sur Lootr : chargé seulement si Lootr est installé (sans Lootr, le mod ne fait rien et ne plante pas).
 [[mixins]]
 config="survie_potes.mixins.json"
@@ -16,6 +16,10 @@ requiredMods=["lootr"]
 # Plafond « au plus 1 maison du prêtre / du charpentier par village » (assembleur de villages vanilla) : toujours chargé.
 [[mixins]]
 config="survie_potes.villages.mixins.json"
+# Infobulle du livre de quêtes « Validée par : … » (client) : chargé seulement si FTB Quests est installé.
+[[mixins]]
+config="survie_potes.quetes.mixins.json"
+requiredMods=["ftbquests"]
 [[accessTransformers]]
 file="META-INF/accesstransformer.cfg"
 [[dependencies.survie_potes]]
@@ -32,6 +36,12 @@ ordering="NONE"
 side="BOTH"
 [[dependencies.survie_potes]]
 modId="lootr"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+[[dependencies.survie_potes]]
+modId="ftbquests"
 type="optional"
 versionRange="*"
 ordering="NONE"

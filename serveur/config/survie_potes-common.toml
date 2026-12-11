@@ -72,3 +72,9 @@
 #que leur invocateur attaque ou ce qui l'attaque, comme les invocations d'Iron's.
 [invocations]
 	corriger_cataclysm_spellbooks = true
+
+#Livre de quêtes (FTB Quests) : la progression reste PERSONNELLE (chaque joueur sa propre équipe),
+#mais en survolant une quête on voit qui l'a déjà validée (« Validée par : … », tous les joueurs du serveur).
+[quetes]
+	#false = ne rien afficher (pris en compte en jeu en moins de 5 s).
+	afficher_qui_a_valide = true

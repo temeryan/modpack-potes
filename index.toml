@@ -11,7 +11,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gros_boss.snbt"
-hash = "624a2b1743376f9b8cb4d3fcfa606596c18da8e8e796a22c316e05bd1b6d4d50"
+hash = "7eb9d603edad0fb387ca2f36086cf2c16a6778d5ad3923e31ac6d3fff9ad193f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -19,11 +19,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bdd7dc9576a326acee454feb9b7ed3a86c4e38ec853901d9d492ca456f04de80"
+hash = "d327459a61a8399b1684220a4a45a5e1648ba9057a41ce8cf5cf4056415f2e5e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "bdd7dc9576a326acee454feb9b7ed3a86c4e38ec853901d9d492ca456f04de80"
+hash = "d327459a61a8399b1684220a4a45a5e1648ba9057a41ce8cf5cf4056415f2e5e"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -547,7 +547,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "0bc091bc1869db55de2293d16fd1d532dfb43c83e647276d86d331f4da2a627e"
+hash = "4cacb63c24f6ba09de985286ab71cbfd74e2f8abf05a870511faee052fb79c62"
 metafile = true
 
 [[files]]

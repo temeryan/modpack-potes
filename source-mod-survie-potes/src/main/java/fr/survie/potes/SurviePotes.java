@@ -2,6 +2,7 @@ package fr.survie.potes;
 
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import fr.survie.potes.butin.ButinPartage;
+import fr.survie.potes.quetes.QuiAValide;
 import fr.survie.potes.villages.MaisonsVillages;
 import fr.survie.potes.villages.Recensement;
 import net.neoforged.bus.api.EventPriority;
@@ -22,7 +23,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages. */
+/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes. */
 @Mod(SurviePotes.MODID)
 public final class SurviePotes {
     public static final String MODID = "survie_potes";
@@ -34,12 +35,17 @@ public final class SurviePotes {
             // client seulement (jamais chargé sur le serveur dédié) : activer une fois le pack de ressources Better Leaves
             mod.registerConfig(ModConfig.Type.CLIENT, fr.survie.potes.client.FeuillagesUneFois.SPEC);
             NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.FeuillagesUneFois::tick);
+            NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.QuetesClient::deconnexion);
+            if (ModList.get().isLoaded("ftbquests")) bus.addListener(SurviePotes::verifierInfobulleQuetes);
         }
         NeoForge.EVENT_BUS.addListener(SurviePotes::commandes);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaisonsVillages::injecter);
         NeoForge.EVENT_BUS.addListener(Recensement::tick);
         NeoForge.EVENT_BUS.addListener(SurviePotes::verifierPlafond);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.invocations.InvocationsLoyales::arrivee);
+        bus.addListener(QuiAValide::enregistrer);
+        if (ModList.get().isLoaded("ftbquests")) fr.survie.potes.quetes.ftb.QuetesFtb.brancher();
+        else LOG.info("Survie entre potes : « qui a validé » inactif (FTB Quests absent)");
         if (ModList.get().isLoaded("lootr")) verifierBranchement();
         else LOG.info("Survie entre potes : butin partagé inactif (Lootr absent)");
     }
@@ -80,11 +86,30 @@ public final class SurviePotes {
         }
     }
 
+    /** CLIENT : vérifie que l'infobulle « Validée par » est entrée dans le livre de quêtes (comme pour Lootr). */
+    private static void verifierInfobulleQuetes(net.neoforged.fml.event.lifecycle.FMLClientSetupEvent e) {
+        try {
+            Class<?> c = Class.forName("dev.ftb.mods.ftbquests.client.gui.quests.QuestButton", false, SurviePotes.class.getClassLoader());
+            for (var m : c.getDeclaredMethods()) {
+                if (m.getName().contains("survie_potes$quiAValide")) {
+                    LOG.info("Survie entre potes : infobulle « Validée par » branchée sur le livre de quêtes ({})", m.getName());
+                    return;
+                }
+            }
+            LOG.error("Survie entre potes : mixin NON appliqué à FTB Quests (version changée ?) : pas de « Validée par » dans l'infobulle");
+        } catch (Throwable t) {
+            LOG.error("Survie entre potes : impossible de vérifier l'infobulle « Validée par »", t);
+        }
+    }
+
     private static void commandes(RegisterCommandsEvent e) {
         LiteralArgumentBuilder<CommandSourceStack> butin = Commands.literal("butin")
                 .then(Commands.literal("cibles").executes(c -> cibles(c.getSource())));
         if (ModList.get().isLoaded("lootr")) butin.then(fr.survie.potes.butin.lootr.LootrEssai.commande());
-        e.getDispatcher().register(Commands.literal(MODID).requires(s -> s.hasPermission(2)).then(butin).then(Recensement.commande()));
+        LiteralArgumentBuilder<CommandSourceStack> racine = Commands.literal(MODID).requires(s -> s.hasPermission(2))
+                .then(butin).then(Recensement.commande());
+        if (ModList.get().isLoaded("ftbquests")) racine.then(fr.survie.potes.quetes.ftb.QuetesFtb.commande());
+        e.getDispatcher().register(racine);
     }
 
     /** Écrit dans le log la liste réelle des objets attrapés par objets_cibles (moins objets_exclus). */

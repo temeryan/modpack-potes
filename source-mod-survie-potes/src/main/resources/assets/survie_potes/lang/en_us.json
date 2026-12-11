@@ -1,4 +1,6 @@
 {
   "survie_potes.butin_partage.message.un": "Shared loot: this container was already looted by %s player, you get %s%% of the valuables (ores, ingots, gems, arcane essence, affixed items).",
-  "survie_potes.butin_partage.message.plusieurs": "Shared loot: this container was already looted by %s players, you get %s%% of the valuables (ores, ingots, gems, arcane essence, affixed items)."
+  "survie_potes.butin_partage.message.plusieurs": "Shared loot: this container was already looted by %s players, you get %s%% of the valuables (ores, ingots, gems, arcane essence, affixed items).",
+  "survie_potes.quetes.validee_par": "Completed by: %s",
+  "survie_potes.quetes.personne": "Nobody has completed it yet"
 }

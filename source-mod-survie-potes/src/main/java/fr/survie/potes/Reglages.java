@@ -21,6 +21,7 @@ public final class Reglages {
     public static final ModConfigSpec.DoubleValue MV_PART_TT;
     public static final ModConfigSpec.IntValue MV_MAX_MEME;
     public static final ModConfigSpec.BooleanValue INVOCATIONS_LOYALES;
+    public static final ModConfigSpec.BooleanValue QUETES_QUI_A_VALIDE;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -105,6 +106,11 @@ public final class Reglages {
                   "donc elles attaquent les AUTRES joueurs. true = on retire ce ciblage : elles n'attaquent plus que ce",
                   "que leur invocateur attaque ou ce qui l'attaque, comme les invocations d'Iron's.").push("invocations");
         INVOCATIONS_LOYALES = b.define("corriger_cataclysm_spellbooks", true);
+        b.pop();
+        b.comment("Livre de quêtes (FTB Quests) : la progression reste PERSONNELLE (chaque joueur sa propre équipe),",
+                  "mais en survolant une quête on voit qui l'a déjà validée (« Validée par : … », tous les joueurs du serveur).").push("quetes");
+        QUETES_QUI_A_VALIDE = b.comment("false = ne rien afficher (pris en compte en jeu en moins de 5 s).")
+                               .define("afficher_qui_a_valide", true);
         b.pop();
         SPEC = b.build();
     }

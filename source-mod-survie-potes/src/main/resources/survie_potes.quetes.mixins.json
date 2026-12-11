@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "fr.survie.potes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["QuestButtonMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
