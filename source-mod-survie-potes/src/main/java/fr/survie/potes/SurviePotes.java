@@ -38,9 +38,8 @@ public final class SurviePotes {
             NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.QuetesClient::deconnexion);
             if (ModList.get().isLoaded("ftbquests")) bus.addListener(SurviePotes::verifierInfobulleQuetes);
             if (ModList.get().isLoaded("apotheosis")) {
-                // palier imposé par le serveur : pas d'écran de choix du palier (Ctrl+T) ni de tutoriel
+                // palier imposé par le serveur : pas d'écran de choix du palier (Ctrl+T) ni de tutoriel ; aucune touche modifiée (1.7.2)
                 NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.PaliersClient::ouverture);
-                NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.PaliersClient::tick);
             }
         }
         NeoForge.EVENT_BUS.addListener(SurviePotes::commandes);

@@ -34,7 +34,9 @@ public final class FeuillagesUneFois {
     public static void tick(ClientTickEvent.Post e) {
         if (essaye) return;
         Minecraft mc = Minecraft.getInstance();
-        if (!(mc.screen instanceof TitleScreen) || mc.getOverlay() != null) return;
+        // seulement quand le chargement est FINI (plus d'écran de chargement, écran titre affiché) : options.txt est alors
+        // entièrement relu, touches des mods comprises → l'enregistrement fait par updateResourcePacks ne peut rien écraser (1.7.2)
+        if (mc.getOverlay() != null || !(mc.screen instanceof TitleScreen) || mc.options == null) return;
         essaye = true;
         try {
             if (!SPEC.isLoaded() || FAIT.get()) return;
