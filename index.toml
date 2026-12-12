@@ -551,7 +551,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "e23c1141537427e27b80aa1bb5a1adb8e9cbabcda2d1e918ef86334aee7e9cf2"
+hash = "a338547eb36ea37af86d0a72b2f4f3e6d06aec2b1c71930eddf87f92dd38981a"
 metafile = true
 
 [[files]]
@@ -1786,7 +1786,7 @@ hash = "8e88d4ce8a9fb6014c0c619b711fffc185a72a7ffd1841415495a0417640eddb"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/lang/fr_fr.json"
-hash = "17098ad542077d2fc665deed5f91548e5f0fa9492baab1f34f8c321ac69b29fb"
+hash = "eb436e1d5b0c2c99c66b77c70855c89c8822167bf35227ed8852a66955819366"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/irons_spellbooks/patchouli_books/iss_guide_book/fr_fr/categories/root.json"
