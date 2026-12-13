@@ -13,14 +13,25 @@ import net.minecraft.world.item.context.UseOnContext;
 
 /**
  * Briquet infernal : se comporte EXACTEMENT comme un briquet d'amadou (allume feu, bougies, feux de camp ; chaque usage
- * réussi coûte 1 durabilité ; 4 utilisations), mais le feu qu'il pose a le droit d'ouvrir un portail du Nether.
- * Pendant l'appel au code vanilla, on note la case où le feu va être posé : VerrouPortail laisse passer le portail
- * seulement si l'événement PortalSpawnEvent vient de cette case-là, dans ce même appel.
+ * réussi coûte 1 durabilité ; 1000 utilisations, créateur 2026-12-13), mais le feu qu'il pose a le droit d'ouvrir un portail.
+ * On note la case où le feu va être posé AVEC le tick de jeu : quand c'est un joueur qui utilise l'objet, NeoForge capture
+ * les blocs posés et n'appelle onPlace (donc PortalSpawnEvent) qu'APRÈS la fin de useOn — un simple ThreadLocal
+ * limité à l'appel ne suffisait pas (refus constaté en jeu le 2026-12-13). VerrouPortail accepte la case marquée
+ * pendant le tick courant (ou le suivant).
  */
 public final class BriquetInfernal extends FlintAndSteelItem {
-    public static final int UTILISATIONS = 4;
-    /** Case du feu posé par le briquet, le temps de l'appel (serveur seulement). */
-    static final ThreadLocal<BlockPos> FEU_DU_BRIQUET = new ThreadLocal<>();
+    public static final int UTILISATIONS = 1000;
+
+    /** Feu posé par le briquet : dimension, case, tick de jeu (serveur seulement, fil serveur). */
+    record Marque(net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dim, BlockPos pos, long tick) {}
+    static final java.util.List<Marque> MARQUES = new java.util.ArrayList<>();
+
+    /** Le feu en pos (dans level) vient-il d'un Briquet infernal utilisé à ce tick ou au précédent ? (consomme la marque) */
+    static boolean marque(net.minecraft.world.level.Level level, BlockPos pos) {
+        long t = level.getGameTime();
+        MARQUES.removeIf(m -> t - m.tick() > 1);
+        return MARQUES.removeIf(m -> m.dim() == level.dimension() && m.pos().equals(pos));
+    }
 
     public BriquetInfernal(Item.Properties p) {
         super(p);
@@ -29,12 +40,10 @@ public final class BriquetInfernal extends FlintAndSteelItem {
     @Override
     public InteractionResult useOn(UseOnContext ctx) {
         if (ctx.getLevel().isClientSide()) return super.useOn(ctx);
-        FEU_DU_BRIQUET.set(ctx.getClickedPos().relative(ctx.getClickedFace()).immutable());
-        try {
-            return super.useOn(ctx);
-        } finally {
-            FEU_DU_BRIQUET.remove();
-        }
+        net.minecraft.world.level.Level level = ctx.getLevel();
+        MARQUES.removeIf(m -> level.getGameTime() - m.tick() > 1);
+        MARQUES.add(new Marque(level.dimension(), ctx.getClickedPos().relative(ctx.getClickedFace()).immutable(), level.getGameTime()));
+        return super.useOn(ctx);
     }
 
     @Override

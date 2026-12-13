@@ -33,8 +33,7 @@ public final class VerrouPortail {
     public static void portail(BlockEvent.PortalSpawnEvent e) {
         if (!Reglages.VERROU_PORTAIL.get() || !(e.getLevel() instanceof ServerLevel level)) return;
         BlockPos pos = e.getPos();
-        BlockPos feu = BriquetInfernal.FEU_DU_BRIQUET.get();
-        if (feu != null && feu.equals(pos)) {
+        if (BriquetInfernal.marque(level, pos)) {
             SurviePotes.LOG.info("[briquet] portail du Nether ouvert par un Briquet infernal en {} ({})", pos.toShortString(), level.dimension().location());
             return;
         }
@@ -61,7 +60,7 @@ public final class VerrouPortail {
         ItemStack stack = briquet ? new ItemStack(ObjetsBriquet.BRIQUET_INFERNAL.get()) : new ItemStack(Items.FLINT_AND_STEEL);
         UseOnContext ctx = new UseOnContext(level, null, InteractionHand.MAIN_HAND, stack,
                 new BlockHitResult(Vec3.atCenterOf(pos).add(0, 0.5, 0), Direction.UP, pos, false));
-        InteractionResult r = stack.getItem().useOn(ctx);
+        InteractionResult r = stack.useOn(ctx); // ItemStack.useOn : même chemin qu'un joueur (capture des blocs par NeoForge, onPlace après useOn)
         boolean portail = level.getBlockState(pos.above()).is(Blocks.NETHER_PORTAL);
         String txt = (briquet ? "Briquet infernal" : "briquet d'amadou") + " sur " + pos.toShortString() + " : " + r
                 + " ; portail au-dessus : " + (portail ? "OUI" : "non") + " (" + level.getBlockState(pos.above()).getBlock() + ")";

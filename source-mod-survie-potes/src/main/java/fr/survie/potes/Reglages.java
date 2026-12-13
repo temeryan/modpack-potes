@@ -136,7 +136,7 @@ public final class Reglages {
                            .define("message", true);
         b.pop();
         b.comment("Briquet infernal (décision du créateur 2026-12-11) : le Nether est verrouillé. Un portail du Nether ne s'ouvre",
-                  "que si le feu est posé par un Briquet infernal (3 fragments de boss Cataclysm + briquet d'amadou, 4 utilisations).",
+                  "que si le feu est posé par un Briquet infernal (3 fragments de boss Cataclysm + briquet d'amadou, 1000 utilisations).",
                   "Briquet d'amadou, boule de feu, distributeur, propagation du feu, lave, foudre… : le cadre reste éteint.",
                   "Les portails de retour créés à l'arrivée dans une dimension et les portails déjà ouverts ne sont pas touchés.")
          .push("briquet_infernal");
