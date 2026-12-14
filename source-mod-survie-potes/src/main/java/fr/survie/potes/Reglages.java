@@ -22,6 +22,7 @@ public final class Reglages {
     public static final ModConfigSpec.IntValue MV_MAX_MEME;
     public static final ModConfigSpec.BooleanValue INVOCATIONS_LOYALES;
     public static final ModConfigSpec.BooleanValue QUETES_QUI_A_VALIDE;
+    public static final ModConfigSpec.BooleanValue QUETES_BOSS_DEJA_TUES;
     public static final ModConfigSpec.BooleanValue PALIERS_ACTIVER;
     public static final ModConfigSpec.ConfigValue<List<? extends String>> PALIERS_PAR_DIMENSION;
     public static final ModConfigSpec.ConfigValue<String> PALIERS_DEFAUT;
@@ -118,6 +119,9 @@ public final class Reglages {
                   "mais en survolant une quête on voit qui l'a déjà validée (« Validée par : … », tous les joueurs du serveur).").push("quetes");
         QUETES_QUI_A_VALIDE = b.comment("false = ne rien afficher (pris en compte en jeu en moins de 5 s).")
                                .define("afficher_qui_a_valide", true);
+        QUETES_BOSS_DEJA_TUES = b.comment("Chapitre « Gros boss » : à chaque connexion, valide les quêtes des boss que le joueur a DÉJÀ tués",
+                                          "(statistique vanilla « tué », même tués avant la quête ou quand elle était verrouillée).")
+                                 .define("valider_boss_deja_tues", true);
         b.pop();
         b.comment("Palier du monde d'Apotheosis selon la DIMENSION où se trouve le joueur (décision du créateur 2026-12-11).",
                   "Le palier est remis automatiquement à l'arrivée, à la connexion, à la réapparition, et vérifié toutes les 2 s",

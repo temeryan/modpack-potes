@@ -78,6 +78,9 @@
 [quetes]
 	#false = ne rien afficher (pris en compte en jeu en moins de 5 s).
 	afficher_qui_a_valide = true
+	#Chapitre « Gros boss » : à chaque connexion, valide les quêtes des boss que le joueur a DÉJÀ tués
+	#(statistique vanilla « tué », même tués avant la quête ou quand elle était verrouillée).
+	valider_boss_deja_tues = true
 
 #Palier du monde d'Apotheosis selon la DIMENSION où se trouve le joueur (décision du créateur 2026-12-11).
 #Le palier est remis automatiquement à l'arrivée, à la connexion, à la réapparition, et vérifié toutes les 2 s
