@@ -7,6 +7,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -32,6 +33,10 @@ public final class MagieIrons {
                     .clientTrackingRange(10)
                     .build("survie_potes:summoned_skeleton_horse"));
 
+    /** « Invocation : Aptrgangr » : seulement si Cataclysm Spellbooks est là (sa créature est réutilisée) ; sinon null. */
+    public static final Supplier<AbstractSpell> SORT_APTRGANGR = ModList.get().isLoaded("cataclysm_spellbooks")
+            ? SORTS.register("summon_aptrgangr", SortAptrgangr::new) : null;
+
     private MagieIrons() {}
 
     public static void brancher(IEventBus bus) {
@@ -40,6 +45,8 @@ public final class MagieIrons {
         bus.addListener(MagieIrons::attributs);
         if (FMLEnvironment.dist.isClient()) bus.addListener(fr.survie.potes.magie.client.RenduDestrier::enregistrer);
         SurviePotes.LOG.info("Survie entre potes : sort « Invocation : destrier squelette » ajouté à Iron's Spells");
+        if (SORT_APTRGANGR != null) SurviePotes.LOG.info("Survie entre potes : sort « Invocation : Aptrgangr » ajouté à Iron's Spells");
+        else SurviePotes.LOG.info("Survie entre potes : sort « Invocation : Aptrgangr » inactif (Cataclysm Spellbooks absent)");
     }
 
     private static void attributs(EntityAttributeCreationEvent e) {
