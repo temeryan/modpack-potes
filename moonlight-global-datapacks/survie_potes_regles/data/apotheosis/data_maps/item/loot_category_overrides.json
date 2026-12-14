@@ -1,5 +1,6 @@
 {
   "values": {
-    "cataclysm:infernal_forge": "apotheosis:breaker"
+    "cataclysm:infernal_forge": "apotheosis:breaker",
+    "cataclysm:void_forge": "apotheosis:breaker"
   }
 }

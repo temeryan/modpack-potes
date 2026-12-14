@@ -664,7 +664,7 @@ hash = "5c97eca94526eeb1b1b71d035c3a246e23442472337878e7af78076626241d57"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/data_maps/item/loot_category_overrides.json"
-hash = "557862cd4088bb99876a4292666bd5ea01101382636dbb59c04a670e220d2308"
+hash = "8178a44829ee3f3a1b853859d81e969ddb8cfba262f9471e5a7bc9bfd57a5636"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/recipe/fallback/gateways/tiered/pinnacle.json"
