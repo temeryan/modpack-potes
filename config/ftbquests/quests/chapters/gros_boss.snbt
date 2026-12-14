@@ -22,6 +22,7 @@
 			y: 0.00d
 			shape: "circle"
 			size: 1.00d
+			rewards: [{ id: "3075DB714EFA127C", type: "xp", xp: 50 }, { count: 4, id: "4D607A9C3DCEAD93", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "1267EDD832FA7C27", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "irons_spellbooks:ice_spider", id: "7D5853A4E6515B2C", type: "kill", value: 1L }]
 		}
 		{
@@ -31,6 +32,7 @@
 			y: 0.00d
 			shape: "circle"
 			size: 1.00d
+			rewards: [{ id: "2AA70FC0C62D82C7", type: "xp", xp: 50 }, { count: 4, id: "1D1549D505433C44", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "7555E54232993351", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "irons_spellbooks:apothecarist", id: "7BDF1168C4E7D90B", type: "kill", value: 1L }]
 		}
 		{
@@ -40,6 +42,7 @@
 			y: 0.00d
 			shape: "circle"
 			size: 1.00d
+			rewards: [{ id: "024505F9129D340F", type: "xp", xp: 50 }, { count: 4, id: "0BCA30F846A7026A", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "1F17A7C4D8FEC4DC", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "irons_spellbooks:pyromancer", id: "646C4FF77346026B", type: "kill", value: 1L }]
 		}
 		{
@@ -49,6 +52,7 @@
 			y: 0.00d
 			shape: "circle"
 			size: 1.00d
+			rewards: [{ id: "5C05E34147F04C16", type: "xp", xp: 50 }, { count: 4, id: "33AD89F0CEE2908C", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "2FF2618892B2EB43", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "irons_spellbooks:cryomancer", id: "57ECC9B02125BB64", type: "kill", value: 1L }]
 		}
 		{
@@ -58,6 +62,7 @@
 			y: 0.00d
 			shape: "circle"
 			size: 1.00d
+			rewards: [{ id: "5EE31965DCC1CD9A", type: "xp", xp: 50 }, { count: 4, id: "4A8F9C46E1CF4F4D", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "02A0A6ADF11D92E1", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "irons_spellbooks:archevoker", id: "50CDFF091E0C6BFB", type: "kill", value: 1L }]
 		}
 		{
@@ -67,6 +72,7 @@
 			y: 0.00d
 			shape: "circle"
 			size: 1.00d
+			rewards: [{ id: "2F7DDD358F7ED00C", type: "xp", xp: 50 }, { count: 4, id: "2CAEF3663E017BB0", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "5DBEAD0A1AB1DCD3", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "irons_spellbooks:citadel_keeper", id: "5646E64F8A478C5D", type: "kill", value: 1L }]
 		}
 		{
@@ -76,6 +82,7 @@
 			shape: "circle"
 			size: 1.00d
 			icon: { count: 1, id: "minecraft:wet_sponge" }
+			rewards: [{ id: "12B694C404D89D2D", type: "xp", xp: 50 }, { count: 4, id: "68E26C016F93ABE5", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 8, id: "14A10459EC728E42", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "minecraft:elder_guardian", id: "018ED726B343B578", type: "kill", value: 1L }]
 		}
 		{
@@ -85,6 +92,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "7C72A4F55011573C", type: "xp", xp: 100 }, { count: 8, id: "5DB5FA8B2BFA8316", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "3CE968D9AEFA66AB", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "hazennstuff:aptos", id: "0C6408325A6CA2D8", type: "kill", value: 1L }]
 		}
 		{
@@ -94,6 +102,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "1561FA742002A740", type: "xp", xp: 100 }, { count: 8, id: "2ED059E7DEC71FEE", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "4BDC6D88BD831D9A", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "hazennstuff:aegis", id: "743C2065FEE19341", type: "kill", value: 1L }]
 		}
 		{
@@ -103,6 +112,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "246DB779FD686AA9", type: "xp", xp: 100 }, { count: 8, id: "3FD3A87291C10013", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "24D10A2B70AB330D", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "hazennstuff:pyromus", id: "02F34E02910E2F1B", type: "kill", value: 1L }]
 		}
 		{
@@ -112,6 +122,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "53E01B3331C9359F", type: "xp", xp: 100 }, { count: 8, id: "2648330606A1AAE5", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "36547962E6102835", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "hazennstuff:bishop_of_deceit", id: "6EC1D8DB13F0A9AD", type: "kill", value: 1L }]
 		}
 		{
@@ -121,6 +132,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "28382FE495861345", type: "xp", xp: 100 }, { count: 8, id: "025C8C82B7D936D9", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "671C17572FB4DFEB", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "hazennstuff:the_recluse", id: "2A4D1F5B3DFB0462", type: "kill", value: 1L }]
 		}
 		{
@@ -130,6 +142,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "30221B8373A98E57", type: "xp", xp: 100 }, { count: 8, id: "197143CC9F6E80A8", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "14441459A544A9F3", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "cataclysm:wadjet", id: "354F5E208EE0090D", type: "kill", value: 1L }]
 		}
 		{
@@ -139,6 +152,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "4FB949062E6148BA", type: "xp", xp: 100 }, { count: 8, id: "126F4DD8193C87FC", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "749098A146A44CB2", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "cataclysm:coralssus", id: "5448D17C9874C7D1", type: "kill", value: 1L }]
 		}
 		{
@@ -148,6 +162,7 @@
 			y: -2.17d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "41C2E69115FFAF84", type: "xp", xp: 100 }, { count: 8, id: "50E1EF14A3FBF305", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "51384DA1BB02D871", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "cataclysm:aptrgangr", id: "1E2D6BC30238AD09", type: "kill", value: 1L }]
 		}
 		{
@@ -157,6 +172,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "24FF0D5F96708729", type: "xp", xp: 100 }, { count: 8, id: "7B31550DB49BEF78", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "2BA9CB9023A730AD", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "cataclysm:the_prowler", id: "0D316FF73D0A72A5", type: "kill", value: 1L }]
 		}
 		{
@@ -166,6 +182,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "6301ABC2993ECFBC", type: "xp", xp: 100 }, { count: 8, id: "3FA83BD14E87C6FF", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "0FEA4E1608F37850", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "cataclysm:kobolediator", id: "111FA9AFD33BC14C", type: "kill", value: 1L }]
 		}
 		{
@@ -175,6 +192,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "714AAC19FC67BB0F", type: "xp", xp: 100 }, { count: 8, id: "4BE578DB2C4A7449", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "16C125C74AF1DBBD", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "cataclysm:amethyst_crab", id: "70A2555C3A98E33E", type: "kill", value: 1L }]
 		}
 		{
@@ -184,6 +202,7 @@
 			y: -6.20d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "42DF69C4666407A9", type: "xp", xp: 200 }, { count: 12, id: "6A6C680F28CE6FE8", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "71A4CA35D243E2B4", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "7F4FD70AC236CE82", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "hazennstuff:void_wanderer", id: "26079ACCA887E6E3", type: "kill", value: 1L }]
 		}
 		{
@@ -193,6 +212,7 @@
 			y: -6.20d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "03BEF2A603B977BF", type: "xp", xp: 200 }, { count: 12, id: "036DBF72333C2F6A", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "16F847D87AB1BF04", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "3DA9E75BEC57B939", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:clawdian", id: "6D81BB5C347E37E8", type: "kill", value: 1L }]
 		}
 		{
@@ -202,6 +222,7 @@
 			y: -6.20d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "5363E4D3CE425F59", type: "xp", xp: 200 }, { count: 12, id: "1D3A594F07815B65", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "62031EB8B7A63176", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "0406DCDDAD8D877C", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "hazennstuff:the_inferno", id: "05A6F7F6DF680689", type: "kill", value: 1L }]
 		}
 		{
@@ -211,6 +232,7 @@
 			shape: "circle"
 			size: 1.30d
 			icon: { count: 1, id: "minecraft:nether_star" }
+			rewards: [{ id: "0D5EBB1CEF2A5D78", type: "xp", xp: 200 }, { count: 12, id: "2BA2C7AE6C461F84", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "328E46BED957D49C", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "20173ADEB2508090", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "minecraft:wither", id: "620ABE76C62EB655", type: "kill", value: 1L }]
 		}
 		{
@@ -220,6 +242,7 @@
 			y: -6.20d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "6F06D02701F6BF1F", type: "xp", xp: 200 }, { count: 12, id: "799F89B788573F06", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "1A9020595F196EF0", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "3F393B7BC37EDB46", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:the_harbinger", id: "279777D110422626", type: "kill", value: 1L }]
 		}
 		{
@@ -229,6 +252,7 @@
 			y: -6.20d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "6516B97E05FA44EF", type: "xp", xp: 200 }, { count: 12, id: "59ABFC20952415E9", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "7DA53DF07837D2AE", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "165F69BF28D1B938", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "irons_spellbooks:dead_king", id: "7D0190BCCEEC5915", type: "kill", value: 1L }]
 		}
 		{
@@ -238,6 +262,7 @@
 			shape: "circle"
 			size: 1.30d
 			icon: { count: 1, id: "minecraft:sculk_catalyst" }
+			rewards: [{ id: "2BF5AACC7464CDE7", type: "xp", xp: 200 }, { count: 12, id: "348729E56E5B9301", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "5810FA22BB6FAAC9", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "4805A35DE853BAFA", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "minecraft:warden", id: "77D67CDDA8A26C5B", type: "kill", value: 1L }]
 		}
 		{
@@ -247,6 +272,7 @@
 			y: -10.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "230B1179E89FA44D", type: "xp", xp: 350 }, { count: 16, id: "304640050638051B", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "4AB1BA937413B5ED", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "62422185F3630D35", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:maledictus", id: "5FFD735C15EA4783", type: "kill", value: 1L }]
 		}
 		{
@@ -256,6 +282,7 @@
 			y: -10.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "2F225D4FF6184CA8", type: "xp", xp: 350 }, { count: 16, id: "42CCC2182F780F1E", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "4DFF70333B4E4AD1", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "1E0CBCF1708ABDE3", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:ancient_remnant", id: "22B3EDBC6A88DFD0", type: "kill", value: 1L }]
 		}
 		{
@@ -265,6 +292,7 @@
 			y: -10.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "000D6BB5978378DB", type: "xp", xp: 350 }, { count: 16, id: "1842A27035A82FEC", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "332011FD3F4846EE", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "33394F04AB16450C", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:ignis", id: "7206DB5D31B358BD", type: "kill", value: 1L }]
 		}
 		{
@@ -274,6 +302,7 @@
 			y: -10.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "6DD109690FE06D07", type: "xp", xp: 350 }, { count: 16, id: "2543B73569A1EA7E", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "77648F3AAE5830BD", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "3AB2D2EDC8DDD77B", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:netherite_monstrosity", id: "7E2006EEEC6F4728", type: "kill", value: 1L }]
 		}
 		{
@@ -283,6 +312,7 @@
 			y: -12.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "0049244F901E58CF", type: "xp", xp: 350 }, { count: 16, id: "7CDEE58D58958A84", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "2E5A26E8EFED6136", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "7EE6A85BE747BB7E", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm_spellbooks:nameless_sorcerer", id: "537F8DDCFD4FE5BB", type: "kill", value: 1L }]
 		}
 		{
@@ -292,6 +322,7 @@
 			y: -15.15d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "0ABCBD5D89A01800", type: "xp", xp: 500 }, { count: 24, id: "64C4C622849C2D7E", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "05A6179790A5C574", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "5B80D46A4EB64BEA", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "2F1A0806836EB44C", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:ender_golem", id: "2A8EA8E1F6F91D43", type: "kill", value: 1L }]
 		}
 		{
@@ -301,6 +332,7 @@
 			shape: "hexagon"
 			size: 1.60d
 			icon: { count: 1, id: "minecraft:dragon_head" }
+			rewards: [{ id: "0A13CD61E31ACCDB", type: "xp", xp: 500 }, { count: 24, id: "79D39DBD5322538D", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "6031BC3761A4E640", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "02A989EB935ED80C", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "72EF29C2226D9BF2", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "minecraft:ender_dragon", id: "719904E8E13EFE5F", type: "kill", value: 1L }]
 		}
 		{
@@ -310,6 +342,7 @@
 			y: -15.15d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "47B42616A85C9282", type: "xp", xp: 500 }, { count: 24, id: "6FA27F77357CEAE4", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "36BB21AF95571C53", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "3F8B6B1C14D624C3", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "174F2817D9912F91", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:ender_guardian", id: "0F03C5ACADCC4A9F", type: "kill", value: 1L }]
 		}
 		{
@@ -319,6 +352,7 @@
 			y: -17.30d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "79CDB2999405AA1F", type: "xp", xp: 500 }, { count: 24, id: "012AA487A6B7AE4F", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "7D5A96CE2E5FFD55", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "6F0A2EA0762C6297", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "39510427275B1DC3", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:scylla", id: "667777CB356161A3", type: "kill", value: 1L }]
 		}
 		{
@@ -328,6 +362,7 @@
 			y: -17.30d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "45A5641159E8B185", type: "xp", xp: 500 }, { count: 24, id: "5D6D80C6F39346EC", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "584F21C2987A9A3C", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "487A6CBE3BE4C693", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "132369A9426D3F04", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm:the_leviathan", id: "0BD6A3D4DE41076C", type: "kill", value: 1L }]
 		}
 		{
@@ -337,6 +372,7 @@
 			y: -17.30d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "45BC244D61E45B28", type: "xp", xp: 500 }, { count: 24, id: "5480F3534822C510", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "441155824AE31711", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "59A8712A0B6421DD", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "2ED8ABB422E15709", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "cataclysm_spellbooks:ancient_ancient_remnant", id: "00B19428B92516F6", type: "kill", value: 1L }]
 		}
 		{
@@ -346,6 +382,7 @@
 			y: -19.45d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "0468A14D1559E6B6", type: "xp", xp: 500 }, { count: 24, id: "1DF87108AF959B09", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "35B7229D800573C3", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "3B3530E894F94231", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "63A2EB149FDE9F5F", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "irons_spellbooks:fire_boss", id: "5529DAF7E1FBA3BB", type: "kill", value: 1L }]
 		}
 		{
@@ -355,6 +392,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "0CC005CFB56DDEB4", type: "xp", xp: 100 }, { count: 8, id: "027B134F75253EDA", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "3C154B0E250A0DC0", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "aquamirae:maze_mother", id: "3F6D811D25D0FB90", type: "kill", value: 1L }]
 		}
 		{
@@ -364,6 +402,7 @@
 			y: -8.05d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "6A94ABF509110C3C", type: "xp", xp: 200 }, { count: 12, id: "52055B4FC3597C3C", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "52466F544DA1B7BF", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "3E6247CB378AE81E", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "aquamirae:captain_cornelia", id: "15DD3F634C977921", type: "kill", value: 1L }]
 		}
 		{
@@ -373,6 +412,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "7EB6877E83D21EC4", type: "xp", xp: 100 }, { count: 8, id: "5FC3405CB87A0EEC", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "7CC49F253C9BF5CC", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "iceandfire:dread_lich", id: "2D9FC46D2B26AC63", type: "kill", value: 1L }]
 		}
 		{
@@ -382,6 +422,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "67B358EF0E98EBAF", type: "xp", xp: 100 }, { count: 8, id: "5FC2E22A15FC6DB0", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "5791BA0DDD84E1F8", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "iceandfire:gorgon", id: "3AB215D68FDD3DF2", type: "kill", value: 1L }]
 		}
 		{
@@ -391,6 +432,7 @@
 			y: -3.88d
 			shape: "circle"
 			size: 1.15d
+			rewards: [{ id: "66E5A51CBE31B159", type: "xp", xp: 100 }, { count: 8, id: "15F7DE9715807E83", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 16, id: "4235D5C9FBE882FE", item: { count: 1, id: "minecraft:emerald" }, type: "item" }]
 			tasks: [{ entity: "iceandfire:sea_serpent", id: "5DF2602EF90C6F0D", type: "kill", value: 1L }]
 		}
 		{
@@ -400,6 +442,7 @@
 			y: -8.05d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "039F6AB54860E6B9", type: "xp", xp: 200 }, { count: 12, id: "71B17D1308C80BFE", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "72E9ECB0711621DD", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "26AAC268DEE243B0", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "iceandfire:cyclops", id: "387A2BBDD9645B83", type: "kill", value: 1L }]
 		}
 		{
@@ -409,6 +452,7 @@
 			y: -8.05d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "4179B53C88442484", type: "xp", xp: 200 }, { count: 12, id: "3D7796074D126869", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "38577B30ECE46B98", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "1C8CE948D3E99C43", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "iceandfire:hydra", id: "15C0F8A58EBEA9C7", type: "kill", value: 1L }]
 		}
 		{
@@ -418,6 +462,7 @@
 			y: -12.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "5F0C0959B76FFA2B", type: "xp", xp: 350 }, { count: 16, id: "7615FB83FC8563CB", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "19B6741B00CAACA7", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "30E2E5729027381E", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "iceandfire:fire_dragon", id: "6C2E1FFAE1E40737", type: "kill", value: 1L }]
 		}
 		{
@@ -427,6 +472,7 @@
 			y: -12.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "6D46462FC6BB57B7", type: "xp", xp: 350 }, { count: 16, id: "08F943CA0F5A4D84", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "194485A3BE0772FD", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "71CCBD78896BC218", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "iceandfire:ice_dragon", id: "3CCF28A82F7988EF", type: "kill", value: 1L }]
 		}
 		{
@@ -436,6 +482,7 @@
 			y: -12.53d
 			shape: "circle"
 			size: 1.45d
+			rewards: [{ id: "05B22634A47D570D", type: "xp", xp: 350 }, { count: 16, id: "7110A91CA8058951", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 32, id: "70F6AF76E3B75B32", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense gemme {p} ascent flawed", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "2BB53D8FE9A0FA23", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "iceandfire:lightning_dragon", id: "22A28D266E3E49D4", type: "kill", value: 1L }]
 		}
 		{
@@ -445,6 +492,7 @@
 			y: -8.05d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "6136A39C6A9E8DF6", type: "xp", xp: 200 }, { count: 12, id: "539025A1983FAAF6", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "613A39BD410B85D5", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "2B2D1B8C2F28F4C6", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "bosses_of_mass_destruction:gauntlet", id: "4D415C7704690A0E", type: "kill", value: 1L }]
 		}
 		{
@@ -454,6 +502,7 @@
 			y: -8.05d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "6ED81C303FE31399", type: "xp", xp: 200 }, { count: 12, id: "0216F57351BDC21A", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "044B11F2D4B2E382", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "6013A5C134BE0826", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "bosses_of_mass_destruction:lich", id: "75B0EEF5CD085012", type: "kill", value: 1L }]
 		}
 		{
@@ -463,6 +512,7 @@
 			y: -8.05d
 			shape: "circle"
 			size: 1.30d
+			rewards: [{ id: "795440B63E98D0A9", type: "xp", xp: 200 }, { count: 12, id: "1697257B1F5787F6", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 24, id: "4A64A0BAA8969E51", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} rare", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "5F0892900DD9313E", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "bosses_of_mass_destruction:void_blossom", id: "2C13FB6AA866CE29", type: "kill", value: 1L }]
 		}
 		{
@@ -472,6 +522,7 @@
 			y: -19.45d
 			shape: "hexagon"
 			size: 1.60d
+			rewards: [{ id: "14F2A35C942B0359", type: "xp", xp: 500 }, { count: 24, id: "48F35D39EE8F250F", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }, { count: 48, id: "37ABC48E9581BD0E", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { command: "/survie_potes recompense parchemin {p} epic", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "irons_spellbooks:scroll" }, id: "250F46DEBB657F97", permission_level: 2, silent: true, type: "command" }, { command: "/survie_potes recompense gemme {p} pinnacle normal", feedback_message: "survie_potes.recompense.toast", icon: { count: 1, id: "apotheosis:gem" }, id: "08AAABDD9F757F81", permission_level: 2, silent: true, type: "command" }]
 			tasks: [{ entity: "bosses_of_mass_destruction:obsidilith", id: "0983481AD591AE85", type: "kill", value: 1L }]
 		}
 	]

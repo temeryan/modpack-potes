@@ -1,0 +1,66 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "benedictions_anciennes"
+	group: ""
+	icon: { count: 1, id: "ancient_remnants:monolith_codex" }
+	id: "50109318A8444273"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { count: 1, id: "minecraft:bow" }
+			id: "41C2297F1A5635C4"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.20d
+			tasks: [{ id: "783D3647D88050BA", structure: "ancient_remnants:hunter_monolith", type: "structure" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:iron_sword" }
+			id: "250D971F419A4305"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.20d
+			tasks: [{ id: "342BCBB0EFBD5A6B", structure: "ancient_remnants:warrior_monolith", type: "structure" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:shield" }
+			id: "7A98555D1F1B4A8D"
+			x: 2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.20d
+			tasks: [{ id: "5B23A88502BB6415", structure: "ancient_remnants:sentinel_monolith", type: "structure" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:cherry_sapling" }
+			id: "6AD21D6FCEE99879"
+			x: -2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.20d
+			tasks: [{ id: "6D169666D37CC987", structure: "ancient_remnants:cherry_monument", type: "structure" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:wheat" }
+			id: "636B419DC4827119"
+			x: 0.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.20d
+			tasks: [{ id: "5761FC7A925E8943", structure: "ancient_remnants:oakwood_monument", type: "structure" }]
+		}
+		{
+			icon: { count: 1, id: "minecraft:scaffolding" }
+			id: "64F7C939A05A8AA4"
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.20d
+			tasks: [{ id: "1B28D4C15BBFBCBA", structure: "ancient_remnants:coniferous_monument", type: "structure" }]
+		}
+	]
+}

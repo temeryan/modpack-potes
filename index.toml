@@ -10,8 +10,12 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/benedictions_anciennes.snbt"
+hash = "ec3cc85c746cf29363debac1f69e75bca7dc314f545eed7797fb2f7d58fecdb9"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/gros_boss.snbt"
-hash = "d19daf5d7f6c42f31f3c44b5d90ff43915a0c1faff4f1ea4e75dde8399b60248"
+hash = "94089cba6b86799224864da5b09db8fc90d15452bf429d2da26aa80254fa5a96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/paliers_du_monde.snbt"
@@ -23,11 +27,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3906fae889315bd7317d0db6c51a0cc20d8705cecc6a02f7b0b3e0ea7bf63ea9"
+hash = "abf2070e6160f293b14547263dc9ae8fd3d8f6e8b32877f90dc399f2d6f81fcb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "c0644c144f1adcba2f73718e48435bbe91820ec7ba10768a5aad8777f4f27664"
+hash = "e77c7613047abcc16fe758bff15964f995bae4a6cd773a1ef12a93837efe38d9"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -560,7 +564,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "8f51b01832b54f7cfdf7972ee3f3a15d72806e53a1a61d5a4a66b3eb418bae5f"
+hash = "a5878fd930a13b1ff7832e3afda55b789f2297f95ad9a1a2db7f176260f115f1"
 metafile = true
 
 [[files]]

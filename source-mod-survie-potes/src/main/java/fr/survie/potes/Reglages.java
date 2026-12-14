@@ -34,6 +34,11 @@ public final class Reglages {
     public static final ModConfigSpec.IntValue CHASSEUR_MAX;
     public static final ModConfigSpec.IntValue GUERRIER_MAX;
     public static final ModConfigSpec.IntValue SENTINELLE_MAX;
+    public static final ModConfigSpec.BooleanValue ANNONCES_BOSS;
+    public static final ModConfigSpec.BooleanValue ANNONCES_PREMIERES;
+    public static final ModConfigSpec.BooleanValue ANNONCES_BENEDICTIONS;
+    public static final ModConfigSpec.BooleanValue CARTE_NID;
+    public static final ModConfigSpec.IntValue CARTE_NID_PRIX;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -178,6 +183,26 @@ public final class Reglages {
                         .defineInRange("guerrier_max_pourcent", 50, 0, 100);
         SENTINELLE_MAX = b.comment("Sentinelle : réduction maximale (%) des dégâts subis, atteinte à 10 % de vie ou moins.")
                           .defineInRange("sentinelle_max_pourcent", 20, 0, 80);
+        b.pop();
+        b.comment("Annonces dans le tchat, à tous les joueurs (décision du créateur 2026-12-14).",
+                  "Ce qui a déjà été fait est gardé dans le monde (fichier data/survie_potes_annonces.dat). Au 1er démarrage avec",
+                  "cette version, tout ce que les joueurs ont DÉJÀ fait (statistiques, progrès, effets) est noté sans annonce.")
+         .push("annonces");
+        ANNONCES_BOSS = b.comment("« ⚔ <joueur> a vaincu <boss> ! (Palier N) » à chaque boss du chapitre « Gros boss » tué par un joueur",
+                                  "(+ « — une première sur le serveur ! » la 1re fois que quelqu'un le tue).")
+                         .define("boss", true);
+        ANNONCES_PREMIERES = b.comment("« 🏆 Première fois sur le serveur : <joueur> entre dans le Nether ! » (Nether, End, Briquet infernal) :",
+                                       "une seule fois par monde.")
+                              .define("premieres", true);
+        ANNONCES_BENEDICTIONS = b.comment("Avec premieres = true : aussi la 1re personne à obtenir chacune des 6 bénédictions d'Ancient Remnants.")
+                                 .define("premieres_benedictions", true);
+        b.pop();
+        b.comment("Carte du nid d'améthyste (décision du créateur 2026-12-14) : le cartographe Compagnon (niveau 3) peut la vendre",
+                  "(émeraudes + 1 boussole) ; elle mène au nid d'améthyste de Cataclysm le plus proche (Crabe d'améthyste).",
+                  "Lu au démarrage du serveur ; seuls les villageois qui montent au niveau 3 après coup peuvent la proposer.")
+         .push("carte_nid_amethyste");
+        CARTE_NID = b.define("activer", true);
+        CARTE_NID_PRIX = b.comment("Prix en émeraudes (+ 1 boussole).").defineInRange("prix_emeraudes", 14, 1, 64);
         b.pop();
         SPEC = b.build();
     }

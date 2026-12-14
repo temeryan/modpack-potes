@@ -41,5 +41,14 @@
   "survie_potes.benediction.bountiful_harvest.1": "Culture mûre cassée (blé, carottes, verrues du Nether…) :",
   "survie_potes.benediction.bountiful_harvest.2": "1 chance sur 2 de récolter deux fois",
   "survie_potes.benediction.permanente": "Bénédiction d'un monolithe : permanente, une seule à la fois (une autre la remplace)",
-  "ui.survie_potes.type_invocation": "Type : invocation (profite des dégâts des invocations)"
+  "ui.survie_potes.type_invocation": "Type : invocation (profite des dégâts des invocations)",
+  "survie_potes.annonce.boss": "⚔ %s a vaincu %s ! (Palier %s)",
+  "survie_potes.annonce.boss_premiere": "⚔ %s a vaincu %s ! (Palier %s) — une première sur le serveur !",
+  "survie_potes.annonce.premiere.nether": "🏆 Première fois sur le serveur : %s entre dans le Nether !",
+  "survie_potes.annonce.premiere.end": "🏆 Première fois sur le serveur : %s entre dans l'End !",
+  "survie_potes.annonce.premiere.briquet": "🏆 Première fois sur le serveur : %s fabrique un Briquet infernal !",
+  "survie_potes.annonce.premiere.benediction": "🏆 Première fois sur le serveur : %s reçoit la bénédiction « %s » !",
+  "survie_potes.recompense.recue": "Récompense : %s",
+  "filled_map.survie_potes.nid_amethyste": "Carte du nid d'améthyste",
+  "survie_potes.recompense.toast": "Objet au hasard reçu : voir le tchat"
 }

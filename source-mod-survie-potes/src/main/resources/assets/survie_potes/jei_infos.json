@@ -1582,7 +1582,7 @@
    "Coffres : Village (~27 %), Galion (Supplementaries) (~20 %), Cité antique (~16 %), Fort (stronghold) (~11 %), Épave (~7,7 %) (+2).",
    "Posé dans : Avant-poste de pillards (Towns and Towers), Village (Towns and Towers).",
    "Vendu par : Bibliothécaire Expert (4 émeraudes).",
-   "Acheté par : Cartographe Apprenti (6–13 émeraudes + Boussole → Plume du cartographe), Cartographe Compagnon (Boussole → 1 émeraude), Cartographe Compagnon (12–14 émeraudes + Boussole → Plume du cartographe), Océanographe Compagnon (13 émeraudes + Boussole → Plume du cartographe), Fleuriste Expert (13 émeraudes + Boussole → Plume du cartographe) (+4)."
+   "Acheté par : Cartographe Apprenti (6–13 émeraudes + Boussole → Plume du cartographe), Cartographe Compagnon (Boussole → 1 émeraude), Cartographe Compagnon (12–14 émeraudes + Boussole → Plume du cartographe), Cartographe Compagnon (14 émeraudes + Boussole → Carte), Océanographe Compagnon (13 émeraudes + Boussole → Plume du cartographe) (+5)."
   ],
   "minecraft:cooked_chicken": [
    "Vendu par : Boucher Apprenti (1 émeraude)."
@@ -1904,6 +1904,11 @@
   "minecraft:fern": [
    "Coffres : Cabane des mangroves (Iron's) (~97 %), Village (~19 %), Village (Towns and Towers) (~16 %).",
    "Vendu par : Marchand ambulant (1 émeraude), Marchand ambulant, Camp de marchands ambulants (Towns and Towers) (1 émeraude)."
+  ],
+  "minecraft:filled_map": [
+   "Carte du nid d'améthyste : vendue par le cartographe Compagnon (niveau 3), 14 émeraudes + 1 boussole.",
+   "Elle mène au nid d'améthyste le plus proche (Crabe d'améthyste, qui lâche l'Éclat de géode ardente du Briquet infernal).",
+   "Vendu par : Cartographe Compagnon (14 émeraudes + Boussole)."
   ],
   "minecraft:fire_charge": [
    "Coffres : Portail en ruine (~47 %), Galion (Supplementaries) (~27 %).",
@@ -5265,7 +5270,7 @@
    "Chests: Village (~27 %), Galleon (Supplementaries) (~20 %), Ancient city (~16 %), Stronghold (~11 %), Shipwreck (~7.7 %) (+2).",
    "Placed in: Pillager outpost (Towns and Towers), Village (Towns and Towers).",
    "Sold by: Librarian Expert (4 emeralds).",
-   "Bought by: Cartographer Apprentice (6–13 emeralds + Compass → Cartographer's Quill), Cartographer Journeyman (Compass → 1 emerald), Cartographer Journeyman (12–14 emeralds + Compass → Cartographer's Quill), Oceanographer Journeyman (13 emeralds + Compass → Cartographer's Quill), Florist Expert (13 emeralds + Compass → Cartographer's Quill) (+4)."
+   "Bought by: Cartographer Apprentice (6–13 emeralds + Compass → Cartographer's Quill), Cartographer Journeyman (Compass → 1 emerald), Cartographer Journeyman (12–14 emeralds + Compass → Cartographer's Quill), Cartographer Journeyman (14 emeralds + Compass → Map), Oceanographer Journeyman (13 emeralds + Compass → Cartographer's Quill) (+5)."
   ],
   "minecraft:cooked_chicken": [
    "Sold by: Butcher Apprentice (1 emerald)."
@@ -5587,6 +5592,11 @@
   "minecraft:fern": [
    "Chests: Mangrove hut (Iron's) (~97 %), Village (~19 %), Village (Towns and Towers) (~16 %).",
    "Sold by: Wandering Trader (1 emerald), Wandering Trader, Wandering trader camp (Towns and Towers) (1 emerald)."
+  ],
+  "minecraft:filled_map": [
+   "Amethyst Nest Map: sold by the Journeyman cartographer (level 3), 14 emeralds + 1 compass.",
+   "It leads to the nearest amethyst nest (Amethyst Crab, which drops the Burning Geode Shard of the Infernal Lighter).",
+   "Sold by: Cartographer Journeyman (14 emeralds + Compass)."
   ],
   "minecraft:fire_charge": [
    "Chests: Ruined portal (~47 %), Galleon (Supplementaries) (~27 %).",

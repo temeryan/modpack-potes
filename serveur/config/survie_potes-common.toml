@@ -137,3 +137,26 @@
 	# Default: 20
 	# Range: 0 ~ 80
 	sentinelle_max_pourcent = 20
+
+#Annonces dans le tchat, à tous les joueurs (décision du créateur 2026-12-14).
+#Ce qui a déjà été fait est gardé dans le monde (fichier data/survie_potes_annonces.dat). Au 1er démarrage avec
+#cette version, tout ce que les joueurs ont DÉJÀ fait (statistiques, progrès, effets) est noté sans annonce.
+[annonces]
+	#« ⚔ <joueur> a vaincu <boss> ! (Palier N) » à chaque boss du chapitre « Gros boss » tué par un joueur
+	#(+ « — une première sur le serveur ! » la 1re fois que quelqu'un le tue).
+	boss = true
+	#« 🏆 Première fois sur le serveur : <joueur> entre dans le Nether ! » (Nether, End, Briquet infernal) :
+	#une seule fois par monde.
+	premieres = true
+	#Avec premieres = true : aussi la 1re personne à obtenir chacune des 6 bénédictions d'Ancient Remnants.
+	premieres_benedictions = true
+
+#Carte du nid d'améthyste (décision du créateur 2026-12-14) : le cartographe Compagnon (niveau 3) peut la vendre
+#(émeraudes + 1 boussole) ; elle mène au nid d'améthyste de Cataclysm le plus proche (Crabe d'améthyste).
+#Lu au démarrage du serveur ; seuls les villageois qui montent au niveau 3 après coup peuvent la proposer.
+[carte_nid_amethyste]
+	activer = true
+	#Prix en émeraudes (+ 1 boussole).
+	# Default: 14
+	# Range: 1 ~ 64
+	prix_emeraudes = 14

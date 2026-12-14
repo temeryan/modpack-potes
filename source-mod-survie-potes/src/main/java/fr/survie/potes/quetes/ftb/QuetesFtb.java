@@ -70,6 +70,52 @@ public final class QuetesFtb {
         NeoForge.EVENT_BUS.addListener(QuetesFtb::connexion);
         NeoForge.EVENT_BUS.addListener((ServerStoppedEvent e) -> { dernier = null; aRecalculer = true; });
         SurviePotes.LOG.info("Survie entre potes : « qui a validé » branché sur FTB Quests (événement de quête validée + relecture toutes les 5 s)");
+        fr.survie.potes.annonces.Annonces.PALIER_BOSS = QuetesFtb::palierBoss;
+    }
+
+    // ---- annonces : boss du chapitre gros_boss → palier (lu dans le sous-titre fr_fr « Palier N · … »), relu au plus toutes les 30 s
+    private static volatile Map<EntityType<?>, Integer> bossPaliers = Map.of();
+    private static volatile long bossLuA = Long.MIN_VALUE;
+    private static volatile Object bossFichier = null;
+    private static final java.util.regex.Pattern PALIER = java.util.regex.Pattern.compile("(?:Palier|Tier) (\\d)");
+
+    static Integer palierBoss(EntityType<?> type) {
+        ServerQuestFile f = ServerQuestFile.INSTANCE;
+        if (f == null) return null;
+        long maintenant = System.currentTimeMillis();
+        if (f != bossFichier || maintenant - bossLuA > 30_000L) {
+            bossPaliers = lireBoss(f);
+            bossFichier = f;
+            bossLuA = maintenant;
+        }
+        return bossPaliers.get(type);
+    }
+
+    /** Tâches « tuer » (entité précise) du chapitre gros_boss → palier de leur quête. */
+    public static Map<EntityType<?>, Integer> lireBoss(ServerQuestFile f) {
+        Map<EntityType<?>, Integer> m = new HashMap<>();
+        var registres = f.server.registryAccess();
+        for (var chapitre : f.getAllChapters()) {
+            CompoundTag c = new CompoundTag();
+            chapitre.writeData(c, registres);
+            if (!CHAPITRE_BOSS.equals(c.getString("filename"))) continue;
+            for (Quest q : chapitre.getQuests()) {
+                String st = f.getTranslationManager().getStringTranslation(q, "fr_fr", dev.ftb.mods.ftbquests.quest.translation.TranslationKey.QUEST_SUBTITLE)
+                        .or(() -> f.getTranslationManager().getStringTranslation(q, "en_us", dev.ftb.mods.ftbquests.quest.translation.TranslationKey.QUEST_SUBTITLE))
+                        .orElse("");
+                var mm = PALIER.matcher(st);
+                int palier = mm.find() ? Integer.parseInt(mm.group(1)) : 0;
+                for (Task tache : q.getTasks()) {
+                    if (!(tache instanceof KillTask k)) continue;
+                    CompoundTag d = new CompoundTag();
+                    k.writeData(d, registres);
+                    ResourceLocation id = ResourceLocation.tryParse(d.getString("entity"));
+                    if (id == null || d.contains("entityTypeTag")) continue;
+                    BuiltInRegistries.ENTITY_TYPE.getOptional(id).ifPresent(type -> m.put(type, palier));
+                }
+            }
+        }
+        return Map.copyOf(m);
     }
 
     private static void tick(ServerTickEvent.Post e) {
