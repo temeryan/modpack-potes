@@ -24,6 +24,22 @@
   "alexsmobs:stink_bottle": [
    "Posé dans : Grand fort (Integrated Stronghold)."
   ],
+  "ancient_remnants:monolith_codex": [
+   "Livre des 6 monolithes et monuments anciens : une page par lieu (histoire + image).",
+   "Ajouter une page : Codex + Fragment de recherche dans la grille d'artisanat.",
+   "Près du Cœur ancestral flottant d'un lieu : bénédiction permanente, une seule à la fois.",
+   "Chasseur (badlands) : tirs jusqu'à +50 % selon la distance (64 blocs).",
+   "Guerrier (sommets enneigés) : corps à corps jusqu'à +50 % selon les monstres autour (12).",
+   "Sentinelle (océans froids) : jusqu'à −20 % de dégâts subis quand la vie est basse.",
+   "Cerisier : Régénération sous 1/3 de vie · Chêne (forêts) : récoltes doublées 1 fois sur 2 · Conifères (taïgas) : +3 blocs de portée.",
+   "Valeurs détaillées : survoler la bénédiction dans l'inventaire."
+  ],
+  "ancient_remnants:research_scrap": [
+   "Coffres des avant-postes de pillards : 1 chance sur 2.",
+   "Créatures tuées par un joueur : 0,2 % (page d'un lieu dont le biome est celui de la mort).",
+   "Avec le Codex du monolithe dans la grille : ajoute sa page au codex.",
+   "Sinon : 3 papiers."
+  ],
   "apothic_enchanting:music_disc_arcana": [
    "Lâché par : Creeper (~100 %)."
   ],
@@ -3690,6 +3706,22 @@
   ],
   "alexsmobs:stink_bottle": [
    "Placed in: Integrated Stronghold."
+  ],
+  "ancient_remnants:monolith_codex": [
+   "Book of the 6 ancient monoliths and monuments: one page per place (story + picture).",
+   "Add a page: Codex + Research Scrap in the crafting grid.",
+   "Near the floating Elderheart of a place: permanent blessing, only one at a time.",
+   "Hunter (badlands): shots up to +50 % by distance (64 blocks).",
+   "Warrior (snowy peaks): melee up to +50 % by mobs around (12).",
+   "Sentinel (cold oceans): up to −20 % damage taken at low health.",
+   "Cherry: Regeneration below 1/3 health · Oak (forests): crops doubled 1 in 2 · Conifer (taigas): +3 block reach.",
+   "Exact values: hover the blessing in the inventory."
+  ],
+  "ancient_remnants:research_scrap": [
+   "Pillager outpost chests: 1 in 2 chance.",
+   "Mobs killed by a player: 0.2 % (page of a place whose biome is where the mob died).",
+   "With the Monolith Codex in the crafting grid: adds its page to the codex.",
+   "Otherwise: 3 paper."
   ],
   "apothic_enchanting:music_disc_arcana": [
    "Dropped by: Creeper (~100 %)."

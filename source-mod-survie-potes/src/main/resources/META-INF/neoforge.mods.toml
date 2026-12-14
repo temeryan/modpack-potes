@@ -8,7 +8,7 @@ version="${version}"
 displayName="Survie entre potes"
 authors="temeryan"
 displayURL="https://github.com/temeryan/modpack-potes"
-description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Villages : maisons du prêtre (Iron's Spellbooks), du charpentier (Sawmill) et More Villagers aussi dans les villages de Towns and Towers, au plus 1 prêtre et 1 charpentier par village. Quêtes (FTB Quests) : l'infobulle d'une quête dit quels joueurs l'ont déjà validée (la progression reste personnelle). Magie (Iron's Spells) : sort de Sang « Invocation : destrier squelette » (monture morte-vivante, coûte 1 cœur). Apotheosis : le palier du monde suit la dimension (Nether = Ascension, End = Apogée, ailleurs Havre), sans écran de choix. Briquet infernal : le Nether est verrouillé, seul ce briquet (3 fragments de boss Cataclysm + briquet d'amadou, 4 utilisations) ouvre un portail. JEI : pages d'information (où miner chaque minerai, quel boss lâche quel objet). Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
+description='''Petites règles du modpack « Survie entre potes ». Butin partagé : sur un même coffre Lootr, les objets de valeur (minerais, lingots, gemmes, essence arcanique, objets à affixes d'Apotheosis) sont réduits pour les joueurs suivants (100 / 75 / 50 / 30 %). Villages : maisons du prêtre (Iron's Spellbooks), du charpentier (Sawmill) et More Villagers aussi dans les villages de Towns and Towers, au plus 1 prêtre et 1 charpentier par village. Quêtes (FTB Quests) : l'infobulle d'une quête dit quels joueurs l'ont déjà validée (la progression reste personnelle). Magie (Iron's Spells) : sort de Sang « Invocation : destrier squelette » (monture morte-vivante, coûte 1 cœur). Apotheosis : le palier du monde suit la dimension (Nether = Ascension, End = Apogée, ailleurs Havre), sans écran de choix. Briquet infernal : le Nether est verrouillé, seul ce briquet (3 fragments de boss Cataclysm + briquet d'amadou, 1000 utilisations) ouvre un portail. JEI : pages d'information (où miner chaque minerai, quel boss lâche quel objet). Ancient Remnants : les bénédictions Chasseur, Guerrier et Sentinelle (inactives dans le mod d'origine) refaites et plafonnées (+50 % / +50 % / −20 %), infobulles des 6 bénédictions, fragments de recherche dans les coffres d'avant-postes de pillards (1 chance sur 2). Sources : dossier source-mod-survie-potes/ du dépôt (MIT).'''
 # Mixin sur Lootr : chargé seulement si Lootr est installé (sans Lootr, le mod ne fait rien et ne plante pas).
 [[mixins]]
 config="survie_potes.mixins.json"
@@ -20,6 +20,10 @@ config="survie_potes.villages.mixins.json"
 [[mixins]]
 config="survie_potes.quetes.mixins.json"
 requiredMods=["ftbquests"]
+# Ancient Remnants : ses calculs de bénédictions de combat rendus inertes (nous les refaisons) : chargé seulement si le mod est là.
+[[mixins]]
+config="survie_potes.remnants.mixins.json"
+requiredMods=["ancient_remnants"]
 [[accessTransformers]]
 file="META-INF/accesstransformer.cfg"
 [[dependencies.survie_potes]]
@@ -64,3 +68,9 @@ type="optional"
 versionRange="*"
 ordering="NONE"
 side="CLIENT"
+[[dependencies.survie_potes]]
+modId="ancient_remnants"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="BOTH"

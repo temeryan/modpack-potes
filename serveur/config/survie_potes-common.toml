@@ -97,7 +97,7 @@
 	message = true
 
 #Briquet infernal (décision du créateur 2026-12-11) : le Nether est verrouillé. Un portail du Nether ne s'ouvre
-#que si le feu est posé par un Briquet infernal (3 fragments de boss Cataclysm + briquet d'amadou, 4 utilisations).
+#que si le feu est posé par un Briquet infernal (3 fragments de boss Cataclysm + briquet d'amadou, 1000 utilisations).
 #Briquet d'amadou, boule de feu, distributeur, propagation du feu, lave, foudre… : le cadre reste éteint.
 #Les portails de retour créés à l'arrivée dans une dimension et les portails déjà ouverts ne sont pas touchés.
 [briquet_infernal]
@@ -113,3 +113,27 @@
 	pioches_autorisees_seulement = true
 	#true = les minerais de zénalite résistent aux explosions (TNT, creepers…) : le bloc reste, comme les débris antiques.
 	resiste_aux_explosions = true
+
+#Bénédictions de combat d'Ancient Remnants (décision du créateur 2026-12-14, option B) : le mod d'origine ne les
+#applique pas (code mort sous NeoForge 1.21.1) ; notre mod les refait, plafonnées. Lu à chaque coup (pas besoin de redémarrer).
+#Chasseur (monolithe des badlands) : TIRS (flèches, carreaux, tridents ; pas les sorts) → bonus de dégâts selon la distance
+#  de la cible, courbe d'origine ramenée au plafond : 50 → +2 % à 16 blocs, +7 % à 32, +17 % à 48, +50 % à 64 et plus.
+#Guerrier (monolithe des sommets enneigés) : CORPS À CORPS (pas les sorts) → bonus selon le nombre de monstres hostiles
+#  à 12 blocs ou moins (sans vos invocations) : 50 → +2 % avec 3, +7 % avec 6, +17 % avec 9, +50 % avec 12 et plus.
+#Sentinelle (monolithe des océans froids) : dégâts SUBIS réduits selon la vie restante (après armure et enchantements) :
+#  20 → −5 % à 50 % de vie, −12 % à 25 %, −20 % à 10 % ou moins (ligne droite entre ces points, 0 à pleine vie).
+[benedictions]
+	#false = aucune des 3 bénédictions de combat ne fait rien (comme le mod d'origine).
+	activer = true
+	#Chasseur : bonus maximal (%) des tirs, atteint à 64 blocs (l'original : 100).
+	# Default: 50
+	# Range: 0 ~ 100
+	chasseur_max_pourcent = 50
+	#Guerrier : bonus maximal (%) au corps à corps, atteint avec 12 monstres autour (l'original : 100).
+	# Default: 50
+	# Range: 0 ~ 100
+	guerrier_max_pourcent = 50
+	#Sentinelle : réduction maximale (%) des dégâts subis, atteinte à 10 % de vie ou moins.
+	# Default: 20
+	# Range: 0 ~ 80
+	sentinelle_max_pourcent = 20

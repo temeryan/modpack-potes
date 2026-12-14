@@ -23,7 +23,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette », palier du monde Apotheosis selon la dimension, Briquet infernal (verrou du Nether), pages d'information JEI (dont où obtenir chaque objet ; /survie_potes echanges export relève les vrais échanges), zénalite minable seulement avec les Forges de Cataclysm. */
+/** « Survie entre potes » : petites règles propres au modpack : butin partagé (Lootr), maisons d'autres mods dans les villages, « qui a validé » dans le livre de quêtes, sort Iron's « Invocation : destrier squelette », palier du monde Apotheosis selon la dimension, Briquet infernal (verrou du Nether), pages d'information JEI (dont où obtenir chaque objet ; /survie_potes echanges export relève les vrais échanges), zénalite minable seulement avec les Forges de Cataclysm, bénédictions de combat d'Ancient Remnants refaites (plafonnées) + fragments de recherche dans les avant-postes. */
 @Mod(SurviePotes.MODID)
 public final class SurviePotes {
     public static final String MODID = "survie_potes";
@@ -41,6 +41,7 @@ public final class SurviePotes {
                 // palier imposé par le serveur : pas d'écran de choix du palier (Ctrl+T) ni de tutoriel ; aucune touche modifiée (1.7.2)
                 NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.PaliersClient::ouverture);
             }
+            if (ModList.get().isLoaded("ancient_remnants")) NeoForge.EVENT_BUS.addListener(fr.survie.potes.client.BenedictionsClient::infobulle);
         }
         NeoForge.EVENT_BUS.addListener(SurviePotes::commandes);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaisonsVillages::injecter);
@@ -62,6 +63,10 @@ public final class SurviePotes {
         else LOG.info("Survie entre potes : sort « destrier squelette » inactif (Iron's Spells absent)");
         if (ModList.get().isLoaded("apotheosis")) fr.survie.potes.paliers.PaliersApotheosis.brancher();
         else LOG.info("Survie entre potes : palier du monde selon la dimension inactif (Apotheosis absent)");
+        if (ModList.get().isLoaded("ancient_remnants")) {
+            fr.survie.potes.benedictions.Benedictions.brancher();
+            NeoForge.EVENT_BUS.addListener(SurviePotes::verifierRemnants);
+        } else LOG.info("Survie entre potes : bénédictions de combat inactives (Ancient Remnants absent)");
         if (ModList.get().isLoaded("lootr")) verifierBranchement();
         else LOG.info("Survie entre potes : butin partagé inactif (Lootr absent)");
     }
@@ -99,6 +104,19 @@ public final class SurviePotes {
             LOG.error("Survie entre potes : mixin NON appliqué à JigsawPlacement$Placer : pas de plafond par village");
         } catch (Throwable t) {
             LOG.error("Survie entre potes : impossible de vérifier le plafond de maisons par village", t);
+        }
+    }
+
+    /** Vérifie que les calculs de combat d'Ancient Remnants sont bien neutralisés (pas de double bonus avec les nôtres). */
+    private static void verifierRemnants(ServerStartedEvent e) {
+        try {
+            Class<?> c = Class.forName("dev.obscuria.ancient_remnants.common.effect.BlessingEffect$Companion", false, SurviePotes.class.getClassLoader());
+            int n = 0;
+            for (var m : c.getDeclaredMethods()) if (m.getName().startsWith("handler$") && m.getName().contains("survie_potes$")) n++;
+            if (n == 2) LOG.info("Survie entre potes : calculs de combat d'Ancient Remnants neutralisés (2 crochets), nos bénédictions seules comptent");
+            else LOG.error("Survie entre potes : mixin NON appliqué à Ancient Remnants ({} crochet(s) sur 2) : vérifier qu'il n'y a pas de double bonus", n);
+        } catch (Throwable t) {
+            LOG.error("Survie entre potes : impossible de vérifier la neutralisation d'Ancient Remnants", t);
         }
     }
 

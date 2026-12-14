@@ -20,5 +20,18 @@
   "item.survie_potes.givre_coeur_revenant": "Revenant's Frostheart",
   "item.survie_potes.givre_coeur_revenant.origine": "Dropped by the Aptrgangr (frosted prison, snowy plains)",
   "item.survie_potes.fragment.usage": "Infernal Lighter fragment",
-  "survie_potes.briquet.refus": "The portal rejects this flame: an Infernal Lighter is needed."
+  "survie_potes.briquet.refus": "The portal rejects this flame: an Infernal Lighter is needed.",
+  "survie_potes.benediction.hunter_instincts.1": "Shots (arrows, bolts, tridents): up to +%s %% damage depending on distance",
+  "survie_potes.benediction.hunter_instincts.2": "+%s %% at 16 blocks · +%s %% at 32 · +%s %% at 48 · +%s %% at 64 or more (not spells)",
+  "survie_potes.benediction.warrior_wrath.1": "Melee: up to +%s %% damage depending on hostile mobs within 12 blocks",
+  "survie_potes.benediction.warrior_wrath.2": "+%s %% with 3 mobs · +%s %% with 6 · +%s %% with 9 · +%s %% with 12 or more (not spells)",
+  "survie_potes.benediction.sentinel_aegis.1": "Damage taken is reduced as your health drops",
+  "survie_potes.benediction.sentinel_aegis.2": "−%s %% at half health · −%s %% at a quarter · −%s %% at 10 %% health or less",
+  "survie_potes.benediction.desperate_vitality.1": "Below a third of your health: Regeneration I for 10 s",
+  "survie_potes.benediction.desperate_vitality.2": "(given again when it ends, as long as health stays low)",
+  "survie_potes.benediction.architect_reach.1": "+3 blocks of reach to place and break blocks",
+  "survie_potes.benediction.architect_reach.2": "(attack reach is unchanged)",
+  "survie_potes.benediction.bountiful_harvest.1": "Breaking a fully grown crop (wheat, carrots, nether wart…):",
+  "survie_potes.benediction.bountiful_harvest.2": "1 in 2 chance to harvest twice",
+  "survie_potes.benediction.permanente": "Monolith blessing: permanent, only one at a time (another one replaces it)"
 }

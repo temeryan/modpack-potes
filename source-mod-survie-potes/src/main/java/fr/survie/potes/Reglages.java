@@ -30,6 +30,10 @@ public final class Reglages {
     public static final ModConfigSpec.BooleanValue VERROU_PORTAIL;
     public static final ModConfigSpec.BooleanValue ZENALITE_PIOCHES;
     public static final ModConfigSpec.BooleanValue ZENALITE_EXPLOSIONS;
+    public static final ModConfigSpec.BooleanValue BENEDICTIONS_ACTIVER;
+    public static final ModConfigSpec.IntValue CHASSEUR_MAX;
+    public static final ModConfigSpec.IntValue GUERRIER_MAX;
+    public static final ModConfigSpec.IntValue SENTINELLE_MAX;
 
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes, blocs de stockage. */
     /** Défaut (créateur, 2026-12-09) : essence arcanique + minerais, matériaux bruts, lingots, gemmes et leurs blocs.
@@ -156,6 +160,24 @@ public final class Reglages {
                             .define("pioches_autorisees_seulement", true);
         ZENALITE_EXPLOSIONS = b.comment("true = les minerais de zénalite résistent aux explosions (TNT, creepers…) : le bloc reste, comme les débris antiques.")
                                .define("resiste_aux_explosions", true);
+        b.pop();
+        b.comment("Bénédictions de combat d'Ancient Remnants (décision du créateur 2026-12-14, option B) : le mod d'origine ne les",
+                  "applique pas (code mort sous NeoForge 1.21.1) ; notre mod les refait, plafonnées. Lu à chaque coup (pas besoin de redémarrer).",
+                  "Chasseur (monolithe des badlands) : TIRS (flèches, carreaux, tridents ; pas les sorts) → bonus de dégâts selon la distance",
+                  "  de la cible, courbe d'origine ramenée au plafond : 50 → +2 % à 16 blocs, +7 % à 32, +17 % à 48, +50 % à 64 et plus.",
+                  "Guerrier (monolithe des sommets enneigés) : CORPS À CORPS (pas les sorts) → bonus selon le nombre de monstres hostiles",
+                  "  à 12 blocs ou moins (sans vos invocations) : 50 → +2 % avec 3, +7 % avec 6, +17 % avec 9, +50 % avec 12 et plus.",
+                  "Sentinelle (monolithe des océans froids) : dégâts SUBIS réduits selon la vie restante (après armure et enchantements) :",
+                  "  20 → −5 % à 50 % de vie, −12 % à 25 %, −20 % à 10 % ou moins (ligne droite entre ces points, 0 à pleine vie).")
+         .push("benedictions");
+        BENEDICTIONS_ACTIVER = b.comment("false = aucune des 3 bénédictions de combat ne fait rien (comme le mod d'origine).")
+                                .define("activer", true);
+        CHASSEUR_MAX = b.comment("Chasseur : bonus maximal (%) des tirs, atteint à 64 blocs (l'original : 100).")
+                        .defineInRange("chasseur_max_pourcent", 50, 0, 100);
+        GUERRIER_MAX = b.comment("Guerrier : bonus maximal (%) au corps à corps, atteint avec 12 monstres autour (l'original : 100).")
+                        .defineInRange("guerrier_max_pourcent", 50, 0, 100);
+        SENTINELLE_MAX = b.comment("Sentinelle : réduction maximale (%) des dégâts subis, atteinte à 10 % de vie ou moins.")
+                          .defineInRange("sentinelle_max_pourcent", 20, 0, 80);
         b.pop();
         SPEC = b.build();
     }

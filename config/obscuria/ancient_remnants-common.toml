@@ -1,0 +1,47 @@
+#=========[ Ancient Remnants Common Config ]=========
+# Please prefer editing the config through the in-game 
+# configuration screen (available via the mods list),
+# as it includes many hints and quality-of-life improvements.
+#====================================================
+# Default: 100
+# Range: > 0
+hunter_monolith_placement_spacing = 40
+# Default: 20
+# Range: > 0
+hunter_monolith_placement_separation = 12
+hunter_monolith_biomes = ["#minecraft:is_badlands"]
+# Default: 100
+# Range: > 0
+warrior_monolith_placement_spacing = 40
+# Default: 20
+# Range: > 0
+warrior_monolith_placement_separation = 12
+warrior_monolith_biomes = ["minecraft:ice_spikes", "minecraft:frozen_peaks", "minecraft:jagged_peaks", "minecraft:snowy_slopes", "minecraft:grove"]
+# Default: 100
+# Range: > 0
+sentinel_monolith_placement_spacing = 40
+# Default: 20
+# Range: > 0
+sentinel_monolith_placement_separation = 12
+sentinel_monolith_biomes = ["minecraft:deep_frozen_ocean", "minecraft:frozen_ocean", "minecraft:deep_cold_ocean", "minecraft:cold_ocean"]
+# Default: 100
+# Range: > 0
+cherry_monument_placement_spacing = 40
+# Default: 20
+# Range: > 0
+cherry_monument_placement_separation = 12
+cherry_monument_biomes = ["minecraft:cherry_grove", "minecraft:meadow", "minecraft:flower_forest"]
+# Default: 100
+# Range: > 0
+oakwood_monument_placement_spacing = 40
+# Default: 20
+# Range: > 0
+oakwood_monument_placement_separation = 12
+oakwood_monument_biomes = ["#minecraft:is_forest"]
+# Default: 100
+# Range: > 0
+coniferous_monument_placement_spacing = 40
+# Default: 20
+# Range: > 0
+coniferous_monument_placement_separation = 12
+coniferous_monument_biomes = ["#minecraft:is_taiga"]

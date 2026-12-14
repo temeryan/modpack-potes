@@ -1,0 +1,9 @@
+{
+  "entity.ancient_remnants.elderheart": "Cœur ancestral",
+  "effect.ancient_remnants.sentinel_aegis": "Égide de la sentinelle",
+  "effect.ancient_remnants.bountiful_harvest": "Récolte abondante",
+  "structure.ancient_remnants.sentinel_monolith": "Monolithe de la sentinelle",
+  "config.ancient_remnants.category.placement_biomes": "Biomes",
+  "config.ancient_remnants.option.sentinel_monolith_biomes": "Biomes du monolithe de la sentinelle",
+  "config.ancient_remnants.option.sentinel_monolith_biomes.desc": "Biomes ou tags de biomes où les monolithes de la sentinelle peuvent apparaître. Équivaut à modifier le tag de biome correspondant via un datapack."
+}

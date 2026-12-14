@@ -51,6 +51,10 @@ file = "config/morevillagers-common.toml"
 hash = "aac99d38bdfa4aba35d61ad7b52d50055e30fe27ea43ee965c8af1ae584e5dc0"
 
 [[files]]
+file = "config/obscuria/ancient_remnants-common.toml"
+hash = "479e8bf475d7847fcbf30959f256d5d934d0d87c1874a6e0a60f1ae0cdce2e8e"
+
+[[files]]
 file = "config/openpartiesandclaims-server.toml"
 hash = "dc424c0681bb9fb02de5e85f3b351d236aaff6794ed5b3ab1c3dba48278b98f2"
 
@@ -82,6 +86,11 @@ metafile = true
 [[files]]
 file = "mods/amendments.pw.toml"
 hash = "ccbb234dc2884ceec2d68f5b376b620fa6a761dba6371f0b64efb073bca9f94b"
+metafile = true
+
+[[files]]
+file = "mods/ancient-remnants.pw.toml"
+hash = "db0001882963da83b811339a87b4ec47ac6644be32a98d6e0a5c5dfa5af25c67"
 metafile = true
 
 [[files]]
@@ -551,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "25f2a9024f3a8bf4b74dab69c743f014e3e31b3211596f74b9d9ea1a638ededc"
+hash = "9b71cb61254f3b8ebee4ca8f92d60d88bee492109574bf25a64deda5b6a8a48f"
 metafile = true
 
 [[files]]
@@ -823,6 +832,10 @@ metafile = true
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/aces_spell_utils/lang/fr_fr.json"
 hash = "de858a302eac70b7c56d5ae1810a894883a09c6c16eb6a71276856e39e0eee2c"
+
+[[files]]
+file = "resourcepacks/survie_potes_traductions/assets/ancient_remnants/lang/fr_fr.json"
+hash = "35f4a853c1c04d5950760d2526868c6e101752a251d402bd2434434601413669"
 
 [[files]]
 file = "resourcepacks/survie_potes_traductions/assets/apotheosis/lang/fr_fr.json"
