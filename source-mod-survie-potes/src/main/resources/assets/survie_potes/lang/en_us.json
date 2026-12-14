@@ -40,5 +40,6 @@
   "survie_potes.benediction.architect_reach.2": "(attack reach is unchanged)",
   "survie_potes.benediction.bountiful_harvest.1": "Breaking a fully grown crop (wheat, carrots, nether wart…):",
   "survie_potes.benediction.bountiful_harvest.2": "1 in 2 chance to harvest twice",
-  "survie_potes.benediction.permanente": "Monolith blessing: permanent, only one at a time (another one replaces it)"
+  "survie_potes.benediction.permanente": "Monolith blessing: permanent, only one at a time (another one replaces it)",
+  "ui.survie_potes.type_invocation": "Type: summon (benefits from Summon Damage)"
 }

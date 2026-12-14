@@ -115,6 +115,7 @@ public class SortAptrgangr extends AbstractSpell {
         float p = getSpellPower(spellLevel, caster);
         return List.of(
                 Component.translatable("ui.survie_potes.sort_de_glace").withColor(COULEUR_GLACE),
+                Component.translatable("ui.survie_potes.type_invocation").withColor(0xC9A0FF), // les « dégâts des invocations » d'Iron's s'appliquent
                 Component.translatable("ui.irons_spellbooks.summon_count", 1),
                 Component.translatable("ui.survie_potes.aptrgangr.puissance", Math.round(p)),
                 Component.translatable("ui.survie_potes.aptrgangr.vie", Utils.stringTruncation(StatsAptrgangr.vie(p), 1)),

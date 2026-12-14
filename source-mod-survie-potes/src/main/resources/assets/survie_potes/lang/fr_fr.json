@@ -40,5 +40,6 @@
   "survie_potes.benediction.architect_reach.2": "(la portée des coups ne change pas)",
   "survie_potes.benediction.bountiful_harvest.1": "Culture mûre cassée (blé, carottes, verrues du Nether…) :",
   "survie_potes.benediction.bountiful_harvest.2": "1 chance sur 2 de récolter deux fois",
-  "survie_potes.benediction.permanente": "Bénédiction d'un monolithe : permanente, une seule à la fois (une autre la remplace)"
+  "survie_potes.benediction.permanente": "Bénédiction d'un monolithe : permanente, une seule à la fois (une autre la remplace)",
+  "ui.survie_potes.type_invocation": "Type : invocation (profite des dégâts des invocations)"
 }
