@@ -49,6 +49,7 @@ public final class SurviePotes {
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.echanges.Echanges::tick);
         NeoForge.EVENT_BUS.addListener(SurviePotes::verifierPlafond);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.invocations.InvocationsLoyales::arrivee);
+        if (ModList.get().isLoaded("curios")) NeoForge.EVENT_BUS.addListener(fr.survie.potes.bagues.BaguesUniques::peutEquiper);
         bus.addListener(QuiAValide::enregistrer);
         fr.survie.potes.briquet.ObjetsBriquet.brancher(bus);
         fr.survie.potes.zenalite.ButinZenalite.brancher(bus);

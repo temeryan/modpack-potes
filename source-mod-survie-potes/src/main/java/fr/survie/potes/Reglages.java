@@ -20,6 +20,7 @@ public final class Reglages {
     public static final ModConfigSpec.IntValue CHARPENTIER_MAX;
     public static final ModConfigSpec.DoubleValue MV_PART_TT;
     public static final ModConfigSpec.IntValue MV_MAX_MEME;
+    public static final ModConfigSpec.BooleanValue BAGUES_UNIQUES;
     public static final ModConfigSpec.BooleanValue INVOCATIONS_LOYALES;
     public static final ModConfigSpec.BooleanValue QUETES_QUI_A_VALIDE;
     public static final ModConfigSpec.BooleanValue QUETES_BOSS_DEJA_TUES;
@@ -123,6 +124,10 @@ public final class Reglages {
                   "donc elles attaquent les AUTRES joueurs. true = on retire ce ciblage : elles n'attaquent plus que ce",
                   "que leur invocateur attaque ou ce qui l'attaque, comme les invocations d'Iron's.").push("invocations");
         INVOCATIONS_LOYALES = b.define("corriger_cataclysm_spellbooks", true);
+        b.pop();
+        b.comment("Bagues (Curios) : les 4 emplacements de bague acceptent toutes les bagues (pack de données) ;",
+                  "true = on ne peut pas porter deux fois la même bague en même temps.").push("bagues");
+        BAGUES_UNIQUES = b.define("pas_deux_fois_la_meme", true);
         b.pop();
         b.comment("Livre de quêtes (FTB Quests) : la progression reste PERSONNELLE (chaque joueur sa propre équipe),",
                   "mais en survolant une quête on voit qui l'a déjà validée (« Validée par : … », tous les joueurs du serveur).").push("quetes");

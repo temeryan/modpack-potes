@@ -160,3 +160,8 @@
 	# Default: 14
 	# Range: 1 ~ 64
 	prix_emeraudes = 14
+
+#Bagues (Curios) : les 4 emplacements de bague acceptent toutes les bagues (pack de données) ;
+#true = on ne peut pas porter deux fois la même bague en même temps.
+[bagues]
+	pas_deux_fois_la_meme = true

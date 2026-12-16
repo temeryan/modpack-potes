@@ -564,7 +564,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "a5878fd930a13b1ff7832e3afda55b789f2297f95ad9a1a2db7f176260f115f1"
+hash = "baa19880309370fe873d50a5f11fdd6283ae4ac1f264f4b3b357098fd68a0afe"
 metafile = true
 
 [[files]]
@@ -734,6 +734,14 @@ hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/cataclysm/curios/slots/talisman.json"
 hash = "e8768724e92ddb12cbb1de65165a158106a617371fdf3f47efe85c3256df44d3"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/curios/tags/item/ring.json"
+hash = "1a212021e7561e8e2ed43f6b17dfba66981b95c9675f841712d395dc7eede201"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/curios/tags/item/rings.json"
+hash = "3bb1547845efc8572e4d908f32b896dd22522f525abc41014661142c3cd8d644"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/endersdelight/recipe/chorus_pie_slice.json"
