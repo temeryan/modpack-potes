@@ -732,6 +732,10 @@ file = "moonlight-global-datapacks/survie_potes_regles/data/botanypots/recipe/fa
 hash = "76958093f7cdcca39a1a0bd18ff0d53e208d5c677315bfb6e19f270d2a8505a5"
 
 [[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/cataclysm/curios/slots/talisman.json"
+hash = "e8768724e92ddb12cbb1de65165a158106a617371fdf3f47efe85c3256df44d3"
+
+[[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/endersdelight/recipe/chorus_pie_slice.json"
 hash = "888fcb241c47f45132ba03120bf6ababe781781acff57db2c2ca21c35ff4dbd7"
 
