@@ -784,6 +784,10 @@ file = "moonlight-global-datapacks/survie_potes_regles/data/hazennstuff/neoforge
 hash = "3367bf330abe76375c6367e37b144e1990154206688af56bdd8ca17005f5c9f7"
 
 [[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/hazennstuff/recipe/crafting/materials/divine_mold.json"
+hash = "82f7fd5b642e3589a37c264c9df764d35049656d5380a1d5a5b4c92344251e10"
+
+[[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/minecraft/tags/block/incorrect_for_diamond_tool.json"
 hash = "b86e4088ae555179f83d4abe5c7ee1a421c15e42925a6ce8d38ba935401596cd"
 
