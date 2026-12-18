@@ -18,6 +18,10 @@ file = "config/ftbquests/quests/chapters/gros_boss.snbt"
 hash = "94089cba6b86799224864da5b09db8fc90d15452bf429d2da26aa80254fa5a96"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/guides.snbt"
+hash = "4a8f3635cc4f989ead71b4fd4890ce699b1d5b08048535f3a00eb55719120468"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/paliers_du_monde.snbt"
 hash = "5f2bd53802191ce87dcbb826b4c48370de21015eaf419fc82ef712275222227f"
 
@@ -27,11 +31,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "abf2070e6160f293b14547263dc9ae8fd3d8f6e8b32877f90dc399f2d6f81fcb"
+hash = "6a5aaa55638d53c2e8a8463ca3acdf6d6ede619c043bfcc8ab7de9cd7e1fba74"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "e77c7613047abcc16fe758bff15964f995bae4a6cd773a1ef12a93837efe38d9"
+hash = "254259d693c218fee3ec1954b09659380c4b8dba538bff89506de679058e4263"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
