@@ -87,5 +87,21 @@
   "survie_potes.table_runes.carnet": "The recipe book is coming soon.",
   "survie_potes.table_runes.sans_parchemin": "Place a spell scroll in the centre.",
   "survie_potes.table_runes.sans_runes": "Place runes in the sockets.",
-  "survie_potes.table_runes.inconnue": "No known recipe matches these runes."
+  "survie_potes.table_runes.inconnue": "No known recipe matches these runes.",
+  "item.survie_potes.rune_naissante": "Nascent Rune",
+  "item.survie_potes.rune_naissante.usage": "Dipped in any ink in the Alchemist Cauldron, always becomes a primordial rune",
+  "survie_potes.chaudron.reussite": "The ink took hold: %s!",
+  "survie_potes.chaudron.echec": "The ink didn't take… the stone stays blank.",
+  "spell.survie_potes.sanctuaire_celeste": "Celestial Sanctuary",
+  "spell.survie_potes.sanctuaire_celeste.guide": "Runic spell. Lays a holy circle on the ground: inside it, only you can fly freely, slower than in creative. Radius (10 blocks) and height grow with holy power only. Drains mana every second while active; recast to end it.",
+  "ui.survie_potes.sanctuaire.zone": "Zone: radius %s, height %s",
+  "ui.survie_potes.sanctuaire.entretien": "Upkeep: %s mana/s",
+  "ui.survie_potes.sanctuaire.runique": "Runic spell: only holy power counts",
+  "survie_potes.sanctuaire.trop_loin": "Too far from the sanctuary: it fades.",
+  "survie_potes.sanctuaire.plus_de_mana": "Out of mana: the sanctuary fades.",
+  "survie_potes.table_runes.niveau_max": "The scroll must be at maximum level.",
+  "survie_potes.table_runes.reussite": "The runes awaken: %s",
+  "survie_potes.table_runes.carnet_vide": "Your book is empty: no runic recipe discovered.",
+  "survie_potes.table_runes.carnet_titre": "Discovered runic recipes:",
+  "survie_potes.recette.sanctuaire_celeste": "Celestial Sanctuary — Angel Wings (max level) + Zenith, Gravity, Breath, Dawn"
 }

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "survie_potes:rune_u"
+    },
+    {
+      "item": "survie_potes:rune_u"
+    },
+    {
+      "item": "survie_potes:rune_u"
+    }
+  ],
+  "result": {
+    "id": "survie_potes:rune_naissante",
+    "count": 1
+  }
+}

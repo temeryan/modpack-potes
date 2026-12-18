@@ -36,12 +36,19 @@ public final class Runes {
     static final DeferredRegister<BlockEntityType<?>> ENTITES = DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, SurviePotes.MODID);
     static final DeferredRegister<MenuType<?>> MENUS = DeferredRegister.create(Registries.MENU, SurviePotes.MODID);
     static final DeferredRegister<CreativeModeTab> ONGLETS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, SurviePotes.MODID);
+    static final DeferredRegister<net.minecraft.core.particles.ParticleType<?>> PARTICULES = DeferredRegister.create(Registries.PARTICLE_TYPE, SurviePotes.MODID);
+
+    /** Symbole de rune qui flotte et respire dans la zone d'un sort runique (couleur de l'école). */
+    public static final DeferredHolder<net.minecraft.core.particles.ParticleType<?>, net.minecraft.core.particles.SimpleParticleType> PARTICULE_RUNE =
+            PARTICULES.register("rune_flottante", () -> new net.minecraft.core.particles.SimpleParticleType(true));
 
     public static final List<DeferredItem<RuneOriginelle>> RUNES = new ArrayList<>();
     static {
         for (char l : LETTRES.toCharArray())
             RUNES.add(OBJETS.register("rune_" + l, () -> new RuneOriginelle(l, new Item.Properties().stacksTo(16).rarity(Rarity.UNCOMMON))));
     }
+
+    public static final DeferredItem<RuneNaissante> RUNE_NAISSANTE = OBJETS.register("rune_naissante", () -> new RuneNaissante(new Item.Properties().stacksTo(16).rarity(Rarity.RARE)));
 
     public static final DeferredBlock<TableRunesBloc> TABLE = BLOCS.register("table_runes", () -> new TableRunesBloc(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(3.5f, 1200f).requiresCorrectToolForDrops()
@@ -60,6 +67,7 @@ public final class Runes {
             .icon(() -> new ItemStack(RUNES.get('o' - 'a').get()))
             .displayItems((p, out) -> {
                 out.accept(TABLE_OBJET.get());
+                out.accept(RUNE_NAISSANTE.get());
                 for (DeferredItem<RuneOriginelle> r : RUNES) out.accept(r.get());
             }).build());
 
@@ -69,7 +77,18 @@ public final class Runes {
         ENTITES.register(bus);
         MENUS.register(bus);
         ONGLETS.register(bus);
-        if (FMLEnvironment.dist.isClient()) fr.survie.potes.runes.client.RunesClient.brancher(bus);
+        PARTICULES.register(bus);
+        boolean irons = net.neoforged.fml.ModList.get().isLoaded("irons_spellbooks");
+        if (irons) {
+            // chaudron d'Iron's (rune vierge → rune originelle) + sort runique « Sanctuaire céleste » (zones, réseau)
+            net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ChaudronRunes::clic);
+            fr.survie.potes.runes.sanctuaire.Sanctuaires.brancher();
+            bus.addListener(fr.survie.potes.runes.sanctuaire.SanctuaireData::enregistrer);
+        }
+        if (FMLEnvironment.dist.isClient()) {
+            fr.survie.potes.runes.client.RunesClient.brancher(bus);
+            if (irons) fr.survie.potes.runes.sanctuaire.client.RenduSanctuaire.brancher();
+        }
     }
 
     private Runes() {}

@@ -37,6 +37,9 @@ public final class MagieIrons {
     public static final Supplier<AbstractSpell> SORT_APTRGANGR = ModList.get().isLoaded("cataclysm_spellbooks")
             ? SORTS.register("summon_aptrgangr", SortAptrgangr::new) : null;
 
+    /** Premier sort runique (table des runes originelles) : « Sanctuaire céleste », école Sacrée. */
+    public static final Supplier<AbstractSpell> SORT_SANCTUAIRE = SORTS.register("sanctuaire_celeste", fr.survie.potes.runes.sanctuaire.SortSanctuaireCeleste::new);
+
     private MagieIrons() {}
 
     public static void brancher(IEventBus bus) {

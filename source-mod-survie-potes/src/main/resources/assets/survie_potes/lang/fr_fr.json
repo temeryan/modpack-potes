@@ -87,5 +87,21 @@
   "survie_potes.table_runes.carnet": "Le carnet des recettes arrive bientôt.",
   "survie_potes.table_runes.sans_parchemin": "Pose un parchemin de sort au centre.",
   "survie_potes.table_runes.sans_runes": "Pose des runes dans les alvéoles.",
-  "survie_potes.table_runes.inconnue": "Aucune recette connue ne correspond à ces runes."
+  "survie_potes.table_runes.inconnue": "Aucune recette connue ne correspond à ces runes.",
+  "item.survie_potes.rune_naissante": "Rune naissante",
+  "item.survie_potes.rune_naissante.usage": "Plongée dans n'importe quelle encre du chaudron d'alchimiste, devient à coup sûr une rune originelle",
+  "survie_potes.chaudron.reussite": "L'encre a pris : %s !",
+  "survie_potes.chaudron.echec": "L'encre n'a pas pris… la pierre reste vierge.",
+  "spell.survie_potes.sanctuaire_celeste": "Sanctuaire céleste",
+  "spell.survie_potes.sanctuaire_celeste.guide": "Sort runique. Déploie au sol un cercle sacré : à l'intérieur, vous seul pouvez voler librement, plus lentement qu'en créatif. Le rayon (10 blocs) et la hauteur grandissent avec la puissance sacrée seulement. Coûte du mana chaque seconde tant qu'il est actif ; relancez le sort pour l'éteindre.",
+  "ui.survie_potes.sanctuaire.zone": "Zone : rayon %s, hauteur %s",
+  "ui.survie_potes.sanctuaire.entretien": "Entretien : %s mana/s",
+  "ui.survie_potes.sanctuaire.runique": "Sort runique : seule la puissance sacrée compte",
+  "survie_potes.sanctuaire.trop_loin": "Trop loin du sanctuaire : il se dissipe.",
+  "survie_potes.sanctuaire.plus_de_mana": "Plus assez de mana : le sanctuaire se dissipe.",
+  "survie_potes.table_runes.niveau_max": "Le parchemin doit être au niveau maximal.",
+  "survie_potes.table_runes.reussite": "Les runes s'éveillent : %s",
+  "survie_potes.table_runes.carnet_vide": "Ton carnet est vide : aucune recette runique découverte.",
+  "survie_potes.table_runes.carnet_titre": "Recettes runiques découvertes :",
+  "survie_potes.recette.sanctuaire_celeste": "Sanctuaire céleste — Ailes d'ange (niveau max) + Zénith, Gravité, Souffle, Aube"
 }

@@ -68,12 +68,16 @@ public class TableRunesMenu extends AbstractContainerMenu {
 
     @Override
     public boolean clickMenuButton(Player joueur, int id) {
+        if (joueur.level().isClientSide) return true;
+        boolean irons = net.neoforged.fml.ModList.get().isLoaded("irons_spellbooks");
         String cle;
-        if (id == BOUTON_LIVRE) cle = "survie_potes.table_runes.carnet";
-        else if (table.inv.getStackInSlot(TableRunesEntite.CENTRE).isEmpty()) cle = "survie_potes.table_runes.sans_parchemin";
+        if (id == BOUTON_LIVRE) {
+            if (irons) { RecettesRunes.carnet(joueur); return true; }
+            cle = "survie_potes.table_runes.carnet";
+        } else if (table.inv.getStackInSlot(TableRunesEntite.CENTRE).isEmpty()) cle = "survie_potes.table_runes.sans_parchemin";
         else if (!table.aDesRunes()) cle = "survie_potes.table_runes.sans_runes";
-        else cle = "survie_potes.table_runes.inconnue";
-        joueur.displayClientMessage(Component.translatable(cle).withStyle(ChatFormatting.LIGHT_PURPLE), true);
+        else cle = irons ? RecettesRunes.marteau(table, joueur) : "survie_potes.table_runes.inconnue";
+        if (cle != null) joueur.displayClientMessage(Component.translatable(cle).withStyle(ChatFormatting.LIGHT_PURPLE), true);
         return true;
     }
 }
