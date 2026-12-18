@@ -31,11 +31,12 @@ public final class InvocationsLoyales {
             if (retirer) n[0]++;
             return retirer;
         });
+        int aligne = ComportementInvocations.aligner(m);   // suivre en priorité faible + « protéger le maître »
         LivingEntity cible = m.getTarget();
         if (n[0] > 0 && cible instanceof Player) m.setTarget(null);  // cible choisie avant (rechargement) : on repart de zéro
         if (n[0] > 0 && !dejaDit) {  // une fois par lancement : preuve dans le log que la correction agit
             dejaDit = true;
-            SurviePotes.LOG.info("Invocations de Cataclysm Spellbooks corrigées (ex. {} : {} ciblage(s) d'origine retiré(s))", m.getType(), n[0]);
+            SurviePotes.LOG.info("Invocations de Cataclysm Spellbooks corrigées (ex. {} : {} ciblage(s) d'origine retiré(s), {} comportement(s) alignés sur Iron's)", m.getType(), n[0], aligne);
         }
     }
 }
