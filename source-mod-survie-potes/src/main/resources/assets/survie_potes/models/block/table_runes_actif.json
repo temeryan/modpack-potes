@@ -3,7 +3,7 @@
   "textures": {
     "particle": "survie_potes:block/table_runes_dessus_actif",
     "dessus": "survie_potes:block/table_runes_dessus_actif",
-    "dessous": "survie_potes:block/table_runes_dessous",
+    "dessous": "survie_potes:block/table_runes_dessous_actif",
     "nord": "survie_potes:block/table_runes_nord_actif",
     "est": "survie_potes:block/table_runes_est_actif",
     "sud": "survie_potes:block/table_runes_sud_actif",
