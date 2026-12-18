@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "actif=false": {
+      "model": "survie_potes:block/table_runes"
+    },
+    "actif=true": {
+      "model": "survie_potes:block/table_runes_actif"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "survie_potes:block/table_runes_dessus",
+    "dessus": "survie_potes:block/table_runes_dessus",
+    "dessous": "survie_potes:block/table_runes_dessous",
+    "nord": "survie_potes:block/table_runes_nord",
+    "est": "survie_potes:block/table_runes_est",
+    "sud": "survie_potes:block/table_runes_sud",
+    "ouest": "survie_potes:block/table_runes_ouest"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#dessous",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#dessus"
+        },
+        "north": {
+          "texture": "#nord",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#sud",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#ouest",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#est",
+          "cullface": "east"
+        }
+      }
+    }
+  ]
+}
