@@ -91,6 +91,8 @@ public final class Runes {
             bus.addListener(fr.survie.potes.runes.sanctuaire.SanctuaireData::enregistrer);
             fr.survie.potes.runes.teleportation.Charges.brancher();
             fr.survie.potes.runes.savoir.Savoir.brancher();
+            fr.survie.potes.runes.ygg.Jardins.brancher();
+            bus.addListener(fr.survie.potes.runes.ygg.Jardins::enregistrer);
             bus.addListener(fr.survie.potes.runes.savoir.Savoir::enregistrer);
             bus.addListener(fr.survie.potes.runes.teleportation.Charges::enregistrer);
         }
@@ -99,6 +101,7 @@ public final class Runes {
             if (irons) {
                 fr.survie.potes.runes.sanctuaire.client.RenduSanctuaire.brancher();
                 fr.survie.potes.runes.teleportation.client.RenduCharges.brancher();
+                fr.survie.potes.runes.ygg.client.RenduJardins.brancher();
             }
         }
     }

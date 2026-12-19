@@ -13,7 +13,8 @@ import net.minecraft.resources.ResourceLocation;
 public final class SortsRuniques {
     public static final Set<ResourceLocation> IDS = Set.of(
             ResourceLocation.fromNamespaceAndPath("survie_potes", "sanctuaire_celeste"),
-            ResourceLocation.fromNamespaceAndPath("survie_potes", "teleportation_runique"));
+            ResourceLocation.fromNamespaceAndPath("survie_potes", "teleportation_runique"),
+            ResourceLocation.fromNamespaceAndPath("survie_potes", "jardin_ygg"));
     public static final String MARQUE = "survie_potes.marque_runique";
 
     public static boolean estRunique(ResourceLocation id) { return id != null && IDS.contains(id); }

@@ -43,6 +43,9 @@ public final class MagieIrons {
     /** Deuxième sort runique : « Téléportation runique », école de l'Ender (charge maintenue). */
     public static final Supplier<AbstractSpell> SORT_TELEPORTATION = SORTS.register("teleportation_runique", fr.survie.potes.runes.teleportation.SortTeleportationRunique::new);
 
+    /** Troisième sort runique : « Jardin d'Ygg », école de la Nature (cercle de confort au-dessus de la base). */
+    public static final Supplier<AbstractSpell> SORT_YGG = SORTS.register("jardin_ygg", fr.survie.potes.runes.ygg.SortJardinYgg::new);
+
     private MagieIrons() {}
 
     public static void brancher(IEventBus bus) {

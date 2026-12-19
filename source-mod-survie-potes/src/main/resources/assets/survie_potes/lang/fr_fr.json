@@ -152,7 +152,7 @@
   "survie_potes.livre.sanctuaire_celeste.2": "Rayon : 10 × puiss. sacrée",
   "survie_potes.livre.sanctuaire_celeste.3": "Mana : 10/s, +2,5 par bloc",
   "survie_potes.livre.sanctuaire_celeste.4": "de rayon au-delà de 10",
-  "survie_potes.livre.sanctuaire_celeste.5": "Vol pour tous · +7/s par invité",
+  "survie_potes.livre.sanctuaire_celeste.5": "Vol pour tous, +7/s/invité",
   "survie_potes.livre.teleportation_runique.1": "Sort runique · Ender",
   "survie_potes.livre.teleportation_runique.2": "Distance : 16 + 12/s × puiss. Ender",
   "survie_potes.livre.teleportation_runique.3": "Mana : 20/s, +4/s chaque seconde",
@@ -170,5 +170,17 @@
   "survie_potes.savoir.alveole.9": "en haut à gauche",
   "jei.survie_potes.notes.info": "Enclume arcanique : Livre Enchaîné + rune naissante → Notes de savoir runique. Clic droit sur les notes : un morceau de savoir au hasard s'inscrit dans le grand livre de la table des runes (la 1re note d'un sort donne sa première page, indispensable pour le lancer).",
   "jei.survie_potes.livre_enchaine.info": "Trouvé dans les coffres : bibliothèques de la Citadelle perdue, coffres rares d'Iron's Spells (5 %), structures de Cataclysm (2 %), avant-postes de pillards (5 %). À délier à l'Enclume arcanique avec une rune naissante.",
-  "ui.survie_potes.sanctuaire.invites": "+%s mana/s par autre joueur dans le cercle"
+  "ui.survie_potes.sanctuaire.invites": "+%s mana/s par autre joueur dans le cercle",
+  "spell.survie_potes.jardin_ygg": "Jardin d'Ygg",
+  "spell.survie_potes.jardin_ygg.guide": "Sort runique. Ouvre un immense cercle au-dessus de vous : dessous, aucun monstre hostile n'apparaît, les plantes poussent plus vite, on se régénère doucement et on ne prend aucun dégât de chute. Le rayon (32 blocs) et la pousse grandissent avec la puissance de nature seulement ; plus le cercle est grand, plus il est haut et plus il coûte de mana chaque seconde. Relancez le sort pour l'éteindre.",
+  "ui.survie_potes.ygg.zone": "Rayon : %s blocs",
+  "ui.survie_potes.ygg.pousse": "Pousse des plantes : ×%s",
+  "ui.survie_potes.ygg.entretien": "Entretien : %s mana/s",
+  "ui.survie_potes.ygg.runique": "Sort runique : seule la puissance de nature compte",
+  "survie_potes.ygg.plus_de_mana": "Plus assez de mana : le Jardin d'Ygg se referme.",
+  "survie_potes.livre.jardin_ygg.1": "Sort runique · Nature",
+  "survie_potes.livre.jardin_ygg.2": "Rayon : 32 × puiss. nature",
+  "survie_potes.livre.jardin_ygg.3": "Mana : 4/s × (rayon/32)²",
+  "survie_potes.livre.jardin_ygg.4": "Pousse ×2 à ×3, régén.",
+  "survie_potes.livre.jardin_ygg.5": "Ni monstres ni chute"
 }

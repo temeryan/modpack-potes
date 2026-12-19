@@ -41,7 +41,9 @@ public final class RecettesRunes {
             // Zénith en haut, Souffle à droite, Aube en bas, Gravité à gauche (boussole céleste)
             new Recette("sanctuaire_celeste", SpellRegistry.ANGEL_WINGS_SPELL, "angel_wing", pos(0, 'z', 3, 's', 5, 'a', 7, 'g'), MagieIrons.SORT_SANCTUAIRE, 5),
             // Passage en haut, Nexus en bas, Voile / Lien, Infini / Flux de part et d'autre (symétrique)
-            new Recette("teleportation_runique", SpellRegistry.TELEPORT_SPELL, "teleport", pos(0, 'p', 2, 'v', 3, 'i', 5, 'x', 7, 'f', 8, 'l'), MagieIrons.SORT_TELEPORTATION, 5));
+            new Recette("teleportation_runique", SpellRegistry.TELEPORT_SPELL, "teleport", pos(0, 'p', 2, 'v', 3, 'i', 5, 'x', 7, 'f', 8, 'l'), MagieIrons.SORT_TELEPORTATION, 5),
+            // pentagone : Ygg en haut, puis Souffle, Aube, Cycle, Harmonie
+            new Recette("jardin_ygg", SpellRegistry.OAKSKIN_SPELL, "oakskin", pos(0, 'y', 2, 's', 4, 'a', 6, 'c', 8, 'h'), MagieIrons.SORT_YGG, 5));
 
     public static Recette parCle(String cle) {
         for (Recette r : TOUTES) if (r.cle().equals(cle)) return r;
