@@ -132,15 +132,22 @@ public final class Charges {
             p.level().playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.FIRE_EXTINGUISH, SoundSource.PLAYERS, 0.5F, 1.4F);
             return;
         }
-        // dernière vérification complète jusqu'à la distance chargée (ce qui n'a pas encore été vérifié)
-        if (c.obstacle == Double.MAX_VALUE) { double o = obstacle(p, c.depart, c.dir, c.verifie, c.distance); if (o >= 0) c.obstacle = o; }
-        double d = Math.min(c.distance, c.obstacle) - 1.0;
+        // au relâchement : vérification COMPLÈTE dans la direction finale (le regard a pu bouger pendant la charge)
+        c.depart = p.getEyePosition(); c.dir = p.getLookAngle();
+        double o = obstacle(p, c.depart, c.dir, 0, c.distance);
+        double d = (o >= 0 ? o : c.distance) - 0.7;
         if (d < 1) return;
-        Vec3 oeil = c.depart.add(c.dir.scale(d));
-        Vec3 pieds = oeil.subtract(0, p.getEyeHeight(), 0);
-        // place libre pour le corps : on recule le long du regard s'il le faut (jamais dans un mur)
-        for (int i = 0; i < 12 && !libre(p, pieds); i++) { d -= 0.5; pieds = c.depart.add(c.dir.scale(d)).subtract(0, p.getEyeHeight(), 0); }
-        if (!libre(p, pieds)) return;
+        // place pour le corps : au point visé, on essaie d'abord d'y mettre les yeux, puis on remonte le corps (jusqu'à poser les
+        // pieds sur le sol devant le mur) ; si rien ne va, on recule le long du regard. Jamais dans un mur ni dans le sol.
+        Vec3 pieds = null;
+        for (double recul = 0; recul <= 8 && pieds == null; recul += 0.5) {
+            Vec3 point = c.depart.add(c.dir.scale(Math.max(0.5, d - recul)));
+            for (double dy = -p.getEyeHeight(); dy <= 1.01 && pieds == null; dy += 0.25) {
+                Vec3 essai = point.add(0, dy, 0);
+                if (libre(p, essai)) pieds = essai;
+            }
+        }
+        if (pieds == null) return;
         ServerLevel sl = p.serverLevel();
         Vec3 avant = p.position();
         p.stopRiding();

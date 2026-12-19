@@ -91,7 +91,7 @@
   "survie_potes.chaudron.reussite": "The ink took hold: %s!",
   "survie_potes.chaudron.echec": "The ink didn't take… the stone stays blank.",
   "spell.survie_potes.sanctuaire_celeste": "Celestial Sanctuary",
-  "spell.survie_potes.sanctuaire_celeste.guide": "Runic spell. Lays a holy circle on the ground: inside it, only you can fly freely, slower than in creative. Radius (10 blocks) and height grow with holy power only. Drains mana every second while active; recast to end it.",
+  "spell.survie_potes.sanctuaire_celeste.guide": "Runic spell. Lays a holy circle on the ground: every player inside can fly freely, slower than in creative. Radius (10 blocks) and height grow with holy power only. Costs the caster mana every second, more for each other player inside; recast to end it.",
   "ui.survie_potes.sanctuaire.zone": "Zone: radius %s, height %s",
   "ui.survie_potes.sanctuaire.entretien": "Upkeep: %s mana/s",
   "ui.survie_potes.sanctuaire.runique": "Runic spell: only holy power counts",
@@ -152,7 +152,7 @@
   "survie_potes.livre.sanctuaire_celeste.2": "Radius: 10 × holy power",
   "survie_potes.livre.sanctuaire_celeste.3": "Mana: 10/s, +2.5 per block",
   "survie_potes.livre.sanctuaire_celeste.4": "of radius beyond 10",
-  "survie_potes.livre.sanctuaire_celeste.5": "Flight for you only · 20 s cooldown",
+  "survie_potes.livre.sanctuaire_celeste.5": "Flight for all · +7/s per guest",
   "survie_potes.livre.teleportation_runique.1": "Runic spell · Ender",
   "survie_potes.livre.teleportation_runique.2": "Distance: 16 + 12/s × ender power",
   "survie_potes.livre.teleportation_runique.3": "Mana: 20/s, +4/s each second",
@@ -169,5 +169,6 @@
   "survie_potes.savoir.alveole.8": "left, upper",
   "survie_potes.savoir.alveole.9": "top left",
   "jei.survie_potes.notes.info": "Arcane Anvil: Chained Book + nascent rune → Runic Knowledge Notes. Right-click the notes: a random piece of knowledge is written in the rune table's great book (a spell's 1st note gives its first page, needed to cast it).",
-  "jei.survie_potes.livre_enchaine.info": "Found in chests: Lost Citadel bookshelves, Iron's Spells rare chests (5%), Cataclysm structures (2%), pillager outposts (5%). Unbind it at the Arcane Anvil with a nascent rune."
+  "jei.survie_potes.livre_enchaine.info": "Found in chests: Lost Citadel bookshelves, Iron's Spells rare chests (5%), Cataclysm structures (2%), pillager outposts (5%). Unbind it at the Arcane Anvil with a nascent rune.",
+  "ui.survie_potes.sanctuaire.invites": "+%s mana/s per other player in the circle"
 }

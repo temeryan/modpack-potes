@@ -62,6 +62,7 @@ public class SortSanctuaireCeleste extends AbstractSpell {
         return List.of(
                 Component.translatable("ui.survie_potes.sanctuaire.zone", Utils.stringTruncation(r, 1), Utils.stringTruncation(2 * r, 1)),
                 Component.translatable("ui.survie_potes.sanctuaire.entretien", Utils.stringTruncation(Sanctuaires.entretien(r), 1)),
+                Component.translatable("ui.survie_potes.sanctuaire.invites", Utils.stringTruncation(Sanctuaires.PAR_INVITE, 0)),
                 Component.translatable("ui.survie_potes.sanctuaire.runique"));
     }
 

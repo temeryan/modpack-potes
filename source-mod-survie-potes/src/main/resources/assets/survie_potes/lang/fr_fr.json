@@ -91,7 +91,7 @@
   "survie_potes.chaudron.reussite": "L'encre a pris : %s !",
   "survie_potes.chaudron.echec": "L'encre n'a pas pris… la pierre reste vierge.",
   "spell.survie_potes.sanctuaire_celeste": "Sanctuaire céleste",
-  "spell.survie_potes.sanctuaire_celeste.guide": "Sort runique. Déploie au sol un cercle sacré : à l'intérieur, vous seul pouvez voler librement, plus lentement qu'en créatif. Le rayon (10 blocs) et la hauteur grandissent avec la puissance sacrée seulement. Coûte du mana chaque seconde tant qu'il est actif ; relancez le sort pour l'éteindre.",
+  "spell.survie_potes.sanctuaire_celeste.guide": "Sort runique. Déploie au sol un cercle sacré : tous les joueurs à l'intérieur peuvent voler librement, plus lentement qu'en créatif. Le rayon (10 blocs) et la hauteur grandissent avec la puissance sacrée seulement. Coûte du mana chaque seconde au lanceur, plus pour chaque autre joueur présent ; relancez le sort pour l'éteindre.",
   "ui.survie_potes.sanctuaire.zone": "Zone : rayon %s, hauteur %s",
   "ui.survie_potes.sanctuaire.entretien": "Entretien : %s mana/s",
   "ui.survie_potes.sanctuaire.runique": "Sort runique : seule la puissance sacrée compte",
@@ -152,7 +152,7 @@
   "survie_potes.livre.sanctuaire_celeste.2": "Rayon : 10 × puiss. sacrée",
   "survie_potes.livre.sanctuaire_celeste.3": "Mana : 10/s, +2,5 par bloc",
   "survie_potes.livre.sanctuaire_celeste.4": "de rayon au-delà de 10",
-  "survie_potes.livre.sanctuaire_celeste.5": "Vol pour vous seul · Recharge 20 s",
+  "survie_potes.livre.sanctuaire_celeste.5": "Vol pour tous · +7/s par invité",
   "survie_potes.livre.teleportation_runique.1": "Sort runique · Ender",
   "survie_potes.livre.teleportation_runique.2": "Distance : 16 + 12/s × puiss. Ender",
   "survie_potes.livre.teleportation_runique.3": "Mana : 20/s, +4/s chaque seconde",
@@ -169,5 +169,6 @@
   "survie_potes.savoir.alveole.8": "à gauche, en haut",
   "survie_potes.savoir.alveole.9": "en haut à gauche",
   "jei.survie_potes.notes.info": "Enclume arcanique : Livre Enchaîné + rune naissante → Notes de savoir runique. Clic droit sur les notes : un morceau de savoir au hasard s'inscrit dans le grand livre de la table des runes (la 1re note d'un sort donne sa première page, indispensable pour le lancer).",
-  "jei.survie_potes.livre_enchaine.info": "Trouvé dans les coffres : bibliothèques de la Citadelle perdue, coffres rares d'Iron's Spells (5 %), structures de Cataclysm (2 %), avant-postes de pillards (5 %). À délier à l'Enclume arcanique avec une rune naissante."
+  "jei.survie_potes.livre_enchaine.info": "Trouvé dans les coffres : bibliothèques de la Citadelle perdue, coffres rares d'Iron's Spells (5 %), structures de Cataclysm (2 %), avant-postes de pillards (5 %). À délier à l'Enclume arcanique avec une rune naissante.",
+  "ui.survie_potes.sanctuaire.invites": "+%s mana/s par autre joueur dans le cercle"
 }

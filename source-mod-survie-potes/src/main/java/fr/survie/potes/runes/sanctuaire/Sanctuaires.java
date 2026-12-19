@@ -32,11 +32,13 @@ import net.neoforged.neoforge.network.PacketDistributor;
  * Zones du Sanctuaire céleste (côté serveur). Règles (créateur 2026-12-19) :
  * rayon = 10 blocs × puissance sacrée (la puissance de sort générale ne compte pas), hauteur = 2 × rayon, sans plafond ;
  * entretien = 10 mana/s + 2,5 par bloc de rayon au-delà de 10 (35/s à 200 %), régénération NORMALE (si elle suffit, on tient) ;
- * seul le lanceur vole, comme en créatif à 50 % de la vitesse ; fin : relancer le sort, mana insuffisant, mort, déconnexion,
+ * TOUS les joueurs dans le cercle volent (créateur 2026-12-20), comme en créatif à 50 % de la vitesse ; le lanceur paie
+ * +7 mana/s par AUTRE joueur présent dans le cercle ; fin : relancer le sort, mana insuffisant, mort, déconnexion,
  * changement de dimension, ou lanceur à plus de 16 blocs hors du cercle ; en sortant on reçoit 5 s de chute lente ; recharge 20 s.
  */
 public final class Sanctuaires {
     public static final int COULEUR_SACREE = 0xFFE196;
+    public static final float PAR_INVITE = 7.0F;   // mana/s par autre joueur dans le cercle
     private static final float VITESSE_VOL = 0.025F, VITESSE_NORMALE = 0.05F;
     private static final String MARQUE_VOL = "survie_potes_vol_sanctuaire";
 
@@ -117,23 +119,34 @@ public final class Sanctuaires {
         p.onUpdateAbilities();
     }
 
+    private static boolean dedans(Zone z, ServerPlayer j) {
+        if (j.level().dimension() != z.dim) return false;
+        double dx = j.getX() - z.c.x, dz = j.getZ() - z.c.z;
+        return dx * dx + dz * dz <= z.rayon * z.rayon && j.getY() >= z.c.y - 2 && j.getY() <= z.c.y + z.hauteur;
+    }
+
     private static void tick(ServerTickEvent.Post e) {
         MinecraftServer srv = e.getServer();
         boolean seconde = srv.getTickCount() % 20 == 0;
-        Iterator<Map.Entry<UUID, Zone>> it = ZONES.entrySet().iterator();
+        java.util.Set<UUID> volent = new java.util.HashSet<>();
         java.util.List<ServerPlayer> aFermer = new java.util.ArrayList<>();
+        Iterator<Map.Entry<UUID, Zone>> it = ZONES.entrySet().iterator();
         while (it.hasNext()) {
             Zone z = it.next().getValue();
             ServerPlayer p = srv.getPlayerList().getPlayer(z.lanceur);
             if (p == null) { it.remove(); continue; }
             if (p.level().dimension() != z.dim || !p.isAlive()) { aFermer.add(p); continue; }
-            double dx = p.getX() - z.c.x, dz = p.getZ() - z.c.z, d = Math.sqrt(dx * dx + dz * dz);
-            if (d > z.rayon + 16) { p.displayClientMessage(Component.translatable("survie_potes.sanctuaire.trop_loin").withStyle(ChatFormatting.GOLD), true); aFermer.add(p); continue; }
-            boolean dedans = d <= z.rayon && p.getY() >= z.c.y - 2 && p.getY() <= z.c.y + z.hauteur;
-            if (dedans && !p.isCreative() && !p.isSpectator()) donnerVol(p); else retirerVol(p);
+            double dx = p.getX() - z.c.x, dz = p.getZ() - z.c.z;
+            if (Math.sqrt(dx * dx + dz * dz) > z.rayon + 16) { p.displayClientMessage(Component.translatable("survie_potes.sanctuaire.trop_loin").withStyle(ChatFormatting.GOLD), true); aFermer.add(p); continue; }
+            int invites = 0;
+            for (ServerPlayer j : srv.getPlayerList().getPlayers()) {
+                if (!dedans(z, j) || j.isSpectator()) continue;
+                volent.add(j.getUUID());
+                if (j != p && !j.isCreative()) invites++;
+            }
             if (seconde && !p.isCreative()) {
                 MagicData md = MagicData.getPlayerMagicData(p);
-                float cout = entretien(z.rayon);
+                float cout = entretien(z.rayon) + PAR_INVITE * invites;
                 if (md.getMana() < cout) {
                     p.displayClientMessage(Component.translatable("survie_potes.sanctuaire.plus_de_mana").withStyle(ChatFormatting.GOLD), true);
                     aFermer.add(p);
@@ -144,6 +157,11 @@ public final class Sanctuaires {
             }
         }
         for (ServerPlayer p : aFermer) fermer(p, true);
+        // vol : accordé à tout joueur dans un cercle encore ouvert, retiré (avec chute lente) à ceux qui en sont sortis
+        for (ServerPlayer j : srv.getPlayerList().getPlayers()) {
+            boolean dansUn = volent.contains(j.getUUID()) && ZONES.values().stream().anyMatch(z -> dedans(z, j));
+            if (dansUn && !j.isCreative() && !j.isSpectator()) donnerVol(j); else retirerVol(j);
+        }
     }
 
     private static void envoyerZones(ServerPlayer p) {

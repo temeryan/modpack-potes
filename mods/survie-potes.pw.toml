@@ -1,8 +1,8 @@
 name = "Survie entre potes"
-filename = "survie_potes-1.15.2.jar"
+filename = "survie_potes-1.15.3.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/temeryan/modpack-potes/main/mods-maison/survie_potes-1.15.2.jar"
+url = "https://raw.githubusercontent.com/temeryan/modpack-potes/main/mods-maison/survie_potes-1.15.3.jar"
 hash-format = "sha256"
-hash = "0785ade7bcda6e8a8e0f4d6dca74864ab21e5271b784261d768fe264d35ad66f"
+hash = "761b341ed4f6195d56afb8378117a2813fce4e12a8a60a743c6cf1bd0bcea16a"

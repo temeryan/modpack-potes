@@ -568,7 +568,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "cf443c86df2601817e3187f4f7b62f7b34f29d2e89d1c7d78ecdc6bdfc7577df"
+hash = "b170c7efc128b49cfe9a5a940489ef4c642d8ffecf073caec75a8de791df8541"
 metafile = true
 
 [[files]]
