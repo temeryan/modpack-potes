@@ -50,8 +50,9 @@ public final class RenduCharges {
             if (ent == null) continue;
             float t = Math.max(0, (temps - en.getValue()) / 20F);          // secondes de charge
             float eloigne = 1 - (float) Math.exp(-t / 8.0);                 // s'éloignent un peu, de moins en moins vite
-            float vitesse = 2F + t * 0.6F;                                   // degrés par tick, de plus en plus vite
-            float ang = temps * vitesse;
+            // rotation lente qui s'accélère doucement (créateur : « tourne trop vite ») : 5°/s au départ, au plus 25°/s
+            double e2 = Math.max(0, temps - en.getValue());               // ticks de charge ; vitesse = 0,25 → 1,25 °/tick en 20 s
+            float ang = (float) (e2 <= 400 ? 0.25 * e2 + e2 * e2 / 800.0 : 0.25 * e2 + 200 + (e2 - 400));
             float souffle = 0.7F + 0.3F * Mth.sin(temps * 0.2F);
             int a = (int) (200 * souffle * Math.min(1, t * 3 + 0.2F));
             Vec3 oeil = ent.getEyePosition(pt), f = ent.getViewVector(pt).normalize();

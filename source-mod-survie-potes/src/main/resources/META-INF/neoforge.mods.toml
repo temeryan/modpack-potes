@@ -24,6 +24,10 @@ requiredMods=["ftbquests"]
 [[mixins]]
 config="survie_potes.remnants.mixins.json"
 requiredMods=["ancient_remnants"]
+# Iron's Spells : sorts runiques sans niveau affiché (« Sort runique » au lieu de « Niveau 1 ») — client, seulement si Iron's est là.
+[[mixins]]
+config="survie_potes.irons.mixins.json"
+requiredMods=["irons_spellbooks"]
 [[accessTransformers]]
 file="META-INF/accesstransformer.cfg"
 [[dependencies.survie_potes]]

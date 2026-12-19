@@ -139,5 +139,7 @@
   "ui.survie_potes.teleportation.distance": "Distance: 16 blocks + %s blocks/s of charge",
   "ui.survie_potes.teleportation.mana": "Mana: 20/s, +4/s each second of charge",
   "ui.survie_potes.teleportation.runique": "Runic spell: only ender power counts",
-  "survie_potes.recette.teleportation_runique": "Runic Teleportation — Teleport (max level) + Passage, Veil, Nexus, Infinity, Bond, Flow"
+  "survie_potes.recette.teleportation_runique": "Runic Teleportation — Teleport (max level) + Passage, Veil, Nexus, Infinity, Bond, Flow",
+  "survie_potes.sort_runique": "Runic spell",
+  "survie_potes.marque_runique": "runic"
 }

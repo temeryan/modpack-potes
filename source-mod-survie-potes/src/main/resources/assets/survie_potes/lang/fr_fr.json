@@ -139,5 +139,7 @@
   "ui.survie_potes.teleportation.distance": "Distance : 16 blocs + %s blocs/s de charge",
   "ui.survie_potes.teleportation.mana": "Mana : 20/s, +4/s chaque seconde de charge",
   "ui.survie_potes.teleportation.runique": "Sort runique : seule la puissance de l'Ender compte",
-  "survie_potes.recette.teleportation_runique": "Téléportation runique — Téléportation (niveau max) + Passage, Voile, Nexus, Infini, Lien, Flux"
+  "survie_potes.recette.teleportation_runique": "Téléportation runique — Téléportation (niveau max) + Passage, Voile, Nexus, Infini, Lien, Flux",
+  "survie_potes.sort_runique": "Sort runique",
+  "survie_potes.marque_runique": "runique"
 }

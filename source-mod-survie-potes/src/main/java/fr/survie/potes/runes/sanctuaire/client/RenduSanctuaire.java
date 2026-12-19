@@ -28,7 +28,7 @@ import org.joml.Matrix4f;
  */
 public final class RenduSanctuaire {
     private static final ResourceLocation[] COUCHES = {tex("exterieur"), tex("milieu"), tex("centre")};
-    private static final float[] VITESSES = {0.10F, -0.20F, 0.30F};    // degrés par tick (sens opposés)
+    private static final float[] VITESSES = {0.05F, -0.10F, 0.15F};    // degrés par tick (sens opposés), lent
     private static final int TUILES = 8;
 
     private static ResourceLocation tex(String n) { return ResourceLocation.fromNamespaceAndPath(SurviePotes.MODID, "textures/misc/sanctuaire_" + n + ".png"); }
