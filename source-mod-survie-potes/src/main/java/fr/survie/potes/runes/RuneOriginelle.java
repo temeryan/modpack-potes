@@ -18,7 +18,7 @@ public class RuneOriginelle extends Item {
 
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext ctx, List<Component> lignes, TooltipFlag flag) {
-        lignes.add(Component.translatable("item.survie_potes.rune.lettre", String.valueOf(Character.toUpperCase(lettre))).withStyle(ChatFormatting.GRAY));
+        lignes.add(Component.translatable("item.survie_potes.rune_" + lettre + ".description").withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC));
         lignes.add(Component.translatable("item.survie_potes.rune.usage").withStyle(ChatFormatting.DARK_PURPLE));
     }
 }

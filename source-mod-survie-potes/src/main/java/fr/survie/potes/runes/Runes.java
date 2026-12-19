@@ -84,10 +84,15 @@ public final class Runes {
             net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ChaudronRunes::clic);
             fr.survie.potes.runes.sanctuaire.Sanctuaires.brancher();
             bus.addListener(fr.survie.potes.runes.sanctuaire.SanctuaireData::enregistrer);
+            fr.survie.potes.runes.teleportation.Charges.brancher();
+            bus.addListener(fr.survie.potes.runes.teleportation.Charges::enregistrer);
         }
         if (FMLEnvironment.dist.isClient()) {
             fr.survie.potes.runes.client.RunesClient.brancher(bus);
-            if (irons) fr.survie.potes.runes.sanctuaire.client.RenduSanctuaire.brancher();
+            if (irons) {
+                fr.survie.potes.runes.sanctuaire.client.RenduSanctuaire.brancher();
+                fr.survie.potes.runes.teleportation.client.RenduCharges.brancher();
+            }
         }
     }
 

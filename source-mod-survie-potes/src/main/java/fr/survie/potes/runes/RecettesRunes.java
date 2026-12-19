@@ -32,7 +32,8 @@ public final class RecettesRunes {
     private static final String CARNET = "survie_potes_recettes_runiques";
 
     static Recette[] recettes() {
-        return new Recette[]{ new Recette("sanctuaire_celeste", SpellRegistry.ANGEL_WINGS_SPELL, "zgsa", MagieIrons.SORT_SANCTUAIRE) };
+        return new Recette[]{ new Recette("sanctuaire_celeste", SpellRegistry.ANGEL_WINGS_SPELL, "zgsa", MagieIrons.SORT_SANCTUAIRE),
+                new Recette("teleportation_runique", SpellRegistry.TELEPORT_SPELL, "pvxilf", MagieIrons.SORT_TELEPORTATION) };
     }
 
     /** Marteau : renvoie la clé de message à afficher. */

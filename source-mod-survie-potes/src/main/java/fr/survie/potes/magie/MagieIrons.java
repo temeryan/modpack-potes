@@ -40,6 +40,9 @@ public final class MagieIrons {
     /** Premier sort runique (table des runes originelles) : « Sanctuaire céleste », école Sacrée. */
     public static final Supplier<AbstractSpell> SORT_SANCTUAIRE = SORTS.register("sanctuaire_celeste", fr.survie.potes.runes.sanctuaire.SortSanctuaireCeleste::new);
 
+    /** Deuxième sort runique : « Téléportation runique », école de l'Ender (charge maintenue). */
+    public static final Supplier<AbstractSpell> SORT_TELEPORTATION = SORTS.register("teleportation_runique", fr.survie.potes.runes.teleportation.SortTeleportationRunique::new);
+
     private MagieIrons() {}
 
     public static void brancher(IEventBus bus) {
