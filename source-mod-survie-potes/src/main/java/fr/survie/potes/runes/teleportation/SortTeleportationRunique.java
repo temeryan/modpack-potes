@@ -47,6 +47,8 @@ public class SortTeleportationRunique extends AbstractSpell {
     @Override public DefaultConfig getDefaultConfig() { return defaultConfig; }
     @Override public ResourceLocation getSpellResource() { return ID; }
     @Override public boolean allowLooting() { return false; }
+    /** Sort runique : il faut sa PREMIÈRE PAGE (Notes de savoir runique) pour le lancer — comme les sorts indicibles d'Iron's. */
+    @Override public boolean requiresLearning() { return true; }
     @Override public Optional<SoundEvent> getCastStartSound() { return Optional.of(SoundEvents.PORTAL_AMBIENT); }
 
     @Override

@@ -50,6 +50,10 @@ public final class Runes {
 
     public static final DeferredItem<RuneNaissante> RUNE_NAISSANTE = OBJETS.register("rune_naissante", () -> new RuneNaissante(new Item.Properties().stacksTo(16).rarity(Rarity.RARE)));
 
+    /** Notes de savoir runique (Livre Enchaîné + rune naissante à l'Enclume arcanique) : apparence du Livre Délivré d'Iron's. */
+    public static final DeferredItem<Item> NOTES_SAVOIR = OBJETS.register("notes_savoir_runique",
+            () -> new fr.survie.potes.runes.savoir.NotesSavoir(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC)));
+
     public static final DeferredBlock<TableRunesBloc> TABLE = BLOCS.register("table_runes", () -> new TableRunesBloc(
             BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(3.5f, 1200f).requiresCorrectToolForDrops()
                     .sound(SoundType.DEEPSLATE_BRICKS).noOcclusion()
@@ -68,6 +72,7 @@ public final class Runes {
             .displayItems((p, out) -> {
                 out.accept(TABLE_OBJET.get());
                 out.accept(RUNE_NAISSANTE.get());
+                out.accept(NOTES_SAVOIR.get());
                 for (DeferredItem<RuneOriginelle> r : RUNES) out.accept(r.get());
             }).build());
 
@@ -85,6 +90,8 @@ public final class Runes {
             fr.survie.potes.runes.sanctuaire.Sanctuaires.brancher();
             bus.addListener(fr.survie.potes.runes.sanctuaire.SanctuaireData::enregistrer);
             fr.survie.potes.runes.teleportation.Charges.brancher();
+            fr.survie.potes.runes.savoir.Savoir.brancher();
+            bus.addListener(fr.survie.potes.runes.savoir.Savoir::enregistrer);
             bus.addListener(fr.survie.potes.runes.teleportation.Charges::enregistrer);
         }
         if (FMLEnvironment.dist.isClient()) {

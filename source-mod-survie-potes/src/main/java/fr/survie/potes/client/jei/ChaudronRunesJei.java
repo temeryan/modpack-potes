@@ -67,6 +67,10 @@ public final class ChaudronRunesJei implements IModPlugin {
         }
         l.add(new Recette(new ItemStack(Runes.RUNE_NAISSANTE.get()), toutes, 100));
         reg.addRecipes(TYPE, l);
+        reg.addIngredientInfo(new ItemStack(Runes.NOTES_SAVOIR.get()), mezz.jei.api.constants.VanillaTypes.ITEM_STACK,
+                Component.translatable("jei.survie_potes.notes.info"));
+        reg.addIngredientInfo(new ItemStack(objet("irons_spellbooks:chained_book")), mezz.jei.api.constants.VanillaTypes.ITEM_STACK,
+                Component.translatable("jei.survie_potes.livre_enchaine.info"));
     }
 
     @Override

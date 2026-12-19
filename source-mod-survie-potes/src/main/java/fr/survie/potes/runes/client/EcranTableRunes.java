@@ -71,6 +71,11 @@ public class EcranTableRunes extends AbstractContainerScreen<TableRunesMenu> {
         @Override
         public void onPress() {
             Minecraft mc = Minecraft.getInstance();
+            if (id == TableRunesMenu.BOUTON_LIVRE && net.neoforged.fml.ModList.get().isLoaded("irons_spellbooks") && mc.player != null) {
+                mc.player.closeContainer();                     // on ferme proprement la table, puis on ouvre le grand livre
+                mc.setScreen(new fr.survie.potes.runes.savoir.client.EcranGrandLivre());
+                return;
+            }
             if (mc.gameMode != null) mc.gameMode.handleInventoryButtonClick(menu.containerId, id);
         }
 
