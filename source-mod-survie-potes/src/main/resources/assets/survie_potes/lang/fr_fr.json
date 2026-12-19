@@ -103,5 +103,10 @@
   "survie_potes.table_runes.reussite": "Les runes s'éveillent : %s",
   "survie_potes.table_runes.carnet_vide": "Ton carnet est vide : aucune recette runique découverte.",
   "survie_potes.table_runes.carnet_titre": "Recettes runiques découvertes :",
-  "survie_potes.recette.sanctuaire_celeste": "Sanctuaire céleste — Ailes d'ange (niveau max) + Zénith, Gravité, Souffle, Aube"
+  "survie_potes.recette.sanctuaire_celeste": "Sanctuaire céleste — Ailes d'ange (niveau max) + Zénith, Gravité, Souffle, Aube",
+  "jei.survie_potes.chaudron_runes": "Runes originelles",
+  "jei.survie_potes.chaudron_runes.hasard": "Une des 26 runes originelles, tirée au hasard",
+  "jei.survie_potes.chaudron_runes.chance": "Chance de réussite : %s %%",
+  "jei.survie_potes.chaudron_runes.echec": "Clic droit sur le chaudron. Échec : la pierre reste vierge, l'encre est perdue",
+  "jei.survie_potes.chaudron_runes.sur": "Clic droit sur le chaudron : réussit toujours, avec n'importe quelle encre"
 }

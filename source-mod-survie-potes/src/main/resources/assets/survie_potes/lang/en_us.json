@@ -103,5 +103,10 @@
   "survie_potes.table_runes.reussite": "The runes awaken: %s",
   "survie_potes.table_runes.carnet_vide": "Your book is empty: no runic recipe discovered.",
   "survie_potes.table_runes.carnet_titre": "Discovered runic recipes:",
-  "survie_potes.recette.sanctuaire_celeste": "Celestial Sanctuary — Angel Wings (max level) + Zenith, Gravity, Breath, Dawn"
+  "survie_potes.recette.sanctuaire_celeste": "Celestial Sanctuary — Angel Wings (max level) + Zenith, Gravity, Breath, Dawn",
+  "jei.survie_potes.chaudron_runes": "Primordial Runes",
+  "jei.survie_potes.chaudron_runes.hasard": "One of the 26 primordial runes, at random",
+  "jei.survie_potes.chaudron_runes.chance": "Success chance: %s %%",
+  "jei.survie_potes.chaudron_runes.echec": "Right-click the cauldron. On failure: the stone stays blank, the ink is lost",
+  "jei.survie_potes.chaudron_runes.sur": "Right-click the cauldron: always succeeds, with any ink"
 }
