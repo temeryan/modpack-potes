@@ -58,7 +58,17 @@ public final class Charges {
         @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
     }
 
+    /** Client → serveur : la touche de lancement a été relâchée (Iron's ne le signale pas pour ses touches de lancement rapide). */
+    public record Relache() implements CustomPacketPayload {
+        public static final Type<Relache> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(SurviePotes.MODID, "relache_teleportation"));
+        public static final StreamCodec<FriendlyByteBuf, Relache> CODEC = StreamCodec.unit(new Relache());
+        @Override public Type<? extends CustomPacketPayload> type() { return TYPE; }
+    }
+
     public static void enregistrer(RegisterPayloadHandlersEvent e) {
+        e.registrar("1").playToServer(Relache.TYPE, Relache.CODEC, (p, ctx) -> ctx.enqueueWork(() -> {
+            if (ctx.player() instanceof ServerPlayer sp && CHARGES.containsKey(sp.getUUID())) Utils.serverSideCancelCast(sp);   // → fin() : téléportation
+        }));
         e.registrar("1").playToClient(Paquet.TYPE, Paquet.CODEC, (p, ctx) -> ctx.enqueueWork(() -> {
             if (p.debut() < 0) CLIENT.remove(p.entite()); else CLIENT.put(p.entite(), p.debut());
         }));

@@ -88,8 +88,30 @@ public final class RenduCharges {
         }
     }
 
+    private static int relacheDepuis = 0;
+    private static boolean envoye = false;
+
+    /**
+     * Relâchement : Iron's arrête un sort maintenu quand on relâche le clic droit, mais PAS quand on l'a lancé avec une touche de
+     * lancement rapide. Tant que la Téléportation runique charge, on surveille donc toutes les touches de lancement : dès
+     * qu'aucune n'est plus enfoncée (2 ticks de suite), on prévient le serveur, qui déclenche la téléportation.
+     */
+    private static void surveillerTouche(Minecraft mc) {
+        boolean charge = io.redspace.ironsspellbooks.player.ClientMagicData.isCasting()
+                && String.valueOf(io.redspace.ironsspellbooks.player.ClientMagicData.getCastingSpellId()).endsWith("teleportation_runique");
+        if (!charge) { relacheDepuis = 0; envoye = false; return; }
+        boolean tenue = mc.options.keyUse.isDown() || io.redspace.ironsspellbooks.player.KeyMappings.SPELLBOOK_CAST_ACTIVE_KEYMAP.isDown();
+        for (var k : io.redspace.ironsspellbooks.player.KeyMappings.QUICK_CAST_MAPPINGS) tenue |= k.isDown();
+        relacheDepuis = tenue ? 0 : relacheDepuis + 1;
+        if (relacheDepuis >= 2 && !envoye) {
+            net.neoforged.neoforge.network.PacketDistributor.sendToServer(new Charges.Relache());
+            envoye = true;
+        }
+    }
+
     private static void particules(ClientTickEvent.Post e) {
         Minecraft mc = Minecraft.getInstance();
+        if (mc.player != null && !mc.isPaused()) surveillerTouche(mc);
         if (mc.level == null || mc.isPaused() || Charges.CLIENT.isEmpty()) return;
         for (var en : Charges.CLIENT.entrySet()) {
             Entity ent = mc.level.getEntity(en.getKey());
