@@ -46,8 +46,12 @@ public class EcranGrandLivre extends Screen {
 
     @Override public boolean isPauseScreen() { return false; }
 
+    /**
+     * Le fond de l'écran (assombri, SANS le flou de Minecraft 1.21 — sinon le livre lui-même était flou) puis le livre ;
+     * Screen.render dessine ensuite les boutons de page par-dessus.
+     */
     @Override
-    public void render(GuiGraphics g, int mx, int my, float pt) {
+    public void renderBackground(GuiGraphics g, int mx, int my, float pt) {
         renderTransparentBackground(g);
         Recette r = RecettesRunes.TOUTES.get(page);
         CompoundTag s = Savoir.CLIENT;
@@ -56,7 +60,6 @@ public class EcranGrandLivre extends Screen {
         if (titre) pages(g, r, s);
         String num = (page + 1) + " / " + RecettesRunes.TOUTES.size();
         g.drawString(font, num, x0 + L / 2 - font.width(num) / 2, y0 + H - 20, PALE, false);
-        super.render(g, mx, my, pt);
     }
 
     private void pages(GuiGraphics g, Recette r, CompoundTag s) {
