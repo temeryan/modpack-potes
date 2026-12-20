@@ -53,6 +53,7 @@ public final class SurviePotes {
         bus.addListener(QuiAValide::enregistrer);
         fr.survie.potes.briquet.ObjetsBriquet.brancher(bus);
         fr.survie.potes.runes.Runes.brancher(bus);
+        fr.survie.potes.supports.SupportsArmure.brancher();
         fr.survie.potes.zenalite.ButinZenalite.brancher(bus);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.briquet.VerrouPortail::portail);
         NeoForge.EVENT_BUS.addListener(fr.survie.potes.zenalite.PiochesZenalite::recolte);
