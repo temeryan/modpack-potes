@@ -172,7 +172,7 @@
   "jei.survie_potes.livre_enchaine.info": "Trouvé dans les coffres : bibliothèques de la Citadelle perdue, coffres rares d'Iron's Spells (5 %), structures de Cataclysm (2 %), avant-postes de pillards (5 %). À délier à l'Enclume arcanique avec une rune naissante.",
   "ui.survie_potes.sanctuaire.invites": "+%s mana/s par autre joueur dans le cercle",
   "spell.survie_potes.jardin_ygg": "Jardin d'Ygg",
-  "spell.survie_potes.jardin_ygg.guide": "Sort runique. Ouvre un immense cercle au-dessus de vous : dessous, aucun monstre hostile n'apparaît, les plantes poussent plus vite, on se régénère doucement et on ne prend aucun dégât de chute. Le rayon (32 blocs) et la pousse grandissent avec la puissance de nature seulement ; plus le cercle est grand, plus il est haut et plus il coûte de mana chaque seconde. Relancez le sort pour l'éteindre.",
+  "spell.survie_potes.jardin_ygg.guide": "Sort runique. Ouvre un immense cercle au-dessus de vous : dessous, aucun monstre hostile n'apparaît, les plantes poussent plus vite, la laine repousse plus vite, les animaux sont plus fertiles, on se régénère doucement et on ne prend aucun dégât de chute. Le rayon (32 blocs), la pousse, la laine et la fertilité grandissent avec la puissance de nature seulement ; plus le cercle est grand, plus il est haut et plus il coûte de mana chaque seconde. Relancez le sort pour l'éteindre.",
   "ui.survie_potes.ygg.zone": "Rayon : %s blocs",
   "ui.survie_potes.ygg.pousse": "Pousse des plantes : ×%s",
   "ui.survie_potes.ygg.entretien": "Entretien : %s mana/s",
@@ -182,5 +182,7 @@
   "survie_potes.livre.jardin_ygg.2": "Rayon : 32 × puiss. nature",
   "survie_potes.livre.jardin_ygg.3": "Mana : 4/s × (rayon/32)²",
   "survie_potes.livre.jardin_ygg.4": "Pousse ×2 à ×3, régén.",
-  "survie_potes.livre.jardin_ygg.5": "Ni monstres ni chute"
+  "survie_potes.livre.jardin_ygg.5": "Ni monstres ni chute",
+  "ui.survie_potes.ygg.elevage": "Laine et fertilité des animaux : ×%s",
+  "survie_potes.livre.jardin_ygg.6": "Laine, fertilité ×(1+0,25 P)"
 }

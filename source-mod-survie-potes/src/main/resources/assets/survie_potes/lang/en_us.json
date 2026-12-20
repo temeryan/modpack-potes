@@ -172,7 +172,7 @@
   "jei.survie_potes.livre_enchaine.info": "Found in chests: Lost Citadel bookshelves, Iron's Spells rare chests (5%), Cataclysm structures (2%), pillager outposts (5%). Unbind it at the Arcane Anvil with a nascent rune.",
   "ui.survie_potes.sanctuaire.invites": "+%s mana/s per other player in the circle",
   "spell.survie_potes.jardin_ygg": "Ygg's Garden",
-  "spell.survie_potes.jardin_ygg.guide": "Runic spell. Opens a huge circle above you: beneath it no hostile mob spawns, plants grow faster, you regenerate gently and take no fall damage. Radius (32 blocks) and growth scale with nature power only; the bigger the circle, the higher it sits and the more mana it costs each second. Recast to end it.",
+  "spell.survie_potes.jardin_ygg.guide": "Runic spell. Opens a huge circle above you: beneath it no hostile mob spawns, plants grow faster, wool regrows faster, animals are more fertile, you regenerate gently and take no fall damage. Radius (32 blocks), growth, wool and fertility scale with nature power only; the bigger the circle, the higher it sits and the more mana it costs each second. Recast to end it.",
   "ui.survie_potes.ygg.zone": "Radius: %s blocks",
   "ui.survie_potes.ygg.pousse": "Plant growth: ×%s",
   "ui.survie_potes.ygg.entretien": "Upkeep: %s mana/s",
@@ -182,5 +182,7 @@
   "survie_potes.livre.jardin_ygg.2": "Radius: 32 × nature power",
   "survie_potes.livre.jardin_ygg.3": "Mana: 4/s × (radius/32)²",
   "survie_potes.livre.jardin_ygg.4": "Growth ×2–×3, regen",
-  "survie_potes.livre.jardin_ygg.5": "No mobs, no falls"
+  "survie_potes.livre.jardin_ygg.5": "No mobs, no falls",
+  "ui.survie_potes.ygg.elevage": "Wool regrowth and animal fertility: ×%s",
+  "survie_potes.livre.jardin_ygg.6": "Wool, fertility ×(1+0.25 P)"
 }

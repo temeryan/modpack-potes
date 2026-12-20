@@ -51,14 +51,15 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
  * rayon 32 × P (sans plafond), cercle à 40 + rayon blocs au-dessus du point de lancement (≤ Y 318), pousse des plantes ×(1,5 + 0,5 P),
  * entretien 4 × (rayon / 32)² mana/s payé par le lanceur seul, tant qu'il est connecté, où qu'il soit.
  * Sous le cercle (toute la hauteur) : aucun monstre hostile n'apparaît naturellement (cages à monstres intactes), pousse accélérée,
- * régénération légère (½ cœur / 10 s, 1 saturation / 20 s), aucun dégât de chute. Un cercle par joueur, effets non cumulés.
+ * régénération légère (½ cœur / 10 s, 1 saturation / 20 s), aucun dégât de chute, laine qui repousse plus vite et animaux
+ * plus fertiles (délai entre deux reproductions plus court) : ×(1 + 0,25 P). Un cercle par joueur, effets non cumulés.
  */
 public final class Jardins {
     public static final int COULEUR = 0x96F082;
     public record Zone(int id, double x, double y, double z, float rayon, double hCercle) {}
 
-    private static final class J { final Zone z; final UUID lanceur; final ResourceKey<Level> dim; final float pousse;
-        J(Zone z, UUID l, ResourceKey<Level> d, float pousse) { this.z = z; lanceur = l; dim = d; this.pousse = pousse; } }
+    private static final class J { final Zone z; final UUID lanceur; final ResourceKey<Level> dim; final float pousse, elevage;
+        J(Zone z, UUID l, ResourceKey<Level> d, float pousse, float elevage) { this.z = z; lanceur = l; dim = d; this.pousse = pousse; this.elevage = elevage; } }
 
     private static final Map<UUID, J> JARDINS = new HashMap<>();
     public static final Map<Integer, Zone> CLIENT = new ConcurrentHashMap<>();
@@ -96,6 +97,8 @@ public final class Jardins {
     public static double puissance(ServerPlayer p) { return p.getAttributeValue(AttributeRegistry.NATURE_SPELL_POWER); }
     public static float rayon(double pnat) { return (float) (32 * pnat); }
     public static float pousse(double pnat) { return (float) (1.5 + 0.5 * pnat); }
+    /** laine et fertilité : +0,25 par tranche de 100 % de puissance de nature (créateur 2026-12-20) */
+    public static float elevage(double pnat) { return (float) (1 + 0.25 * pnat); }
     public static float entretien(float rayon) { return 4f * (rayon / 32f) * (rayon / 32f); }
     public static boolean actif(ServerPlayer p) { return JARDINS.containsKey(p.getUUID()); }
 
@@ -104,7 +107,7 @@ public final class Jardins {
         double pn = puissance(p); float r = rayon(pn);
         double h = Math.min(p.level().getMaxBuildHeight() - 2, p.getY() + 40 + r);
         Zone z = new Zone(prochainId++, p.getX(), p.getY(), p.getZ(), r, h);
-        JARDINS.put(p.getUUID(), new J(z, p.getUUID(), p.level().dimension(), pousse(pn)));
+        JARDINS.put(p.getUUID(), new J(z, p.getUUID(), p.level().dimension(), pousse(pn), elevage(pn)));
         PacketDistributor.sendToPlayersInDimension(p.serverLevel(), new Ajout(z));
         p.level().playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.AMETHYST_BLOCK_RESONATE, SoundSource.PLAYERS, 1.2F, 0.7F);
     }
@@ -176,7 +179,7 @@ public final class Jardins {
                 PacketDistributor.sendToPlayer(p, new SyncManaPacket(md));
             }
             ServerLevel lvl = srv.getLevel(j.dim);
-            if (lvl != null) pousser(lvl, j);
+            if (lvl != null) { pousser(lvl, j); if (t % 20 == 0) elever(lvl, j); }
         }
         for (ServerPlayer p : aFermer) fermer(p, true);
         // régénération légère des joueurs sous un cercle
@@ -219,6 +222,22 @@ public final class Jardins {
                     }
                 }
             }
+        }
+    }
+
+    /**
+     * Toutes les secondes : un mouton tondu sous le cercle a une chance en plus de retrouver sa laine (il « broute » plus souvent :
+     * vanilla ≈ 1 chance sur 1000 par tick pour un adulte) ; le délai d'un animal entre deux reproductions descend plus vite.
+     */
+    private static void elever(ServerLevel lvl, J j) {
+        double r = j.z.rayon(), bonus = j.elevage - 1;
+        if (bonus <= 0) return;
+        var boite = new net.minecraft.world.phys.AABB(j.z.x() - r, lvl.getMinBuildHeight(), j.z.z() - r, j.z.x() + r, lvl.getMaxBuildHeight(), j.z.z() + r);
+        for (var a : lvl.getEntitiesOfClass(net.minecraft.world.entity.animal.Animal.class, boite)) {
+            double dx = a.getX() - j.z.x(), dz = a.getZ() - j.z.z();
+            if (dx * dx + dz * dz > r * r) continue;
+            if (a instanceof net.minecraft.world.entity.animal.Sheep m && m.isSheared() && !m.isBaby() && lvl.random.nextDouble() < bonus * 20 / 1000.0) m.ate();
+            if (a.getAge() > 0) a.setAge(Math.max(0, a.getAge() - (int) Math.round(bonus * 20)));
         }
     }
 

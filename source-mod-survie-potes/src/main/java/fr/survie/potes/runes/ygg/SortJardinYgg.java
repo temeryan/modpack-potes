@@ -46,6 +46,7 @@ public class SortJardinYgg extends AbstractSpell {
         float r = Jardins.rayon(pn);
         return List.of(Component.translatable("ui.survie_potes.ygg.zone", Utils.stringTruncation(r, 0)),
                 Component.translatable("ui.survie_potes.ygg.pousse", Utils.stringTruncation(Jardins.pousse(pn), 1)),
+                Component.translatable("ui.survie_potes.ygg.elevage", Utils.stringTruncation(Jardins.elevage(pn), 2)),
                 Component.translatable("ui.survie_potes.ygg.entretien", Utils.stringTruncation(Jardins.entretien(r), 1)),
                 Component.translatable("ui.survie_potes.ygg.runique"));
     }
