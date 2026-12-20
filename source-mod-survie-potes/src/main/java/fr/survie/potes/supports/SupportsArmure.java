@@ -18,7 +18,7 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 /**
  * Supports d'armure (créateur 2026-12-20) :
  * - tous ont des bras, même ceux d'avant (Quark ne les donne qu'aux supports posés après lui) ;
- * - Maj + clic droit : on échange TOUT son équipement avec celui du support, comme un vrai équipement : 4 pièces d'armure,
+ * - Maj + clic droit : on échange son équipement avec celui du support (seulement les cases où il a quelque chose ; vide → tout) : 4 pièces d'armure,
  *   main droite (sceptre…), main gauche, et chaque emplacement Curios (bagues, collier, grimoire…) case par case ;
  * - clic droit avec un objet sur le BRAS GAUCHE du support : l'objet va dans sa main gauche (main vide : on la reprend) —
  *   sauf les curios, que Curious Armor Stands équipe dans leur emplacement.
@@ -68,20 +68,31 @@ public final class SupportsArmure {
         return gauche > 0.17 * k;
     }
 
+    /**
+     * Échange PARTIEL (créateur 2026-12-20) : seules les cases où le support a quelque chose s'échangent (il n'a qu'un grimoire et
+     * un sceptre → on n'échange que le grimoire et le sceptre, vos bagues restent sur vous). Support entièrement vide : on y
+     * dépose tout son équipement, sinon on ne pourrait jamais le remplir.
+     */
     private static void echanger(Player p, ArmorStand s) {
-        boolean echange = false;
+        boolean echange = false, tout = vide(s);
         for (EquipmentSlot sl : ARMURE) {
             ItemStack moi = p.getItemBySlot(sl), lui = s.getItemBySlot(sl);
-            if (moi.isEmpty() && lui.isEmpty()) continue;
+            if (lui.isEmpty() && (!tout || moi.isEmpty())) continue;
             if (!p.isCreative() && EnchantmentHelper.has(moi, net.minecraft.world.item.enchantment.EnchantmentEffectComponents.PREVENT_ARMOR_CHANGE)) continue;  // malédiction du lien
             p.setItemSlot(sl, lui); s.setItemSlot(sl, moi); echange = true;
         }
         ItemStack moiMain = p.getMainHandItem(), luiMain = s.getItemBySlot(EquipmentSlot.MAINHAND);
-        if (!moiMain.isEmpty() || !luiMain.isEmpty()) { p.setItemInHand(InteractionHand.MAIN_HAND, luiMain); s.setItemSlot(EquipmentSlot.MAINHAND, moiMain); echange = true; }
+        if (!luiMain.isEmpty() || (tout && !moiMain.isEmpty())) { p.setItemInHand(InteractionHand.MAIN_HAND, luiMain); s.setItemSlot(EquipmentSlot.MAINHAND, moiMain); echange = true; }
         ItemStack luiGauche = s.getItemBySlot(EquipmentSlot.OFFHAND), moiGauche = p.getOffhandItem();
-        if (!moiGauche.isEmpty() || !luiGauche.isEmpty()) { p.setItemInHand(InteractionHand.OFF_HAND, luiGauche); s.setItemSlot(EquipmentSlot.OFFHAND, moiGauche); echange = true; }
-        if (CURIOS && CuriosSupport.echanger(p, s)) echange = true;
+        if (!luiGauche.isEmpty() || (tout && !moiGauche.isEmpty())) { p.setItemInHand(InteractionHand.OFF_HAND, luiGauche); s.setItemSlot(EquipmentSlot.OFFHAND, moiGauche); echange = true; }
+        if (CURIOS && CuriosSupport.echanger(p, s, tout)) echange = true;
         if (echange) { son(s); p.swing(InteractionHand.MAIN_HAND, true); }
+    }
+
+    /** Le support ne porte rien du tout (armure, mains, curios) ? */
+    private static boolean vide(ArmorStand s) {
+        for (EquipmentSlot sl : EquipmentSlot.values()) if (sl != EquipmentSlot.BODY && !s.getItemBySlot(sl).isEmpty()) return false;
+        return !CURIOS || CuriosSupport.vide(s);
     }
 
     private static void son(ArmorStand s) {

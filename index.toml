@@ -31,11 +31,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c0465485c6990f02ee47f2890c5124750728a32d4858bbc430392d0ed57413e6"
+hash = "ba1b486cc7e35be3f28f834751b216988b8e32c5122ed0bab96dd63ee908d238"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "32eea482386c5ddfcfa9a9110eb08620a95f7036da52c69454154e627c8c853a"
+hash = "99be3114339e618ca154eb6cf032521fa3e653b3e059904c089a47ca9d6708d3"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -578,7 +578,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "ec72ec33a68efd4fb2d71eb0634f46efdcf614d07292e010e5c38455006ca1b6"
+hash = "b182a96e8ce9d3c52787b36fc4e9bb0b3959fba8f4a4c98dc9b0f0c76bbc1b66"
 metafile = true
 
 [[files]]
