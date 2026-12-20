@@ -1,7 +1,5 @@
 package fr.survie.potes.supports;
 
-import net.minecraft.core.Holder;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
@@ -11,7 +9,6 @@ import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
-import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.common.NeoForge;
@@ -21,13 +18,14 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 /**
  * Supports d'armure (créateur 2026-12-20) :
  * - tous ont des bras, même ceux d'avant (Quark ne les donne qu'aux supports posés après lui) ;
- * - Maj + clic droit : on échange TOUT son équipement avec celui du support : 4 pièces d'armure, main droite (sceptre…),
- *   et main gauche du support ↔ notre GRIMOIRE d'Iron's (emplacement Curios) s'il y en a un en jeu, sinon notre main gauche ;
- * - clic droit avec un objet sur le BRAS GAUCHE du support : l'objet va dans sa main gauche (main vide : on la reprend).
+ * - Maj + clic droit : on échange TOUT son équipement avec celui du support, comme un vrai équipement : 4 pièces d'armure,
+ *   main droite (sceptre…), main gauche, et chaque emplacement Curios (bagues, collier, grimoire…) case par case ;
+ * - clic droit avec un objet sur le BRAS GAUCHE du support : l'objet va dans sa main gauche (main vide : on la reprend) —
+ *   sauf les curios, que Curious Armor Stands équipe dans leur emplacement.
  */
 public final class SupportsArmure {
     private static final EquipmentSlot[] ARMURE = {EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET};
-    private static final boolean GRIMOIRE = ModList.get().isLoaded("curios") && ModList.get().isLoaded("irons_spellbooks");
+    private static final boolean CURIOS = ModList.get().isLoaded("curios");
 
     public static void brancher() {
         NeoForge.EVENT_BUS.addListener(SupportsArmure::bras);
@@ -48,7 +46,7 @@ public final class SupportsArmure {
             if (!e.getLevel().isClientSide) echanger(p, s);
             return;
         }
-        if (brasGauche(s, e.getLocalPos())) {
+        if (brasGauche(s, e.getLocalPos()) && !(CURIOS && CuriosSupport.estCurio(p.getMainHandItem(), p))) {
             e.setCanceled(true);
             e.setCancellationResult(InteractionResult.sidedSuccess(e.getLevel().isClientSide));
             if (!e.getLevel().isClientSide) {
@@ -80,18 +78,9 @@ public final class SupportsArmure {
         }
         ItemStack moiMain = p.getMainHandItem(), luiMain = s.getItemBySlot(EquipmentSlot.MAINHAND);
         if (!moiMain.isEmpty() || !luiMain.isEmpty()) { p.setItemInHand(InteractionHand.MAIN_HAND, luiMain); s.setItemSlot(EquipmentSlot.MAINHAND, moiMain); echange = true; }
-        ItemStack luiGauche = s.getItemBySlot(EquipmentSlot.OFFHAND);
-        boolean viaGrimoire = false;
-        if (GRIMOIRE) {
-            ItemStack livre = Grimoire.lire(p);
-            if (Grimoire.estGrimoire(luiGauche) || (luiGauche.isEmpty() && !livre.isEmpty())) {
-                if (Grimoire.ecrire(p, luiGauche)) { s.setItemSlot(EquipmentSlot.OFFHAND, livre); viaGrimoire = true; echange = true; }
-            }
-        }
-        if (!viaGrimoire) {
-            ItemStack moiGauche = p.getOffhandItem();
-            if (!moiGauche.isEmpty() || !luiGauche.isEmpty()) { p.setItemInHand(InteractionHand.OFF_HAND, luiGauche); s.setItemSlot(EquipmentSlot.OFFHAND, moiGauche); echange = true; }
-        }
+        ItemStack luiGauche = s.getItemBySlot(EquipmentSlot.OFFHAND), moiGauche = p.getOffhandItem();
+        if (!moiGauche.isEmpty() || !luiGauche.isEmpty()) { p.setItemInHand(InteractionHand.OFF_HAND, luiGauche); s.setItemSlot(EquipmentSlot.OFFHAND, moiGauche); echange = true; }
+        if (CURIOS && CuriosSupport.echanger(p, s)) echange = true;
         if (echange) { son(s); p.swing(InteractionHand.MAIN_HAND, true); }
     }
 

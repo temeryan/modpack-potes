@@ -227,6 +227,11 @@ hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
+file = "mods/curious-armor-stands.pw.toml"
+hash = "092aca616459dba896d7561728ca457bac909a514db7b37a232976fdf48fd238"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
@@ -568,7 +573,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "f39485a4bd704d75c0db2b2e2dccf9bd28ad5e0e693581b5e9148c9202382645"
+hash = "ec72ec33a68efd4fb2d71eb0634f46efdcf614d07292e010e5c38455006ca1b6"
 metafile = true
 
 [[files]]
@@ -746,6 +751,10 @@ hash = "1a212021e7561e8e2ed43f6b17dfba66981b95c9675f841712d395dc7eede201"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/curios/tags/item/rings.json"
 hash = "3bb1547845efc8572e4d908f32b896dd22522f525abc41014661142c3cd8d644"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/curious_armor_stands/curios/entities/slots.json"
+hash = "e1d711b5793b9d774349184a9460c6327bd7171916faec5517506f84fe2e615a"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/endersdelight/recipe/chorus_pie_slice.json"

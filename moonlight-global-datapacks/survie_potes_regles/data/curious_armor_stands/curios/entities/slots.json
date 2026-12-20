@@ -1,0 +1,23 @@
+{
+  "entities": [
+    "minecraft:armor_stand"
+  ],
+  "slots": [
+    "back",
+    "belt",
+    "charm",
+    "cosmetic",
+    "crystal",
+    "feet",
+    "hands",
+    "head",
+    "necklace",
+    "ring",
+    "rings",
+    "sheath",
+    "spellbook",
+    "talisman",
+    "waist",
+    "wing"
+  ]
+}
