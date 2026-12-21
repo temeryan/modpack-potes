@@ -44,8 +44,8 @@ public final class RecettesRunes {
             new Recette("teleportation_runique", SpellRegistry.TELEPORT_SPELL, "teleport", pos(0, 'p', 2, 'v', 3, 'i', 5, 'x', 7, 'f', 8, 'l'), MagieIrons.SORT_TELEPORTATION, 5),
             // pentagone : Ygg en haut, puis Souffle, Aube, Cycle, Harmonie
             new Recette("jardin_ygg", SpellRegistry.OAKSKIN_SPELL, "oakskin", pos(0, 'y', 2, 's', 4, 'a', 6, 'c', 8, 'h'), MagieIrons.SORT_YGG, 6),
-            // Lien en haut, Néant à droite, Voile en bas, Cycle à gauche (créateur 2026-12-21)
-            new Recette("aspect_vampirique", SpellRegistry.DEVOUR_SPELL, "devour", pos(0, 'l', 3, 'n', 5, 'v', 7, 'c'), MagieIrons.SORT_VAMPIRE, 5));
+            // Lien en haut, Néant à droite-bas, Voile en bas (créateur 2026-12-21 : 3 runes, Cycle retiré)
+            new Recette("aspect_vampirique", SpellRegistry.DEVOUR_SPELL, "devour", pos(0, 'l', 3, 'n', 5, 'v'), MagieIrons.SORT_VAMPIRE, 5));
 
     public static Recette parCle(String cle) {
         for (Recette r : TOUTES) if (r.cle().equals(cle)) return r;

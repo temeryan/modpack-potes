@@ -20,8 +20,8 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 
 /**
- * Quatrième sort RUNIQUE : « Aspect vampirique » (Sang), sur la table avec Dévorer au niveau max + Lien (haut), Néant (droite),
- * Voile (bas), Cycle (gauche). Instantané, 20 mana ; relancer = l'éteindre. Voir {@link Vampires}.
+ * Quatrième sort RUNIQUE : « Aspect vampirique » (Sang), sur la table avec Dévorer au niveau max + Lien (haut), Néant (droite-bas),
+ * Voile (bas). Instantané, 20 mana ; relancer = l'éteindre. Voir {@link Vampires}.
  */
 public class SortAspectVampirique extends AbstractSpell {
     public static final ResourceLocation ID = ResourceLocation.fromNamespaceAndPath("survie_potes", "aspect_vampirique");
