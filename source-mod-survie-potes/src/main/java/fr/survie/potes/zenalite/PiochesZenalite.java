@@ -34,7 +34,7 @@ import java.util.Iterator;
 
 /**
  * Zénalite (créateur 2026-12-11) : les minerais du tag survie_potes:zenalite_ores ne se récoltent QU'AVEC une pioche du tag
- * survie_potes:pioches_zenalite (Forge infernale, Forge du Néant de Cataclysm). Toute autre pioche (et la main) :
+ * survie_potes:pioches_zenalite (Forge infernale de Cataclysm et ses dérivés : Forge du Néant, Brontès, Forge des enfers de Cataclysm Spellbooks). Toute autre pioche (et la main) :
  * - PlayerEvent.HarvestCheck → canHarvest = false : aucun objet lâché (Block.canHarvestBlock → EventHooks.doPlayerHarvestCheck,
  *   utilisé par ServerPlayerGameMode.destroyBlock) ET cassage ÷100 au lieu de ÷30 (BlockBehaviour.getDestroyProgress lit le
  *   même événement) ;

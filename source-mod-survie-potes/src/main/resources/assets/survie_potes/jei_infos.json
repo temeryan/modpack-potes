@@ -194,6 +194,9 @@
   "cataclysm:black_steel_sword": [
    "Coffres : Prison gelée (Cataclysm) (~15 %), Ruines abandonnées de l'Aptrgangr (Cataclysm) (~14 %)."
   ],
+  "cataclysm:brontes": [
+   "Seules pioches capables de miner la zénalite."
+  ],
   "cataclysm:burning_ashes": [
    "Lâché par : Revenant embrasé (~100 %)."
   ],
@@ -344,6 +347,9 @@
   ],
   "cataclysm_spellbooks:frozen_knowledge_fragment": [
    "Coffres : Prison gelée (Cataclysm) (~58 %)."
+  ],
+  "cataclysm_spellbooks:hellfire_forge": [
+   "Seules pioches capables de miner la zénalite."
   ],
   "cataclysm_spellbooks:hieroglyph_manuscript": [
    "Lâché par : Ancien Vestige (100 %)"
@@ -716,28 +722,28 @@
    "Se mine dans :",
    "• L'Overworld (Minerai de zénalite des abîmes, Minerai de zénalite) : Y −64 à −32, réparti également.",
    "Cette version ne se génère pas dans les nouveaux tronçons.",
-   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Seulement avec Brontès, la Forge infernale, la Forge du Néant ou la Forge des enfers.",
    "Résiste aux explosions."
   ],
   "hazennstuff:zenalite_deepslate_ore": [
    "Se mine dans :",
    "• L'Overworld : Y −64 à −32, réparti également.",
    "Seulement dans l'ardoise des abîmes (sous Y 8 environ).",
-   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Seulement avec Brontès, la Forge infernale, la Forge du Néant ou la Forge des enfers.",
    "Résiste aux explosions."
   ],
   "hazennstuff:zenalite_end_stone_ore": [
    "Se mine dans :",
    "• L'Overworld (Minerai de zénalite des abîmes, Minerai de zénalite) : Y −64 à −32, réparti également.",
    "Cette version ne se génère pas dans les nouveaux tronçons.",
-   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Seulement avec Brontès, la Forge infernale, la Forge du Néant ou la Forge des enfers.",
    "Résiste aux explosions."
   ],
   "hazennstuff:zenalite_stone_ore": [
    "Se mine dans :",
    "• L'Overworld : Y −64 à −32, réparti également.",
    "À ces hauteurs, on le trouve presque toujours en version des abîmes.",
-   "Seulement avec la Forge infernale ou la Forge du Néant.",
+   "Seulement avec Brontès, la Forge infernale, la Forge du Néant ou la Forge des enfers.",
    "Résiste aux explosions."
   ],
   "hazentouvelib:cosmic_rune": [
@@ -896,7 +902,7 @@
    "Vendu par : Marchand ambulant (64 émeraudes), Marchand ambulant (rare) (64 émeraudes)."
   ],
   "irons_spellbooks:chained_book": [
-   "Coffres : Citadelle ancienne (Iron's) (~28 %).",
+   "Coffres : Citadelle ancienne (Iron's) (~28 %), Antre de l'araignée de glace (~5 %), Avant-poste de pillards (~5 %), Brise-glace empalé (Iron's) (~5 %), Cabane des mangroves (Iron's) (~5 %) (+13).",
    "Acheté par : Dryade (Livre enchaîné → Tome druidique), Pyromancien (4 × Livre enchaîné → Rune de feu)."
   ],
   "irons_spellbooks:cinder_essence": [
@@ -3882,6 +3888,9 @@
   "cataclysm:black_steel_sword": [
    "Chests: Frosted prison (Cataclysm) (~15 %), Aptrgangr's abandoned ruins (Cataclysm) (~14 %)."
   ],
+  "cataclysm:brontes": [
+   "The only pickaxes able to mine zenalite."
+  ],
   "cataclysm:burning_ashes": [
    "Dropped by: Ignited Revenant (~100 %)."
   ],
@@ -4032,6 +4041,9 @@
   ],
   "cataclysm_spellbooks:frozen_knowledge_fragment": [
    "Chests: Frosted prison (Cataclysm) (~58 %)."
+  ],
+  "cataclysm_spellbooks:hellfire_forge": [
+   "The only pickaxes able to mine zenalite."
   ],
   "cataclysm_spellbooks:hieroglyph_manuscript": [
    "Dropped by: Ancient Remnant (100 %)"
@@ -4404,28 +4416,28 @@
    "Mined in:",
    "• The Overworld (Deepslate Zenalite Ore, Stone Zenalite Ore): Y −64 to −32, evenly spread.",
    "This variant does not generate in new chunks.",
-   "Only with the Infernal Forge or the Void Forge.",
+   "Only with Brontes, the Infernal Forge, the Void Forge or the Hellfire Forge.",
    "Resists explosions."
   ],
   "hazennstuff:zenalite_deepslate_ore": [
    "Mined in:",
    "• The Overworld: Y −64 to −32, evenly spread.",
    "Only inside deepslate (below about Y 8).",
-   "Only with the Infernal Forge or the Void Forge.",
+   "Only with Brontes, the Infernal Forge, the Void Forge or the Hellfire Forge.",
    "Resists explosions."
   ],
   "hazennstuff:zenalite_end_stone_ore": [
    "Mined in:",
    "• The Overworld (Deepslate Zenalite Ore, Stone Zenalite Ore): Y −64 to −32, evenly spread.",
    "This variant does not generate in new chunks.",
-   "Only with the Infernal Forge or the Void Forge.",
+   "Only with Brontes, the Infernal Forge, the Void Forge or the Hellfire Forge.",
    "Resists explosions."
   ],
   "hazennstuff:zenalite_stone_ore": [
    "Mined in:",
    "• The Overworld: Y −64 to −32, evenly spread.",
    "At these heights it is almost always the deepslate variant.",
-   "Only with the Infernal Forge or the Void Forge.",
+   "Only with Brontes, the Infernal Forge, the Void Forge or the Hellfire Forge.",
    "Resists explosions."
   ],
   "hazentouvelib:cosmic_rune": [
@@ -4584,7 +4596,7 @@
    "Sold by: Wandering Trader (64 emeralds), Wandering Trader (rare) (64 emeralds)."
   ],
   "irons_spellbooks:chained_book": [
-   "Chests: Ancient citadel (Iron's) (~28 %).",
+   "Chests: Ancient citadel (Iron's) (~28 %), Battleground (Iron's) (~5 %), Catacombs (Iron's) (~5 %), Citadel vault (Iron's) (~5 %), Dead King's vault (~5 %) (+13).",
    "Bought by: Dryad (Chained Book → Druidic Tome), Pyromancer (4 × Chained Book → Fire Rune)."
   ],
   "irons_spellbooks:cinder_essence": [

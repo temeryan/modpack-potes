@@ -578,7 +578,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "9770fda616831b8b37548ee50da311695277d656bcaac68316b50567a8791802"
+hash = "0783629fc1ec7ad9338e7f09f3d05221bb893a9745ab61ad4ae17d706ce8b6c4"
 metafile = true
 
 [[files]]
@@ -691,7 +691,7 @@ hash = "5c97eca94526eeb1b1b71d035c3a246e23442472337878e7af78076626241d57"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/data_maps/item/loot_category_overrides.json"
-hash = "8178a44829ee3f3a1b853859d81e969ddb8cfba262f9471e5a7bc9bfd57a5636"
+hash = "25e01af559a47b4b0ebdb76e9a5ac5852b6a09b6c0a69dc86375f0cedb9f3780"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/apotheosis/recipe/fallback/gateways/tiered/pinnacle.json"

@@ -1,6 +1,8 @@
 {
   "values": [
     {"id": "cataclysm:infernal_forge", "required": false},
-    {"id": "cataclysm:void_forge", "required": false}
+    {"id": "cataclysm:void_forge", "required": false},
+    {"id": "cataclysm:brontes", "required": false},
+    {"id": "cataclysm_spellbooks:hellfire_forge", "required": false}
   ]
 }
