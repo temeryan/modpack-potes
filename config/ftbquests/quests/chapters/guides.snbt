@@ -149,5 +149,14 @@
 			size: 1.20d
 			tasks: [{ id: "736CD854A8E2A187", type: "checkmark" }]
 		}
+		{
+			icon: { count: 1, id: "irons_spellbooks:necronomicon_spell_book" }
+			id: "3E48D18C02D93DC7"
+			x: 12.5d
+			y: 9.0d
+			shape: "circle"
+			size: 1.20d
+			tasks: [{ id: "223B3A0FF1768209", type: "checkmark" }]
+		}
 	]
 }

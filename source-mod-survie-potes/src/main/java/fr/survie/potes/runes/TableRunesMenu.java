@@ -45,6 +45,11 @@ public class TableRunesMenu extends AbstractContainerMenu {
         return "irons_spellbooks:scroll".equals(BuiltInRegistries.ITEM.getKey(s.getItem()).toString());
     }
 
+    /** Case centrale aussi : un objet aux sorts scellés (livre, arme…), à desceller avec une rune naissante. */
+    public static boolean estScelle(ItemStack s) {
+        return net.neoforged.fml.ModList.get().isLoaded("irons_spellbooks") && Sceaux.scelle(s);
+    }
+
     @Override
     public boolean stillValid(Player joueur) { return stillValid(acces, joueur, Runes.TABLE.get()); }
 
@@ -58,7 +63,9 @@ public class TableRunesMenu extends AbstractContainerMenu {
             if (!moveItemStackTo(s, nbTable, slots.size(), true)) return ItemStack.EMPTY;
         } else if (s.getItem() instanceof RuneOriginelle) {
             if (!moveItemStackTo(s, 1, nbTable, false)) return ItemStack.EMPTY;
-        } else if (estParchemin(s)) {
+        } else if (s.getItem() instanceof RuneNaissante) {
+            if (!moveItemStackTo(s, 1, 2, false)) return ItemStack.EMPTY;
+        } else if (estParchemin(s) || estScelle(s)) {
             if (!moveItemStackTo(s, 0, 1, false)) return ItemStack.EMPTY;
         } else return ItemStack.EMPTY;
         if (s.isEmpty()) slot.setByPlayer(ItemStack.EMPTY);
@@ -73,6 +80,10 @@ public class TableRunesMenu extends AbstractContainerMenu {
         String cle;
         if (id == BOUTON_LIVRE) return true;          // le grand livre s'ouvre côté client (EcranGrandLivre)
         else if (table.inv.getStackInSlot(TableRunesEntite.CENTRE).isEmpty()) cle = "survie_potes.table_runes.sans_parchemin";
+        else if (irons && Sceaux.scelle(table.inv.getStackInSlot(TableRunesEntite.CENTRE))) {
+            if (Sceaux.pret(table)) { Sceaux.desceller(table, joueur); cle = null; }
+            else cle = "survie_potes.table_runes.sceau_aide";
+        }
         else if (!table.aDesRunes()) cle = "survie_potes.table_runes.sans_runes";
         else cle = irons ? RecettesRunes.marteau(table, joueur) : "survie_potes.table_runes.inconnue";
         if (cle != null) joueur.displayClientMessage(Component.translatable(cle).withStyle(ChatFormatting.LIGHT_PURPLE), true);

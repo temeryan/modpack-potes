@@ -862,7 +862,7 @@
 		""
 		"Rune naissante : 3 runes originelles identiques à la table d'artisanat."
 		"  • Plongée dans n'importe quelle encre, elle devient à coup sûr une rune originelle (au hasard)."
-		"  • Elle sert aussi à fabriquer la table et les Notes de savoir."
+		"  • Elle sert aussi à fabriquer la table et les Notes de savoir, et à briser les sceaux (page 6)."
 	]
 	"quest.3A19E7B29806247C.title": "2. La table des runes originelles"
 	"quest.3A19E7B29806247C.quest_subtitle": "Fabrication · alvéoles"
@@ -921,6 +921,21 @@
 		"  • Les sorts qui durent (zones, cercles) s'éteignent quand on les relance."
 		""
 		"Une bonne régénération de mana permet de les garder longtemps."
+	]
+	"quest.3E48D18C02D93DC7.title": "6. Briser les sceaux"
+	"quest.3E48D18C02D93DC7.quest_subtitle": "Sorts scellés · rune naissante"
+	"quest.3E48D18C02D93DC7.quest_desc": [
+		"Certains livres et armes ont des sorts SCELLÉS : la table d'inscription refuse de les sortir."
+		"  • Livres : Livre du désert, Nécronomicon, Livre de l'évocateur…"
+		"  • Armes et bijoux : Excalibur, Marteau de la justice, Misère, Lame boréale…"
+		""
+		"Sur la table des runes :"
+		"  • Au centre : l'objet scellé."
+		"  • Dans l'alvéole du HAUT : une rune naissante. Les autres alvéoles restent vides."
+		"  • Le marteau : tous les sceaux se brisent, pour une seule rune naissante."
+		""
+		"Un livre garde ses sorts, devenus normaux : la table d'inscription peut ensuite les sortir en parchemins."
+		"Une arme ou un bijou donne tout de suite ses sorts en parchemins ; l'Enclume arcanique peut y graver un autre sort."
 	]
 	"image.5B71018EADD4A074.title": "Plans de construction (Create)"
 	"image.695BE3FC02FDF639.title": "Adopter un dragon (Ice and Fire)"

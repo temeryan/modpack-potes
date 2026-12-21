@@ -83,7 +83,7 @@
   "item.survie_potes.rune.usage": "Placed in a Primordial Rune Table",
   "survie_potes.table_runes.bouton_marteau": "Transcend the spell",
   "survie_potes.table_runes.bouton_livre": "Known recipes",
-  "survie_potes.table_runes.sans_parchemin": "Place a spell scroll in the centre.",
+  "survie_potes.table_runes.sans_parchemin": "Place a spell scroll (or an item with sealed spells) in the centre.",
   "survie_potes.table_runes.sans_runes": "Place runes in the sockets.",
   "survie_potes.table_runes.inconnue": "No known recipe matches these runes.",
   "item.survie_potes.rune_naissante": "Nascent Rune",
@@ -240,5 +240,9 @@
   "affix.survie_potes:mage/recharge_sorts": "Flowing",
   "affix.survie_potes:mage/recharge_sorts.suffix": "of the Endless Flow",
   "affix.survie_potes:mage/incantation": "Swift-Tongued",
-  "affix.survie_potes:mage/incantation.suffix": "of Quick Words"
+  "affix.survie_potes:mage/incantation.suffix": "of Quick Words",
+  "survie_potes.table_runes.sceau_aide": "To break the seals: a nascent rune in the top socket, and nothing else.",
+  "survie_potes.table_runes.descelle_livre": "The seals break: %s spell(s) freed in %s. The Inscription Table can now extract them.",
+  "survie_potes.table_runes.descelle_objet": "The seals break: %s spell(s) extracted from %s as scrolls.",
+  "item.survie_potes.rune_naissante.sceaux": "On the rune table (top socket): breaks the sealed spells of a book or weapon"
 }

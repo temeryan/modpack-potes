@@ -862,7 +862,7 @@
 		""
 		"Nascent Rune: 3 identical primordial runes at the crafting table."
 		"  • Dipped in any ink, it surely becomes a primordial rune (random)."
-		"  • It is also used to craft the table and the Runic Knowledge Notes."
+		"  • It is also used to craft the table and the Runic Knowledge Notes, and to break seals (page 6)."
 	]
 	"quest.3A19E7B29806247C.title": "2. The Primordial Rune Table"
 	"quest.3A19E7B29806247C.quest_subtitle": "Crafting · sockets"
@@ -921,6 +921,21 @@
 		"  • Lasting spells (zones, circles) turn off when cast again."
 		""
 		"Good mana regeneration lets you keep them going for a long time."
+	]
+	"quest.3E48D18C02D93DC7.title": "6. Break the seals"
+	"quest.3E48D18C02D93DC7.quest_subtitle": "Sealed spells · nascent rune"
+	"quest.3E48D18C02D93DC7.quest_desc": [
+		"Some books and weapons have SEALED spells: the Inscription Table refuses to take them out."
+		"  • Books: Desert Spell Book, Necronomicon, Evoker Spell Book…"
+		"  • Weapons and trinkets: Excalibur, Hammer of Justice, Misery, Boreal Blade…"
+		""
+		"On the rune table:"
+		"  • In the centre: the sealed item."
+		"  • In the TOP socket: a nascent rune. The other sockets stay empty."
+		"  • The hammer: all the seals break, for a single nascent rune."
+		""
+		"A book keeps its spells, now normal: the Inscription Table can then take them out as scrolls."
+		"A weapon or trinket gives its spells as scrolls right away; the Arcane Anvil can engrave another spell in it."
 	]
 	"image.5B71018EADD4A074.title": "Building blueprints (Create)"
 	"image.695BE3FC02FDF639.title": "Adopt a dragon (Ice and Fire)"

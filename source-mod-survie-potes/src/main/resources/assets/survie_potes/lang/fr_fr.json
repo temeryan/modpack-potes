@@ -83,7 +83,7 @@
   "item.survie_potes.rune.usage": "Se pose dans une table des runes originelles",
   "survie_potes.table_runes.bouton_marteau": "Transcender le sort",
   "survie_potes.table_runes.bouton_livre": "Carnet des recettes connues",
-  "survie_potes.table_runes.sans_parchemin": "Pose un parchemin de sort au centre.",
+  "survie_potes.table_runes.sans_parchemin": "Pose un parchemin de sort (ou un objet aux sorts scellés) au centre.",
   "survie_potes.table_runes.sans_runes": "Pose des runes dans les alvéoles.",
   "survie_potes.table_runes.inconnue": "Aucune recette connue ne correspond à ces runes.",
   "item.survie_potes.rune_naissante": "Rune naissante",
@@ -240,5 +240,9 @@
   "affix.survie_potes:mage/recharge_sorts": "Fluide",
   "affix.survie_potes:mage/recharge_sorts.suffix": "du flux continu",
   "affix.survie_potes:mage/incantation": "Véloce",
-  "affix.survie_potes:mage/incantation.suffix": "des mots rapides"
+  "affix.survie_potes:mage/incantation.suffix": "des mots rapides",
+  "survie_potes.table_runes.sceau_aide": "Pour briser les sceaux : une rune naissante dans l'alvéole du haut, et rien d'autre.",
+  "survie_potes.table_runes.descelle_livre": "Les sceaux se brisent : %s sort(s) libéré(s) dans %s. La table d'inscription peut maintenant les extraire.",
+  "survie_potes.table_runes.descelle_objet": "Les sceaux se brisent : %s sort(s) extrait(s) de %s en parchemins.",
+  "item.survie_potes.rune_naissante.sceaux": "Sur la table des runes (alvéole du haut) : brise les sorts scellés d'un livre ou d'une arme"
 }

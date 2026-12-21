@@ -11,7 +11,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.items.ItemStackHandler;
 
-/** Contenu de la table : case 0 = parchemin (centre), cases 1 à 10 = alvéoles des runes (synchronisées au client pour l'affichage flottant). */
+/** Contenu de la table : case 0 = parchemin ou objet scellé (centre), cases 1 à 10 = alvéoles des runes (rune naissante : alvéole du haut seulement) (synchronisées au client pour l'affichage flottant). */
 public class TableRunesEntite extends BlockEntity {
     public static final int CENTRE = 0, NB = 11;
 
@@ -30,7 +30,8 @@ public class TableRunesEntite extends BlockEntity {
 
         @Override
         public boolean isItemValid(int slot, ItemStack stack) {
-            return slot == CENTRE ? TableRunesMenu.estParchemin(stack) : stack.getItem() instanceof RuneOriginelle;
+            if (slot == CENTRE) return TableRunesMenu.estParchemin(stack) || TableRunesMenu.estScelle(stack);
+            return stack.getItem() instanceof RuneOriginelle || (slot == 1 && stack.getItem() instanceof RuneNaissante);
         }
     };
 

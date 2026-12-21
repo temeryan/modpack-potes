@@ -19,7 +19,7 @@ hash = "94089cba6b86799224864da5b09db8fc90d15452bf429d2da26aa80254fa5a96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guides.snbt"
-hash = "c13f50eab9be343d69f9b5c58f40e259126a37ac36df790255c1f336443718cb"
+hash = "bb0ac01d872e0edf63e90a074bcf87679e712b4f4f9551deecd93a04b8e00868"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/paliers_du_monde.snbt"
@@ -31,11 +31,11 @@ hash = "0c1339f1c94a8c2ee4b0dde455fc8193c06b61bebf2f4feddcc7e5040e491e6f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ba1b486cc7e35be3f28f834751b216988b8e32c5122ed0bab96dd63ee908d238"
+hash = "6596c0669c4ad9d3961b37c276769590c3279629065bedd1bfeecc32443ece92"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "99be3114339e618ca154eb6cf032521fa3e653b3e059904c089a47ca9d6708d3"
+hash = "89bf4a49dbfd05f5c992b1ac7c9b36ab615df3b0bff6bf196e7287cca826b9ff"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -578,7 +578,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "0783629fc1ec7ad9338e7f09f3d05221bb893a9745ab61ad4ae17d706ce8b6c4"
+hash = "4c53f6f1c1f1fca2738b774eda71538700a51bc632e10c0cb7851c13ed909017"
 metafile = true
 
 [[files]]
