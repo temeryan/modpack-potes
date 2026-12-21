@@ -5,7 +5,9 @@
   "compatibilityLevel": "JAVA_21",
   "client": [
     "NiveauRuniqueTooltipsMixin",
-    "NiveauRuniqueRoueMixin"
+    "NiveauRuniqueRoueMixin",
+    "SensDuSangMixin",
+    "SensDuSangCouleurMixin"
   ],
   "injectors": {
     "defaultRequire": 0

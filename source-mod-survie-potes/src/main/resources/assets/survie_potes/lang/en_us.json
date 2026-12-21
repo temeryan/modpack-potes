@@ -244,5 +244,18 @@
   "survie_potes.table_runes.sceau_aide": "To break the seals: a nascent rune in the top socket, and nothing else.",
   "survie_potes.table_runes.descelle_livre": "The seals break: %s spell(s) freed in %s. The Inscription Table can now extract them.",
   "survie_potes.table_runes.descelle_objet": "The seals break: %s spell(s) extracted from %s as scrolls.",
-  "item.survie_potes.rune_naissante.sceaux": "On the rune table (top socket): breaks the sealed spells of a book or weapon"
+  "item.survie_potes.rune_naissante.sceaux": "On the rune table (top socket): breaks the sealed spells of a book or weapon",
+  "spell.survie_potes.aspect_vampirique": "Vampiric Aspect",
+  "spell.survie_potes.aspect_vampirique.guide": "Runic spell. Awakens the vampire within: you run faster, every hit and every spell gives you back part of the damage dealt, you see in the dark, Darkness and Blindness no longer affect you, and the blood sense highlights all nearby creatures in red, even through walls. Everything grows with blood power only, the mana cost per second too. Cast again to end it.",
+  "ui.survie_potes.vampire.vitesse": "Speed: +%s %%",
+  "ui.survie_potes.vampire.vol": "Life steal: %s %% of damage",
+  "ui.survie_potes.vampire.sens": "Blood sense: %s blocks",
+  "ui.survie_potes.vampire.entretien": "Upkeep: %s mana/s",
+  "ui.survie_potes.vampire.runique": "Runic spell: only blood power counts",
+  "survie_potes.vampire.plus_de_mana": "Not enough mana: the vampiric aspect fades.",
+  "survie_potes.livre.aspect_vampirique.1": "Runic spell · Blood",
+  "survie_potes.livre.aspect_vampirique.2": "Speed +15 %, life steal 8 %",
+  "survie_potes.livre.aspect_vampirique.3": "Blood sense: 16 blocks",
+  "survie_potes.livre.aspect_vampirique.4": "Night vision, no Darkness",
+  "survie_potes.livre.aspect_vampirique.5": "Mana: 16/s × blood power"
 }

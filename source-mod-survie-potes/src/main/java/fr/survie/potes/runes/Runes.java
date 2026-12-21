@@ -92,6 +92,8 @@ public final class Runes {
             fr.survie.potes.runes.teleportation.Charges.brancher();
             fr.survie.potes.runes.savoir.Savoir.brancher();
             fr.survie.potes.runes.ygg.Jardins.brancher();
+            fr.survie.potes.runes.vampire.Vampires.brancher();
+            bus.addListener(fr.survie.potes.runes.vampire.Vampires::enregistrer);
             bus.addListener(fr.survie.potes.runes.ygg.Jardins::enregistrer);
             bus.addListener(fr.survie.potes.runes.savoir.Savoir::enregistrer);
             bus.addListener(fr.survie.potes.runes.teleportation.Charges::enregistrer);
@@ -102,6 +104,7 @@ public final class Runes {
                 fr.survie.potes.runes.sanctuaire.client.RenduSanctuaire.brancher();
                 fr.survie.potes.runes.teleportation.client.RenduCharges.brancher();
                 fr.survie.potes.runes.ygg.client.RenduJardins.brancher();
+                fr.survie.potes.runes.vampire.client.RenduVampires.brancher(bus);
             }
         }
     }

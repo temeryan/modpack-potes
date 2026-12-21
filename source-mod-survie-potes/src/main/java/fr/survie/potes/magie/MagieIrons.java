@@ -46,6 +46,9 @@ public final class MagieIrons {
     /** Troisième sort runique : « Jardin d'Ygg », école de la Nature (cercle de confort au-dessus de la base). */
     public static final Supplier<AbstractSpell> SORT_YGG = SORTS.register("jardin_ygg", fr.survie.potes.runes.ygg.SortJardinYgg::new);
 
+    /** Quatrième sort runique : « Aspect vampirique », école du Sang (vitesse, vol de vie, sens du sang, vision nocturne). */
+    public static final Supplier<AbstractSpell> SORT_VAMPIRE = SORTS.register("aspect_vampirique", fr.survie.potes.runes.vampire.SortAspectVampirique::new);
+
     private MagieIrons() {}
 
     public static void brancher(IEventBus bus) {

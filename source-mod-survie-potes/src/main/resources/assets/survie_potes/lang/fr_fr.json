@@ -244,5 +244,18 @@
   "survie_potes.table_runes.sceau_aide": "Pour briser les sceaux : une rune naissante dans l'alvéole du haut, et rien d'autre.",
   "survie_potes.table_runes.descelle_livre": "Les sceaux se brisent : %s sort(s) libéré(s) dans %s. La table d'inscription peut maintenant les extraire.",
   "survie_potes.table_runes.descelle_objet": "Les sceaux se brisent : %s sort(s) extrait(s) de %s en parchemins.",
-  "item.survie_potes.rune_naissante.sceaux": "Sur la table des runes (alvéole du haut) : brise les sorts scellés d'un livre ou d'une arme"
+  "item.survie_potes.rune_naissante.sceaux": "Sur la table des runes (alvéole du haut) : brise les sorts scellés d'un livre ou d'une arme",
+  "spell.survie_potes.aspect_vampirique": "Aspect vampirique",
+  "spell.survie_potes.aspect_vampirique.guide": "Sort runique. Éveille le vampire en vous : vous courez plus vite, chaque coup et chaque sort vous rend une part des dégâts infligés, vous voyez dans le noir, l'Obscurité et la Cécité ne vous touchent plus, et le sens du sang surligne en rouge toutes les créatures proches, même à travers les murs. Tout grandit avec la puissance de sang seulement, le coût en mana par seconde aussi. Relancez le sort pour l'éteindre.",
+  "ui.survie_potes.vampire.vitesse": "Vitesse : +%s %%",
+  "ui.survie_potes.vampire.vol": "Vol de vie : %s %% des dégâts",
+  "ui.survie_potes.vampire.sens": "Sens du sang : %s blocs",
+  "ui.survie_potes.vampire.entretien": "Entretien : %s mana/s",
+  "ui.survie_potes.vampire.runique": "Sort runique : seule la puissance de sang compte",
+  "survie_potes.vampire.plus_de_mana": "Plus assez de mana : l'aspect vampirique se dissipe.",
+  "survie_potes.livre.aspect_vampirique.1": "Sort runique · Sang",
+  "survie_potes.livre.aspect_vampirique.2": "Vitesse +15 %, vol de vie 8 %",
+  "survie_potes.livre.aspect_vampirique.3": "Sens du sang : 16 blocs",
+  "survie_potes.livre.aspect_vampirique.4": "Vision nocturne, ni Obscurité",
+  "survie_potes.livre.aspect_vampirique.5": "Mana : 16/s × puiss. sang"
 }
