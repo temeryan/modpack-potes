@@ -28,6 +28,14 @@ requiredMods=["ancient_remnants"]
 [[mixins]]
 config="survie_potes.irons.mixins.json"
 requiredMods=["irons_spellbooks"]
+# Apotheosis : stats de reforge des armures de mage (défense physique retirée, stats de mage ajoutées) — si Apotheosis est là.
+[[mixins]]
+config="survie_potes.apotheosis.mixins.json"
+requiredMods=["apotheosis"]
+# Iron's × Apotheosis : l'école d'une armure d'Iron's lue aussi dans ses stats par défaut — si le module est là.
+[[mixins]]
+config="survie_potes.irons_apothic.mixins.json"
+requiredMods=["irons_apothic"]
 [[accessTransformers]]
 file="META-INF/accesstransformer.cfg"
 [[dependencies.survie_potes]]

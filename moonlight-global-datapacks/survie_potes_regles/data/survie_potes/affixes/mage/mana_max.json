@@ -1,0 +1,46 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "irons_spellbooks:max_mana",
+  "categories": [
+    "apotheosis:helmet",
+    "apotheosis:chestplate",
+    "apotheosis:leggings",
+    "apotheosis:boots"
+  ],
+  "operation": "add_value",
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "values": {
+    "apotheosis:common": {
+      "min": 20,
+      "max": 40,
+      "step": 5
+    },
+    "apotheosis:uncommon": {
+      "min": 30,
+      "max": 60,
+      "step": 5
+    },
+    "apotheosis:rare": {
+      "min": 50,
+      "max": 90,
+      "step": 5
+    },
+    "apotheosis:epic": {
+      "min": 70,
+      "max": 120,
+      "step": 5
+    },
+    "apotheosis:mythic": {
+      "min": 100,
+      "max": 150,
+      "step": 5
+    }
+  }
+}

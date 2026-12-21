@@ -578,7 +578,7 @@ metafile = true
 
 [[files]]
 file = "mods/survie-potes.pw.toml"
-hash = "b182a96e8ce9d3c52787b36fc4e9bb0b3959fba8f4a4c98dc9b0f0c76bbc1b66"
+hash = "9770fda616831b8b37548ee50da311695277d656bcaac68316b50567a8791802"
 metafile = true
 
 [[files]]
@@ -836,6 +836,118 @@ hash = "8aa14bedfb5bf61fbb9284a744f0e20e4b01cc7c51676a771f5506fa2fb0d4ff"
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
 hash = "1739b6bf0fadca881c0a91e5b887db8477c112a24e75c481787b3a07a1ff1ba6"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/incantation.json"
+hash = "b92de4ce0cb5807a096f1e470ae12f6308f947df80168e306d50c5a03cfb5647"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/mana_max.json"
+hash = "105132a801c5ad7bf511b1cf3e8e55df82313626352526201836d1a1551c617b"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/recharge_sorts.json"
+hash = "b590947ee3551ebd49282c038b64cd768f8c1dedf8419674e59a11d3982cfa31"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/regeneration_mana.json"
+hash = "5bed5d561a9332b0ee9f0629d930e9ac369a4f617171788d8a7b258aaf3f44eb"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/resistance_sorts.json"
+hash = "b32281028dfd3b39bbc187b8796567710613b638ba0197ffce2b4c618214ece6"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_abyssal/puissance.json"
+hash = "d668c1e611e4ea539514a52ea46a0fd82b8b6860bd65c0910c570d539bccc02e"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_aero/puissance.json"
+hash = "378aae3a8433c6631bff712b1a5b10b260fd9880f0ee2e37f40d121e9c489a6e"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_blood/puissance.json"
+hash = "a359a09b63e55a917669294b5deff10aedfec9ae00d6b38098dba45341ab4539"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_eldritch/puissance.json"
+hash = "aad3d90f03cb768370fb034d66eb1f5251dc2d6b341c453ba500d121b50003e8"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_ender/puissance.json"
+hash = "ec499793f28ee67f89511dc4582d4b1e735104024f592bfe4cc1d0da413b3024"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_evocation/puissance.json"
+hash = "0bb67dd3eb62c3be2a3f372c3f06d5dc50ae5feb203f9edbd6705351a1a1f8fe"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_fire/puissance.json"
+hash = "3707acb63b7564e9af5bf258c6e583c3fa2892bd27a4aa8d2bd47f96d9d12ff7"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_geo/puissance.json"
+hash = "d60e84fb60432990bd47697d63f55294aad5d5480d9184f95a02f35b7f915ed0"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_holy/puissance.json"
+hash = "af394ffcd34ad3c152faf87d6f37ca69cd4548c1247890372320b2c7ea50fc1f"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_hydro/puissance.json"
+hash = "a3394fe1a37150792a3d182c35961e4f468104d5f2ae4866014387dc88aec9f2"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_ice/puissance.json"
+hash = "bb59174095dc6c260a2d316d8b11eb7b6dd6a72acf821d27c814ed9d8f2a3344"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_lightning/puissance.json"
+hash = "1d7cc24947505576ee61598fee63363533463858d6242737bc5d6fae880c663d"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_nature/puissance.json"
+hash = "4d37dbfdc3109bd4ed89ca09d33a6f7a6c75f4e8c38ddee8b8c0edcfb669af5c"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_necro/puissance.json"
+hash = "c92ff6c552d5affe1fa054d841c584abc441592984c9d4a0ad40614aacc28b14"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_radiance/puissance.json"
+hash = "72c02b8dfd8ecf40edfaeebb8b27d0acddfae72bb55d27f7f1ab7970dec1c1a6"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_ritual/puissance.json"
+hash = "3bcb54052eae5894688cb6c2118d2db96ed3bd3636de5c2ecb6afb6fc03e868d"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_shadow/puissance.json"
+hash = "e3a4aeede464449aa0ed7a0c4ff0b620584a2f43334b953a0afd5a31593f1bcf"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_sound/puissance.json"
+hash = "3ae9b7b547238b226efffb8b27d022d04b78afb42498150e8fa20e4ca2288be5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_spellblade/puissance.json"
+hash = "9b43fdd66130a00a52cdf3764d3543ec3524969adb2f281f6905723b34895e3d"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_spirit/puissance.json"
+hash = "a4031ade2052c84a7d606f82ac3d14a0781ca72aaba7eb908a5172b049cdc3e5"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_symmetry/puissance.json"
+hash = "b833cdf4a7f7db84f32ff7b0efb79485c924fb07b69a260bb4e032a07d3fe67c"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_technomancy/puissance.json"
+hash = "d12b206b392e44e9c1bcb0ca6e48038e974c7c4ec3e66abc4de54c89d13e0127"
+
+[[files]]
+file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/affixes/mage/school_wind/puissance.json"
+hash = "02107cf9b38e2100587df893b95066fc88e7a78c3c63cf14f7c69cfb831055ec"
 
 [[files]]
 file = "moonlight-global-datapacks/survie_potes_regles/data/survie_potes/function/regles.mcfunction"
