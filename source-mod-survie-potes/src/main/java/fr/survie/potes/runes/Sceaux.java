@@ -41,6 +41,9 @@ public final class Sceaux {
     }
 
     public static boolean scelle(ItemStack s) {
+        // un parchemin d'Iron's range TOUJOURS son sort « verrouillé » (createScrollContainer) : ce n'est pas un sceau à briser,
+        // c'est l'ingrédient normal des recettes runiques (bug 1.19–1.20.0 : la table ne faisait plus que desceller)
+        if (TableRunesMenu.estParchemin(s)) return false;
         ISpellContainer c = conteneur(s);
         if (c == null) return false;
         for (SpellSlot sl : c.getActiveSpells()) if (sl.isLocked()) return true;
